@@ -1,0 +1,120 @@
+{
+  "checked_on": "2026-12-06",
+  "environment": {
+    "Python": "3.14.3",
+    "Node": "25.8.1",
+    "pptxgenjs": "4.0.1",
+    "host": "macOS arm64"
+  },
+  "comparison": "Archived editable PPTX slide XML bytes; ZIP and Office timestamps excluded from comparison.",
+  "all_nine_archive_slide1_sha256": {
+    "Figure 1": "15d2ac0cef90f19ea0c4ec87f4b784585cbf73dbf7ee726d642b417c13ca6bd3",
+    "Figure 2": "0a84959b9e729aa80b2b6079ad537be992267115f29d8af39a5e9e74abcb53c5",
+    "Figure 3": "00f2cb93194dc6ed78ae313e786f80fa63eabd86741e255cec8be610eda5b416",
+    "Figure 4": "7e35b1a4d7e480af9bcf240fd7a1b7f0feb6a5a038bf7cb34388fc918c360dcf",
+    "Figure 5": "4fba6b0b7645482a516185bb45c558c571eae4cca45cef2235de6c54ef536a3f",
+    "Figure 6": "526cb70c2486ca4e4bad95440cab19c63b69e1d81003dde04cc17ba2a7f68b14",
+    "Figure S1": "b93d026e4100853928cf2405f7f4ac322faf00b13e5ed6767600ca3a8b4e8f76",
+    "Figure S2": "8326ce2eea0082e4e8ad050ad1377fbcc6744c0c662596806d085bd8dab527a1",
+    "Figure S3": "e4cecee3766120f13829ad3ea0e3d80134a308c5eae0ab41d63e877dbe27f9ec"
+  },
+  "figure2_archive_sha256": {
+    "ppt/slides/slide1.xml": "0a84959b9e729aa80b2b6079ad537be992267115f29d8af39a5e9e74abcb53c5",
+    "ppt/presentation.xml": "458b2591d48c2bcdaa73c562e0061e0724e3f23f1bc6fc459720e7bec763baa2",
+    "ppt/theme/theme1.xml": "b8d90b3291a52bcc4ecf71fe2762e52118d6d5df41b36afff93bdfd81aaed7f1"
+  },
+  "table_s7_csv_sha256": "620191d7fabae2863238dc838a65703b994506ef9a1c172675f225e09781a38c",
+  "table_s7_rows": 10,
+  "measured_component_seconds_approx": {
+    "figure2_scene": 0.56,
+    "figure2_render_pptx": 0.09
+  },
+  "new_statistical_analysis": false,
+  "supplemental_pdf_check": {
+    "scope": "20-page PDF reassembly using the archived supplemental vector PDFs as art. Page text at its extracted layout is identical.",
+    "pdftotext_layout_sha256": "fafcd7efd45e174621ff5b7de64ab2db2b3c5be7712678c1fb1c8ed50e531528",
+    "environment": "bundled Python 3.12.14, ReportLab 4.4.9, pypdf 6.21.4, Times New Roman with the font directory supplied"
+  },
+  "submission_update": {
+    "submission_version": "2026-12-07",
+    "verified_on": "2026-12-08",
+    "figure2_and_table_s7": "Passed code/verify_presentation.py against the original archive digests.",
+    "main_figures": "Rebuilt all six main PPTX and compared all figure text with the approved editable source archive. Figures 1, 3 and 4 incorporate the approved wording.",
+    "supplemental_figures": "Rebuilt the native PPTX for Figures S1–S4, rendered each preview, and compared figure text with the submitted vector PDFs.",
+    "supplemental_slide1_sha256": {
+      "Figure S1": "8ad0e1cc18de3fe9971403165bd050f0c1bdf259f45296de3d379b8fef1ea312",
+      "Figure S2": "8c7db3d93545f74d9a24f2d18d73a1ec9be43b8c0a62858e099aaf0d0ff34e75",
+      "Figure S3": "8d47a6af71b64fa786ac72999c315d54eedb0631fe06d0ef398274cfe663dfd6",
+      "Figure S4": "d4638cf1a469ce1dc3a9ba003b660916cb42bfc2e26a82a56fb5dcdc2f407b99"
+    },
+    "supplemental_pdf": {
+      "pages": 22,
+      "check": "Reassembled PDF extracted layout matches the final supplement, including the Table S3 Page column.",
+      "pdftotext_layout_sha256": "115ce798d126ce8a4ae32ff871badd0a5ef07102900942ce3c99360cfd479548",
+      "published_pdf_sha256": "e7bb0b51a215b9c468775599678fedc76890822b842ee316bff12db3f7f7e9e6"
+    },
+    "supplemental_workbook": {
+      "sheets": 20,
+      "submission_values": "Unchanged worksheet parts, including styles and data.",
+      "relative_source_hyperlinks_rebased": 52,
+      "s27_rows": 25
+    },
+    "external_observational_check": {
+      "independent_r_check": "Existing log-HR inputs, confidence intervals, categories, and direction checked.",
+      "table_and_figure_csv_reproduction": "Byte-identical from the verified Njoroge workbook.",
+      "locked_rules_sha256": "66036ba48515388a0669e425c7658125f0412b0d6e14493e624e925663937494",
+      "fixed_proteins": 25,
+      "matched": 21,
+      "class_A_including_A_prime": 18,
+      "strict_A": 8,
+      "closer_to_one": 20,
+      "new_mr_or_colocalization": false
+    },
+    "strobe_mr_pagination": {
+      "manuscript_pdf_date": "2026-12-08",
+      "manuscript_pdf_pages": 20,
+      "manuscript_pdf_sha256": "40cadb1ae32543506d8bc41c215780893e15cc78c73f3494193020bb5015fff5",
+      "table_s3_rows": 43,
+      "supplement_only_rows": 4,
+      "changed_supplement_pdf_pages": [
+        15,
+        16,
+        17
+      ],
+      "unchanged_pixel_identical_pages": 19,
+      "retained_bookmarks": 43,
+      "retained_internal_links": 195
+    }
+  },
+  "public_release_review": {
+    "date": "2026-12-08",
+    "njoroge_reuse": "No CC BY or equivalent redistribution grant was identified for the Supplemental Tables workbook. Only the fixed protein list and source-row locators are distributed. Local reproduction from the verified provider workbook produced both previous analytical CSVs byte-for-byte.",
+    "private_replay_counts": {
+      "fixed_proteins": 25,
+      "matched": 21,
+      "class_A_including_A_prime": 18,
+      "strict_A": 8,
+      "closer_to_one": 20
+    },
+    "public_workbook_withheld_source_cells": {
+      "S10 Candidates": 54,
+      "S11 Lead and harmonization": 3421,
+      "S12 Stage 1 Wald and FinnGen": 257,
+      "S13 Detectability and CIs": 471,
+      "S14 Proxy and alternate outcome": 42,
+      "S15 Stage 2 MR and instruments": 23694,
+      "S16 Cardiac colocalization": 108,
+      "S18 APOH lipid colocalization": 27,
+      "S19 Three published HF signals": 3,
+      "S20 Out-of-pool HF calibration": 24,
+      "S21 Lipid and iron comparators": 12,
+      "S23 GTEx liver and ventricle": 177,
+      "S24 Broadaway liver eQTL": 16,
+      "S27 External cohort check": 189
+    },
+    "public_pdf_change": "Page 10 uses a local reproduction notice for Figure S4. The other pages match the submission supplement text; STROBE-MR Page entries are retained.",
+    "supplemental_pdf_sha256": "ffc85038275f70aab051e5f9bc9e944a7baa97b7bf23eef0645e58567c62db6d",
+    "provider_inputs": "Source archives and direct provider association measurements are excluded. Instrument identifiers, derived MR and colocalization results, and access instructions remain.",
+    "security_review": "Publication tree, Office package metadata and PDF text and links screened for local paths, emails, credential patterns and raw archive formats. Authentication code refers to a user-supplied environment variable."
+  }
+}

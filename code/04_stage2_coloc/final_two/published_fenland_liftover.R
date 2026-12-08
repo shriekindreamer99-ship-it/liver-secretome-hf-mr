@@ -1,0 +1,20 @@
+suppressPackageStartupMessages(library(rtracklayer))
+
+root <- 'work/final_two'
+d <- read.csv(file.path(root,'published_fenland_b37.csv'),colClasses='character',na.strings=NULL)
+chain <- import.chain('work/b1/hg19ToHg38.over.chain')
+back <- import.chain('private_inputs/liftover/hg38ToHg19.over.chain')
+original <- GRanges(paste0('chr',d$chr37),IRanges(as.integer(d$pos37),width=1L),strand='+')
+converted <- liftOver(original,chain)
+stopifnot(all(lengths(converted)==1L))
+shown <- unlist(converted,use.names=FALSE)
+returned <- liftOver(shown,back)
+stopifnot(all(lengths(returned)==1L))
+stopifnot(all(original==unlist(returned,use.names=FALSE)))
+d$chr38 <- sub('^chr','',as.character(seqnames(shown)))
+d$pos38 <- start(shown)
+d$chain_strand <- as.character(strand(shown))
+d$ea <- ifelse(d$chain_strand=='+',d$a37,chartr('ACGT','TGCA',d$a37))
+d$oa <- ifelse(d$chain_strand=='+',d$b37,chartr('ACGT','TGCA',d$b37))
+d$eaf <- d$bx <- d$sx <- ''
+write.csv(d,file.path(root,'published_fenland_instruments.csv'),row.names=FALSE)

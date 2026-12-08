@@ -1,0 +1,28 @@
+{
+  "title": "Liver-Enriched Secreted Proteins and Heart Failure: Comparing Observational Associations With Mendelian Randomization Estimates",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "description": "Code, protocols, figure sources and derived outputs supporting a two-stage cis-pQTL Mendelian randomization and colocalization study of 117 liver-enriched circulating proteins for left ventricular mass and heart failure. Includes local reproduction of the post hoc CHS and AGES-RS check using source-row locators and the public versions of Supplemental Tables S10–S27. MIT applies to the software. Third-party data retain their source terms.",
+  "creators": [
+    {
+      "name": "Xing, Jincheng"
+    },
+    {
+      "name": "Shen, Jiaxu"
+    },
+    {
+      "name": "Zhou, Yixin"
+    },
+    {
+      "name": "Tao, Jiayu"
+    }
+  ],
+  "keywords": [
+    "Mendelian randomization",
+    "proteomics",
+    "heart failure",
+    "liver",
+    "reproducibility"
+  ],
+  "license": "mit"
+}

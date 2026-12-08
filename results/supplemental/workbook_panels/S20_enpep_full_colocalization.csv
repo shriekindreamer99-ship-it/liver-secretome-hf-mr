@@ -1,0 +1,2 @@
+gene,platform,assay,outcome,center,radius_bp,n_snps,pp_h0,pp_h1,pp_h2,pp_h3,pp_h4,passes,top_shared_candidate
+ENPEP,UKB_PPP,ENPEP:Q07075:OID30135:v1,hermes,110510288,500000,3193,4.59854757606386e-32,2.26877625213919e-18,2.02688456903934e-14,0.999999999999986,2.36514000780086e-16,False,4:110763487:C:T

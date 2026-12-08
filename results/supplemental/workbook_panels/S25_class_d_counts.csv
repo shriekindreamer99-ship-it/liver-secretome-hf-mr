@@ -1,0 +1,5 @@
+reason,count,genes
+observational_assay_unmatched,7,CD160|F12|FGF21|LPA|ORM1|PON3|SELENOP
+observational_target_unresolved,2,C8B|IL27
+outcome_position_missing,16,ALB|AMBP|APOA1|APOC3|CP|F9|FCN3|FGA|HAMP|ITIH4|RBP4|RNASE4|SERPINA7|SERPINC1|SERPIND1|THPO
+palindrome_frequency_ambiguous,3,APOC1|CFI|LRG1

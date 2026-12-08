@@ -1,0 +1,12 @@
+gene,ensembl_id,snp,variant_grch38,effect_allele,liver_se,liver_p,liver_n,lv_beta,lv_se,lv_p,lv_n,same_point_direction,dataset,status
+SELENOP,ENSG00000250722.5,rs10038285,chr5_42689438_G_A_b38,A,,,208,,,,386,False,GTEx_v8_dynamic_eqtl,exploratory_same_snp
+ITIH3,ENSG00000162267.12,rs2071044,chr3_52813585_C_T_b38,T,,,208,,,,386,False,GTEx_v8_dynamic_eqtl,exploratory_same_snp
+ITIH1,ENSG00000055957.10,rs1042779,chr3_52786995_A_G_b38,G,,,208,,,,,,GTEx_v8_dynamic_eqtl,LV_insufficient_expression
+APOH,ENSG00000091583.10,rs75003668,chr17_66199313_A_G_b38,G,,,208,,,,386,False,GTEx_v8_dynamic_eqtl,exploratory_same_snp
+AGT,ENSG00000135744.7,rs2071404,chr1_230715194_C_A_b38,A,,,208,,,,386,False,GTEx_v8_dynamic_eqtl,exploratory_same_snp
+LEAP2,ENSG00000164406.7,rs12515756,chr5_132903188_T_C_b38,C,,,208,,,,386,True,GTEx_v8_dynamic_eqtl,exploratory_same_snp
+NPW,ENSG00000183971.6,rs12921264,chr16_2020432_G_A_b38,A,,,208,,,,,,GTEx_v8_dynamic_eqtl,Liver_available|LV_insufficient_expression
+LPA,ENSG00000198670.11,rs56393506,chr6_160668275_C_T_b38,T,,,208,,,,,,GTEx_v8_dynamic_eqtl,Liver_available|LV_insufficient_expression
+MST1,ENSG00000173531.15,rs1131095,chr3_49676792_T_C_b38,C,,,208,,,,386,False,GTEx_v8_dynamic_eqtl,exploratory_same_snp
+C2,ENSG00000166278.14,rs3094662,chr6_31154168_A_C_b38,C,,,208,,,,386,False,GTEx_v8_dynamic_eqtl,exploratory_same_snp
+APOA2,ENSG00000158874.11,rs4073054,chr1_161230697_C_A_b38,A,,,208,,,,386,True,GTEx_v8_dynamic_eqtl,exploratory_same_snp

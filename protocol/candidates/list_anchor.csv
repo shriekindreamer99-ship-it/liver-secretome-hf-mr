@@ -1,0 +1,8 @@
+gene,ensembl_id,hpa_rna_tissue_specificity,hpa_tissue_specific_nTPM,hpa_secretome_location,uniprot,chr_hg38,gene_start_hg38,gene_end_hg38,hpa_version,hpa_download_date,source
+CP,ENSG00000047457,Tissue enriched,liver: 1750.2,Secreted to blood,P00450,3,149162410,149221829,26.0,2026-12-02,anchor
+FGF21,ENSG00000105550,Tissue enriched,liver: 79.4,Secreted to blood,Q9NSA1,19,48755524,48758333,26.0,2026-12-02,anchor
+HAMP,ENSG00000105697,Tissue enriched,liver: 3623.6,Secreted to blood,P81172,19,35280716,35285143,26.0,2026-12-02,anchor
+HP,ENSG00000257017,Tissue enriched,liver: 55848.1,Secreted to blood,P00738,16,72054505,72061055,26.0,2026-12-02,anchor
+HPX,ENSG00000110169,Tissue enriched,liver: 4942.7,Secreted to blood,P02790,11,6431049,6442617,26.0,2026-12-02,anchor
+SELENOP,ENSG00000250722,Group enriched,intestine: 1966.1;liver: 5860.1,Secreted to blood,P49908,5,42799880,42887392,26.0,2026-12-02,anchor
+TF,ENSG00000091513,Group enriched,liver: 7020.0;retina: 2256.7,Secreted to blood,P02787,3,133746040,133796641,26.0,2026-12-02,anchor

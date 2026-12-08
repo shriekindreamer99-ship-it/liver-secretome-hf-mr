@@ -1,0 +1,401 @@
+gene,ensembl_id,tissue,cell_type,cell_type_id,atlas_cells_or_nuclei,HPA_v26_nCPM,GEO,technique,HPA_panel_url
+AGT,ENSG00000135744,liver,Cholangiocytes,27,95,1076.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,Hepatocytes,66,2512,2238.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,Vascular endothelial cells,681,818,13,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,Hepatic stellate cells,599,33,6.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,Monocytes,80,299,10.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,Macrophages,74,375,16.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,Kupffer cells,602,224,23.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,T-cells,674,999,29.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,B-cells,540,101,55.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,Plasma cells,645,118,24.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+AGT,ENSG00000135744,liver,NK-cells,629,830,36.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/liver
+APOA2,ENSG00000158874,liver,Cholangiocytes,27,95,324.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,Hepatocytes,66,2512,53666,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,Vascular endothelial cells,681,818,147.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,Hepatic stellate cells,599,33,286,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,Monocytes,80,299,162.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,Macrophages,74,375,264.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,Kupffer cells,602,224,103,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,T-cells,674,999,185.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,B-cells,540,101,202.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,Plasma cells,645,118,103.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOA2,ENSG00000158874,liver,NK-cells,629,830,205.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/liver
+APOH,ENSG00000091583,liver,Cholangiocytes,27,95,164.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,Hepatocytes,66,2512,9458.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,Vascular endothelial cells,681,818,58.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,Hepatic stellate cells,599,33,59.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,Monocytes,80,299,68.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,Macrophages,74,375,108.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,Kupffer cells,602,224,115.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,T-cells,674,999,77.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,B-cells,540,101,110.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,Plasma cells,645,118,53,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+APOH,ENSG00000091583,liver,NK-cells,629,830,97.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/liver
+C2,ENSG00000166278,liver,Cholangiocytes,27,95,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,Hepatocytes,66,2512,8.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,Vascular endothelial cells,681,818,1.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,Hepatic stellate cells,599,33,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,Monocytes,80,299,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,Macrophages,74,375,0.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,Kupffer cells,602,224,3.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,T-cells,674,999,0.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,B-cells,540,101,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,Plasma cells,645,118,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+C2,ENSG00000166278,liver,NK-cells,629,830,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/liver
+CP,ENSG00000047457,liver,Cholangiocytes,27,95,31.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,Hepatocytes,66,2512,1554.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,Vascular endothelial cells,681,818,17.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,Hepatic stellate cells,599,33,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,Monocytes,80,299,21.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,Macrophages,74,375,18,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,Kupffer cells,602,224,18.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,T-cells,674,999,21.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,B-cells,540,101,36.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,Plasma cells,645,118,4.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+CP,ENSG00000047457,liver,NK-cells,629,830,22.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/liver
+FGF21,ENSG00000105550,liver,Cholangiocytes,27,95,2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,Hepatocytes,66,2512,8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,Vascular endothelial cells,681,818,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,Hepatic stellate cells,599,33,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,Monocytes,80,299,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,Macrophages,74,375,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,Kupffer cells,602,224,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,T-cells,674,999,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,B-cells,540,101,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,Plasma cells,645,118,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+FGF21,ENSG00000105550,liver,NK-cells,629,830,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/liver
+HAMP,ENSG00000105697,liver,Cholangiocytes,27,95,23.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,Hepatocytes,66,2512,3914.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,Vascular endothelial cells,681,818,20.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,Hepatic stellate cells,599,33,20,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,Monocytes,80,299,17.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,Macrophages,74,375,35.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,Kupffer cells,602,224,10.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,T-cells,674,999,24.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,B-cells,540,101,27.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,Plasma cells,645,118,19.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HAMP,ENSG00000105697,liver,NK-cells,629,830,31.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/liver
+HP,ENSG00000257017,liver,Cholangiocytes,27,95,581.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,Hepatocytes,66,2512,67380.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,Vascular endothelial cells,681,818,457.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,Hepatic stellate cells,599,33,458.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,Monocytes,80,299,464.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,Macrophages,74,375,715.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,Kupffer cells,602,224,694.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,T-cells,674,999,796.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,B-cells,540,101,709.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,Plasma cells,645,118,413.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+HP,ENSG00000257017,liver,NK-cells,629,830,960.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/liver
+ITIH1,ENSG00000055957,liver,Cholangiocytes,27,95,20.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,Hepatocytes,66,2512,1327.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,Vascular endothelial cells,681,818,5.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,Hepatic stellate cells,599,33,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,Monocytes,80,299,10.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,Macrophages,74,375,10.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,Kupffer cells,602,224,8.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,T-cells,674,999,3.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,B-cells,540,101,9.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,Plasma cells,645,118,4.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH1,ENSG00000055957,liver,NK-cells,629,830,14.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/liver
+ITIH3,ENSG00000162267,liver,Cholangiocytes,27,95,24.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,Hepatocytes,66,2512,981,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,Vascular endothelial cells,681,818,12.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,Hepatic stellate cells,599,33,46.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,Monocytes,80,299,22.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,Macrophages,74,375,22.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,Kupffer cells,602,224,18.9,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,T-cells,674,999,21.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,B-cells,540,101,73.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,Plasma cells,645,118,13.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+ITIH3,ENSG00000162267,liver,NK-cells,629,830,28.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/liver
+LEAP2,ENSG00000164406,liver,Cholangiocytes,27,95,74.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,Hepatocytes,66,2512,2038.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,Vascular endothelial cells,681,818,8.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,Hepatic stellate cells,599,33,13.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,Monocytes,80,299,10.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,Macrophages,74,375,16.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,Kupffer cells,602,224,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,T-cells,674,999,4.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,B-cells,540,101,13.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,Plasma cells,645,118,4.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LEAP2,ENSG00000164406,liver,NK-cells,629,830,5.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/liver
+LPA,ENSG00000198670,liver,Cholangiocytes,27,95,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,Hepatocytes,66,2512,84.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,Vascular endothelial cells,681,818,1.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,Hepatic stellate cells,599,33,6.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,Monocytes,80,299,1.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,Macrophages,74,375,0.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,Kupffer cells,602,224,1.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,T-cells,674,999,1.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,B-cells,540,101,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,Plasma cells,645,118,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+LPA,ENSG00000198670,liver,NK-cells,629,830,0.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/liver
+MST1,ENSG00000173531,liver,Cholangiocytes,27,95,7.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,Hepatocytes,66,2512,369,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,Vascular endothelial cells,681,818,5.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,Hepatic stellate cells,599,33,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,Monocytes,80,299,10.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,Macrophages,74,375,4.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,Kupffer cells,602,224,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,T-cells,674,999,5.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,B-cells,540,101,13.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,Plasma cells,645,118,5.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+MST1,ENSG00000173531,liver,NK-cells,629,830,5.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/liver
+NPW,ENSG00000183971,liver,Cholangiocytes,27,95,2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,Hepatocytes,66,2512,31.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,Vascular endothelial cells,681,818,1.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,Hepatic stellate cells,599,33,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,Monocytes,80,299,3.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,Macrophages,74,375,0.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,Kupffer cells,602,224,2.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,T-cells,674,999,3.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,B-cells,540,101,0,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,Plasma cells,645,118,9.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+NPW,ENSG00000183971,liver,NK-cells,629,830,2.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/liver
+SELENOP,ENSG00000250722,liver,Cholangiocytes,27,95,659.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,Hepatocytes,66,2512,3773.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,Vascular endothelial cells,681,818,789.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,Hepatic stellate cells,599,33,299.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,Monocytes,80,299,40.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,Macrophages,74,375,868.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,Kupffer cells,602,224,4094.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,T-cells,674,999,47.3,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,B-cells,540,101,115.2,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,Plasma cells,645,118,23,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+SELENOP,ENSG00000250722,liver,NK-cells,629,830,43.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/liver
+TF,ENSG00000091513,liver,Cholangiocytes,27,95,77.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,Hepatocytes,66,2512,8420.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,Vascular endothelial cells,681,818,36.8,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,Hepatic stellate cells,599,33,46.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,Monocytes,80,299,24.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,Macrophages,74,375,64.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,Kupffer cells,602,224,43.1,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,T-cells,674,999,41.7,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,B-cells,540,101,27.6,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,Plasma cells,645,118,26.5,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+TF,ENSG00000091513,liver,NK-cells,629,830,50.4,GSE115469,single cell,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/liver
+AGT,ENSG00000135744,heart muscle,Schwann cells,670,828,14.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Mesothelial cells,615,478,2.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Cardiomyocytes,15,34055,7.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Vascular endothelial cells,681,31545,6.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Lymphatic endothelial cells,608,719,5.2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Pericytes,641,17804,432.3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Vascular smooth muscle cells,682,2980,107.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Adipocytes,4,255,2.2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Fibroblasts,51,25730,11.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Mast cells,609,416,8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,Macrophages,74,18669,3.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,T-cells,674,1609,6.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,CDCs,552,31,7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+AGT,ENSG00000135744,heart muscle,NK-cells,629,173,4.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000135744-AGT/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Schwann cells,670,828,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Mesothelial cells,615,478,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Cardiomyocytes,15,34055,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Vascular endothelial cells,681,31545,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Lymphatic endothelial cells,608,719,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Pericytes,641,17804,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Vascular smooth muscle cells,682,2980,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Adipocytes,4,255,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Fibroblasts,51,25730,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Mast cells,609,416,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,Macrophages,74,18669,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,T-cells,674,1609,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOA2,ENSG00000158874,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000158874-APOA2/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Schwann cells,670,828,0.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Mesothelial cells,615,478,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Cardiomyocytes,15,34055,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Vascular endothelial cells,681,31545,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Lymphatic endothelial cells,608,719,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Pericytes,641,17804,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Vascular smooth muscle cells,682,2980,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Adipocytes,4,255,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Fibroblasts,51,25730,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Mast cells,609,416,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,Macrophages,74,18669,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,T-cells,674,1609,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+APOH,ENSG00000091583,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091583-APOH/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Schwann cells,670,828,0.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Mesothelial cells,615,478,5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Cardiomyocytes,15,34055,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Vascular endothelial cells,681,31545,0.2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Lymphatic endothelial cells,608,719,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Pericytes,641,17804,0.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Vascular smooth muscle cells,682,2980,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Adipocytes,4,255,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Fibroblasts,51,25730,2.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Mast cells,609,416,2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,Macrophages,74,18669,3.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,T-cells,674,1609,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+C2,ENSG00000166278,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000166278-C2/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Schwann cells,670,828,0.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Mesothelial cells,615,478,8.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Cardiomyocytes,15,34055,0.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Vascular endothelial cells,681,31545,20.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Lymphatic endothelial cells,608,719,1.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Pericytes,641,17804,1.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Vascular smooth muscle cells,682,2980,1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Adipocytes,4,255,2.2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Fibroblasts,51,25730,23.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Mast cells,609,416,1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,Macrophages,74,18669,2.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,T-cells,674,1609,1.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,CDCs,552,31,7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+CP,ENSG00000047457,heart muscle,NK-cells,629,173,4.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000047457-CP/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Schwann cells,670,828,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Mesothelial cells,615,478,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Cardiomyocytes,15,34055,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Vascular endothelial cells,681,31545,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Lymphatic endothelial cells,608,719,0.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Pericytes,641,17804,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Vascular smooth muscle cells,682,2980,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Adipocytes,4,255,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Fibroblasts,51,25730,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Mast cells,609,416,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,Macrophages,74,18669,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,T-cells,674,1609,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+FGF21,ENSG00000105550,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105550-FGF21/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Schwann cells,670,828,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Mesothelial cells,615,478,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Cardiomyocytes,15,34055,0.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Vascular endothelial cells,681,31545,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Lymphatic endothelial cells,608,719,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Pericytes,641,17804,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Vascular smooth muscle cells,682,2980,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Adipocytes,4,255,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Fibroblasts,51,25730,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Mast cells,609,416,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,Macrophages,74,18669,0.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,T-cells,674,1609,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HAMP,ENSG00000105697,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000105697-HAMP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Schwann cells,670,828,3.3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Mesothelial cells,615,478,192,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Cardiomyocytes,15,34055,1.2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Vascular endothelial cells,681,31545,1.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Lymphatic endothelial cells,608,719,2.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Pericytes,641,17804,2.3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Vascular smooth muscle cells,682,2980,1.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Adipocytes,4,255,24.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Fibroblasts,51,25730,1.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Mast cells,609,416,3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,Macrophages,74,18669,1.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,T-cells,674,1609,1.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+HP,ENSG00000257017,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000257017-HP/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Schwann cells,670,828,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Mesothelial cells,615,478,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Cardiomyocytes,15,34055,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Vascular endothelial cells,681,31545,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Lymphatic endothelial cells,608,719,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Pericytes,641,17804,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Vascular smooth muscle cells,682,2980,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Adipocytes,4,255,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Fibroblasts,51,25730,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Mast cells,609,416,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,Macrophages,74,18669,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,T-cells,674,1609,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH1,ENSG00000055957,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000055957-ITIH1/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Schwann cells,670,828,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Mesothelial cells,615,478,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Cardiomyocytes,15,34055,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Vascular endothelial cells,681,31545,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Lymphatic endothelial cells,608,719,3.2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Pericytes,641,17804,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Vascular smooth muscle cells,682,2980,22.3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Adipocytes,4,255,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Fibroblasts,51,25730,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Mast cells,609,416,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,Macrophages,74,18669,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,T-cells,674,1609,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+ITIH3,ENSG00000162267,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000162267-ITIH3/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Schwann cells,670,828,1.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Mesothelial cells,615,478,3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Cardiomyocytes,15,34055,3.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Vascular endothelial cells,681,31545,2.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Lymphatic endothelial cells,608,719,3.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Pericytes,641,17804,2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Vascular smooth muscle cells,682,2980,2.3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Adipocytes,4,255,1.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Fibroblasts,51,25730,2.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Mast cells,609,416,1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,Macrophages,74,18669,2.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,T-cells,674,1609,2.2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LEAP2,ENSG00000164406,heart muscle,NK-cells,629,173,4.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000164406-LEAP2/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Schwann cells,670,828,1.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Mesothelial cells,615,478,2.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Cardiomyocytes,15,34055,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Vascular endothelial cells,681,31545,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Lymphatic endothelial cells,608,719,0.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Pericytes,641,17804,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Vascular smooth muscle cells,682,2980,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Adipocytes,4,255,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Fibroblasts,51,25730,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Mast cells,609,416,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,Macrophages,74,18669,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,T-cells,674,1609,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+LPA,ENSG00000198670,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000198670-LPA/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Schwann cells,670,828,4.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Mesothelial cells,615,478,122.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Cardiomyocytes,15,34055,3.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Vascular endothelial cells,681,31545,4.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Lymphatic endothelial cells,608,719,6.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Pericytes,641,17804,2.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Vascular smooth muscle cells,682,2980,4.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Adipocytes,4,255,8.2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Fibroblasts,51,25730,4.3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Mast cells,609,416,8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,Macrophages,74,18669,3.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,T-cells,674,1609,1.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+MST1,ENSG00000173531,heart muscle,NK-cells,629,173,4.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000173531-MST1/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Schwann cells,670,828,1.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Mesothelial cells,615,478,2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Cardiomyocytes,15,34055,1.2,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Vascular endothelial cells,681,31545,0.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Lymphatic endothelial cells,608,719,0.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Pericytes,641,17804,1.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Vascular smooth muscle cells,682,2980,0.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Adipocytes,4,255,10.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Fibroblasts,51,25730,1.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Mast cells,609,416,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,Macrophages,74,18669,0.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,T-cells,674,1609,1.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+NPW,ENSG00000183971,heart muscle,NK-cells,629,173,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000183971-NPW/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Schwann cells,670,828,66.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Mesothelial cells,615,478,14.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Cardiomyocytes,15,34055,62.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Vascular endothelial cells,681,31545,57.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Lymphatic endothelial cells,608,719,56.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Pericytes,641,17804,55.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Vascular smooth muscle cells,682,2980,29.7,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Adipocytes,4,255,32.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Fibroblasts,51,25730,82.3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Mast cells,609,416,22.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,Macrophages,74,18669,541.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,T-cells,674,1609,21.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,CDCs,552,31,13.9,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+SELENOP,ENSG00000250722,heart muscle,NK-cells,629,173,21.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000250722-SELENOP/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Schwann cells,670,828,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Mesothelial cells,615,478,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Cardiomyocytes,15,34055,0.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Vascular endothelial cells,681,31545,1.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Lymphatic endothelial cells,608,719,0.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Pericytes,641,17804,1.3,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Vascular smooth muscle cells,682,2980,0.6,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Adipocytes,4,255,143.8,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Fibroblasts,51,25730,2.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Mast cells,609,416,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,Macrophages,74,18669,1.5,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,T-cells,674,1609,1.1,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,CDCs,552,31,0,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle
+TF,ENSG00000091513,heart muscle,NK-cells,629,173,2.4,GSE183852,single nuclei,https://www.proteinatlas.org/ENSG00000091513-TF/single+cell/heart+muscle

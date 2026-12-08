@@ -1,0 +1,26 @@
+protein,shah_seqid,s18_matched,s18_detail,s18_source_excel_row,s21_matched,s21_detail,s21_source_excel_row
+AFM,4763-31,True,Exact SeqId and gene symbol,59,True,Exact SeqId and gene symbol,81
+AHSG,3581-53,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+ANGPTL3,10391-1,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+APOA2,7127-3,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+APOF,12370-30,True,Exact SeqId and gene symbol,37,True,Exact SeqId and gene symbol,49
+ASGR1,5452-71,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+BCHE,15514-26,False,Exact SeqId absent from the S9 panel,,False,Exact SeqId absent from the S9 panel,
+C9,3060-43,True,Exact SeqId and gene symbol,103,True,Exact SeqId and gene symbol,110
+CCL15,18289-16,False,Exact SeqId absent from the S9 panel,,False,Exact SeqId absent from the S9 panel,
+EPO,5813-58,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+FCN2,13717-15,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+FGL1,5581-28,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+IGFALS,6605-17,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+IGFBP1,2771-35,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+ITIH1,7955-195,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+ITIH3,7145-1,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+KLKB1,4152-58,True,Exact SeqId and gene symbol,92,True,Exact SeqId and gene symbol,115
+PLG,3710-49,True,Exact SeqId and gene symbol,56,True,Exact SeqId and gene symbol,54
+PROC,2961-1,True,Exact SeqId and gene symbol,68,True,Exact SeqId and gene symbol,59
+SAA1,15515-2,False,Exact SeqId absent from the S9 panel,,False,Exact SeqId absent from the S9 panel,
+SAA2,18832-65,False,Exact SeqId absent from the S9 panel,,False,Exact SeqId absent from the S9 panel,
+SERPINA1,3580-25,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+SERPINA3,4153-11,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,
+SERPINA4,3449-58,True,Exact SeqId and gene symbol,89,True,Exact SeqId and gene symbol,69
+SERPINF2,3024-18,False,Exact SeqId not selected for this table,,False,Exact SeqId not selected for this table,

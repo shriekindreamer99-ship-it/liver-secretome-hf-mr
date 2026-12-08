@@ -1,0 +1,105 @@
+{
+  "retrieved": "2026-12-04",
+  "slices": [
+    {
+      "gene": "APOC3",
+      "phenocode": "30870",
+      "chr37": "11",
+      "frozen_pos37": 117220429,
+      "window_grch37": [
+        116720429,
+        117720429
+      ],
+      "observed_grch37": [
+        116697301,
+        117811063
+      ],
+      "regional_rows": 11014,
+      "exact_site_rows": 1,
+      "source": "https://pan-ukb-us-east-1.s3.amazonaws.com/sumstats_flat_files/biomarkers-30870-both_sexes-irnt.tsv.bgz",
+      "index_sha256": "404faa6d0019a9dbca469000ba2f35713addb21a8798ee73e7019cdefb872fa2",
+      "byte_range": [
+        1512692020,
+        1513650608
+      ],
+      "range_sha256": "8d1a1511176f22c0a532f2d5c3b4553ac28f995fdb0649267543f36a6c74bfcb",
+      "slice_sha256": "9e5efed1f7245b61c24ee89ff10f51b553fdc0b441315ac2541021fb40ed62f5",
+      "file": "work/final_addendum/pan_regions/APOC3_30870/region_grch37.tsv"
+    },
+    {
+      "gene": "PCSK9",
+      "phenocode": "30780",
+      "chr37": "1",
+      "frozen_pos37": 55505647,
+      "window_grch37": [
+        55005647,
+        56005647
+      ],
+      "observed_grch37": [
+        54996110,
+        56057574
+      ],
+      "regional_rows": 12045,
+      "exact_site_rows": 1,
+      "source": "https://pan-ukb-us-east-1.s3.amazonaws.com/sumstats_flat_files/biomarkers-30780-both_sexes-irnt.tsv.bgz",
+      "index_sha256": "1c7b8cd7b6649b6f4e214943a4492ddb8664e14df71ecb1633defaea88599ae9",
+      "byte_range": [
+        40744151,
+        41781840
+      ],
+      "range_sha256": "2a40483292cea7e15d755ae57ea4839cd348025ce421ba211eb005b210f71f75",
+      "slice_sha256": "ae09815634555b1a48643a43585fd00d17d785d98272811f74fbc662c6e0f393",
+      "file": "work/final_addendum/pan_regions/PCSK9_30780/region_grch37.tsv"
+    },
+    {
+      "gene": "ANGPTL3",
+      "phenocode": "30870",
+      "chr37": "1",
+      "frozen_pos37": 63099023,
+      "window_grch37": [
+        62599023,
+        63599023
+      ],
+      "observed_grch37": [
+        62580888,
+        63645691
+      ],
+      "regional_rows": 9118,
+      "exact_site_rows": 1,
+      "source": "https://pan-ukb-us-east-1.s3.amazonaws.com/sumstats_flat_files/biomarkers-30870-both_sexes-irnt.tsv.bgz",
+      "index_sha256": "404faa6d0019a9dbca469000ba2f35713addb21a8798ee73e7019cdefb872fa2",
+      "byte_range": [
+        46296763,
+        47118632
+      ],
+      "range_sha256": "620d4c1a0e6a4e3d9136cc002e40bbd235ae85037b69329d109035ae4b2b1fcd",
+      "slice_sha256": "40d21eadc1dc630e569a0f3d2366f83dda0daa701d3de13853dc92adf197e4bf",
+      "file": "work/final_addendum/pan_regions/ANGPTL3_30870/region_grch37.tsv"
+    },
+    {
+      "gene": "ANGPTL3",
+      "phenocode": "30780",
+      "chr37": "1",
+      "frozen_pos37": 63099023,
+      "window_grch37": [
+        62599023,
+        63599023
+      ],
+      "observed_grch37": [
+        62583379,
+        63646439
+      ],
+      "regional_rows": 9118,
+      "exact_site_rows": 1,
+      "source": "https://pan-ukb-us-east-1.s3.amazonaws.com/sumstats_flat_files/biomarkers-30780-both_sexes-irnt.tsv.bgz",
+      "index_sha256": "1c7b8cd7b6649b6f4e214943a4492ddb8664e14df71ecb1633defaea88599ae9",
+      "byte_range": [
+        46942993,
+        47773959
+      ],
+      "range_sha256": "c2991cfad16ab6f0ed1645ee9060b5286177dae872d65e0054acf7cffab434db",
+      "slice_sha256": "e93d53630a93f9e1cd818866056e58b9ded644a6b00773267cb6bfca83cb990d",
+      "file": "work/final_addendum/pan_regions/ANGPTL3_30780/region_grch37.tsv"
+    }
+  ]
+}

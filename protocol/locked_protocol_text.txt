@@ -1,0 +1,156 @@
+肝源性分泌蛋白 → LV mass / 心衰 MR 执行清单
+(锁定版)
+目标:找出肝脏分泌入血的蛋白中,遗传预测水平与左心室质量(LV mass)或心力衰竭(HF)相关者;
+重点核查 HAMP、SELENOP、TF、CP 等铁/硒相关分子。
+执行总则(给后端)
+  阶段按 A → B → C → D → E → F 顺序执行,阶段 A 存档前不得打开任何心脏结局文件。
+  遇到数据缺失、版本不一致、格式异常:记入偏离日志(见文末),不得静默替换数据或改阈值,
+  继续做不受影响的部分。
+  每个阶段结束输出指定文件,并在 run_log.md 记一行:日期、阶段、结果摘要。
+  带 ____ 的空格由人填写后才能开跑。
+0.   锁定规则表(开跑前填完,之后不改)
+ 项目                      取值
+ HPA  版本 / 下载日期         ____ / ____
+
+ 发现集 pQTL(deCODE)文件与版本 ____
+ 复现集 pQTL(UKB-PPP)文件与版本 ____
+ 肝脏 eQTL(GTEx 版本,肝脏)    ____
+
+ LD 参考面板                欧洲人群(如 1000G EUR),版本 ____
+ cis 窗口                 基因上下游 ±1 Mb
+ 工具变量 P 阈值 / F 阈值       P < 5e-8 / F > 10
+
+ 主分析 LD 阈值              r² < 0.1,使用考虑 LD 相关矩阵的广义
+                         IVW( MendelianRandomization::mr_ivw(...,
+                         correl = TRUE) )
+
+ 敏感性 LD 阈值                         普通 IVW
+                         r² < 0.001,
+
+ 多重检验                                                  结果表另标注是否
+                         FDR < 0.05(Benjamini-Hochberg);
+                         过 Bonferroni, 仅描述 不作判定
+                                           ,
+
+ 共定位                     coloc.abf ,窗口 ±500 kb,默认先验(p1=1e-4,p2=1e-
+                         4,p12=1e-5),PP.H4 > 0.8 为通过
+
+ 门槛检验判定                  肝脂肪 → LV mass 的 IVW P < 0.05 且加权中位数方向
+                         一致,视为"有信号"
+
+                                                                     Page 1 of 4
+结局 GWAS(跑前填好编号、样本量、族裔、是否含 UKB)
+ 结局                GWAS   编号 / 来源                 样本量 族裔 含 UKB?
+        主要)
+ LV mass(          ____                           ____   ____   ____
+
+ HF(主要,HERMES) ____                               ____      是
+                                                         ____
+
+ HF 敏感性(不含 UKB) FinnGen I9_HEARTFAIL,release ____ ____   芬兰 否
+ LVEF(次要,已下载)   ____                              ____   ____   ____
+
+ GLS(次要,已下载)    ____                              ____   ____   ____
+
+ 高血压性心脏病(次要) FinnGen 终点编号 ____                    ____   芬兰 否
+ 肝脂肪(已下载)       ____                              ____   ____   ____
+
+
+
+
+阶段 A:名单与工具变量(3–5 天,不碰结局)
+   A1  客观名单:从 HPA 筛选"肝脏富集 / 组富集(含肝脏)"且"分泌入血"的蛋白,记录版本与日
+    期。输出 list_objective.csv (基因名、Ensembl ID、HPA 分类)。
+    A2 假设锚定名单:HAMP、SELENOP、TF、CP、HP、HPX、FGF21。输出
+     list_anchor.csv ,与客观名单取并集,标注来源(客观 / 锚定 / 两者)。
+    A3 名单锁定:输出 list_locked.csv ,记录日期与文件哈希。此后不增删。
+    A4 pQTL 可用性核查(发现集优先,再看复现集):对每个蛋白,在 cis 窗口内按锁定规则取工具
+    变量。输出 iv_availability.csv ,列:基因、平台、独立 SNP 数(r² < 0.1 与 r² < 0.001 各
+    一列)、最强 SNP、F 值、最强 SNP 是否错义变异(标记"可能的表位效应")。
+    A5 肝脏 eQTL 补位:对没有可用 pQTL 的蛋白(如 HAMP),取 GTEx 肝脏 cis-eQTL 作替代暴
+    露,标注为"组织层暴露"。输出 iv_eqtl_fallback.csv 。
+    A6 汇总:输出 go_nogo_summary.md ,给出下列数字:名单总数、有 cis-pQTL 的蛋白数(主检
+    验池)、仅有肝脏 eQTL 的基因数(补充池)、两者都没有的蛋白数。
+Go / No-Go 判定(主检验池蛋白数)
+
+
+ 数量 动作
+ ≥ 10 继续阶段 B
+ 4–9  暂停,把 go_nogo_summary.md 回报给人,由人决定
+ ≤3   停损,不进入后续阶段
+
+
+
+                                                                       Page 2 of 4
+阶段 B:门槛检验——肝脂肪 → LV mass(1–2 天)
+  B1单变量 MR:肝脂肪 → LV mass,IVW、加权中位数、MR-Egger,输出
+  gate_univariable.csv 。
+  B2 判定:按锁定规则表判定"有信号 / 无信号"。
+     有信号:保留肝脂肪轴,进入 B3。
+     无信号:删除肝脂肪介导层与阶段 F 的中介分析,只做"蛋白 → 心脏"。
+  B3 多变量 MR(仅有信号时):肝脂肪 + SBP + BMI → LV mass,报告条件 F 统计量。同时报告
+  校正前后两套结果(血压可能是共病的一部分,校正后效应消失不等于没有作用)。若使用已校
+  正协变量的 GWAS 汇总统计,在方法中注明可能的对撞偏倚。输出 gate_mvmr.csv 。
+阶段 C:主分析 MR(2–3 周)
+  C1主检验池:有 cis-pQTL 的蛋白 → LV mass、HF(并列主要结局);次要结局 GLS、LVEF、
+  高血压性心脏病。
+     多 SNP:广义 IVW( correl = TRUE ),r² < 0.1。
+     单 SNP:Wald ratio,注明无法做异质性与 Egger 检验。
+     ≥ 3 SNP:加做加权中位数与 MR-Egger。
+     严格版(r² < 0.001)作敏感性。
+  C2 多重检验:仅在主检验池内做 FDR < 0.05。输出 mr_main_results.csv (含 beta、SE、
+  P、FDR、是否过 Bonferroni、SNP 数、方法)。
+  C3 补充池(肝脏 eQTL 替代暴露):单独分析,不并入主检验池的校正。输出
+  mr_eqtl_supplement.csv ,在报告中标注为"组织转录层补充分析"。
+  C4 HF 敏感性:用不含 UKB 的 HF(FinnGen)重复 C1,输出 mr_hf_nonUKB.csv 。
+  C5 样本重叠记录:对每组暴露—结局,记录重叠情况(UKB-PPP 与 UKB 结局重叠;deCODE 与
+  结局无重叠)。输出 sample_overlap.md 。
+阶段 D:证据阶梯(2–3 周,对 C2 中 FDR < 0.05 的蛋白,以及全部锚定名
+单蛋白)
+  D1与结局共定位: coloc.abf ,连续性状用 quant(提供 sdY 或 MAF 与 N),二分类用 cc;核对
+  效应尺度与先验。PP.H4 > 0.8 通过;PP.H3 偏高者标记"疑似不同变异"。
+  D2 肝脏来源:血浆 pQTL 与 GTEx 肝脏 eQTL 共定位,并核对效应方向是否一致。
+  D3 跨平台复现:在 UKB-PPP(或发现集的另一平台)重复 MR,核对方向与显著性。
+  D4 汇总证据阶梯表: evidence_ladder.csv ,每个蛋白四列:MR 显著 / 共定位 / 肝脏来源 /
+  复现,标 ✓ 或 ✗。
+
+
+                                                           Page 3 of 4
+阶段 E:MDE 与阴性写法(1 周)
+       对锚定名单(HAMP、SELENOP、TF、CP 等)无论阳性阴性,按现有 GWAS 样本量
+  E1 MDE:
+  与工具变量解释的方差,计算最小可检出效应及置信区间。输出 mde_table.csv 。
+  E2 阴性解读模板(二选一):
+     方向一致但区间宽:"现有样本量下无法排除中等程度的效应"。
+     估计接近零且 MDE 小:"在现有遗传工具下不支持该循环蛋白对心脏的强因果效应"。
+阶段 F:探索性分析(不进主线,放补充材料)
+  F1肝脏 vs 左心室 eQTL 方向比较:GTEx 同一候选基因、同一 SNP 在肝脏与左心室中的
+  eQTL 效应方向。输出 eqtl_liver_vs_LV.csv ,仅作为"肝降心升"的遗传类比,不作结论依
+  据。
+  F2 两步中介(仅阶段 B 判定有信号时):肝脂肪 → 铁指标(血清铁、转铁蛋白饱和度、铁蛋
+  白)→ LV mass。
+交付物清单
+list_locked.csv、 iv_availability.csv 、 iv_eqtl_fallback.csv 、
+go_nogo_summary.md 、 gate_univariable.csv 、 gate_mvmr.csv 、
+mr_main_results.csv 、 mr_eqtl_supplement.csv 、 mr_hf_nonUKB.csv 、
+sample_overlap.md 、 evidence_ladder.csv 、 mde_table.csv 、
+eqtl_liver_vs_LV.csv 、 run_log.md 、 deviation_log.md
+
+
+
+写作边界
+  小鼠 WB 仅作前言中的生物学动机;结论严格区分"小鼠组织蛋白"与"人类遗传预测的血浆蛋
+  白",不画等号。
+  任何分析结论都不依赖 WB 结果。
+  HAMP 等只有肝脏 eQTL 的分子,定位为补充证据,不作主结论。
+  蛋白组 MR 到心衰已有不少研究,写作应突出三点:肝来源证据、肝脂肪轴(如门槛通过)、
+  MDE 校准。
+
+
+偏离日志(deviation_log.md 模板)
+日期 阶段 偏离内容 原因 对结果的潜在影响
+
+
+
+                                                                    Page 4 of 4
+

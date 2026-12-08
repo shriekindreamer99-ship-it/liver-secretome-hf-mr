@@ -1,0 +1,6 @@
+observation_model,main_A,main_A_prime_subset,main_B,main_C,strict_A_A,strict_A_A_prime_subset,strict_A_B,strict_A_C,strict_A_strict_A_threshold_unmet,n
+aric_v3,12.0,1.0,0.0,0.0,10.0,1.0,0.0,0.0,2.0,12
+aric_v5,4.0,0.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,4
+fixed,23.0,1.0,2.0,0.0,21.0,1.0,2.0,0.0,2.0,25
+hunt3,2.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,2
+random,17.0,1.0,0.0,0.0,14.0,1.0,0.0,0.0,3.0,17

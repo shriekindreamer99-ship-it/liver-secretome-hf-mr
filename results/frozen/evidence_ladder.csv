@@ -1,0 +1,17 @@
+gene,batch,stage1_LV_mass_FDR,stage1_HERMES2_FDR,stage1_LV_mass_FDR_pass,stage1_HERMES2_FDR_pass,stage2_LV_mass_coloc,stage2_HERMES2_coloc,stage2_liver_source_coloc,stage2_LV_mass_cross_platform,stage2_HERMES2_cross_platform,stage2_FinnGen_HF_consistency,stage1_FinnGen_HF_consistency,status
+SELENOP,1,0.759985541384044,0.0439533617552144,✗,✓,✗,✗,✗,—,—,UKB_PPP:✓,consistent,阶段 2 已完成
+ITIH3,1,0.00299196685803928,0.0439533617552144,✓,✓,✗,✗,✗,✗,✗,UKB_PPP:✗ / deCODE:✓,consistent,阶段 2 已完成
+ITIH1,1,0.00120987830213078,0.0871580746253457,✓,✗,✗,✗,✗,✓（可能部分样本重叠）,✓（可能部分样本重叠）,UKB_PPP:✗ / deCODE:✗,discordant,阶段 2 已完成
+APOH,1,1,0.000287368613727257,✗,✓,✗,✓,✗,✗,✓（可能部分样本重叠）,UKB_PPP:✓ / deCODE:✗,discordant,阶段 2 已完成
+AGT,1,0.017474261943298,1,✓,✗,✗,✗,✗,✗,✗,UKB_PPP:✓ / deCODE:✗,discordant,阶段 2 已完成
+LEAP2,2,0.0486186738328773,0.959024603214707,✓,✗,✗,✗,✗,—,—,deCODE:✗,consistent,阶段 2 已完成
+NPW,2,0.00939978002889386,1,✓,✗,✗,✗,✗,—,—,deCODE:✓,discordant,阶段 2 已完成
+LPA,3,1,5.36397617724655e-17,✗,✓,✗,✗,✗,—,—,UKB_PPP:✗,discordant,阶段 2 已完成
+MST1,3,1,3.65078940183096e-06,✗,✓,✗,✓,✗,✗,✓（可能部分样本重叠）,UKB_PPP:✗ / deCODE:✗,discordant,阶段 2 已完成
+C2,3,0.00120987830213078,1,✓,✗,✗,✗,✗,✗,✗,UKB_PPP:✗ / deCODE:✓,discordant,阶段 2 已完成
+APOA2,3,1,0.0224999260287598,✗,✓,✗,✗,✗,—,—,UKB_PPP:✗ / deCODE:—,discordant,阶段 2 已完成
+HAMP,anchor_MDE,1,,✗,—,—,—,—,—,—,,not_evaluable,MDE 已完成
+TF,anchor_MDE,1,0.959024603214707,✗,✗,—,—,—,—,—,,discordant,MDE 已完成
+CP,anchor_MDE,1,,✗,—,—,—,—,—,—,,not_evaluable,MDE 已完成
+HP,anchor_MDE,0.875492786273924,1,✗,✗,—,—,—,—,—,,consistent,MDE 及去最强 SNP 敏感性完成
+FGF21,anchor_MDE,0.759985541384044,0.959024603214707,✗,✗,—,—,—,—,—,,discordant,MDE 已完成

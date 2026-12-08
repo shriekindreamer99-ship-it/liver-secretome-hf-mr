@@ -1,0 +1,11 @@
+{
+  "rule_sha256": "64d07d54e505559d66fcf6066a57287204a473abe459975d0098eb34c7d9953d",
+  "shah_source_sha256": "a5510127525f1b7988a991d0e35cd9b9f11d64141bfdb07b0a6934334825e88e",
+  "mapping_sha256": "f777772fb91c9ff492fe2067d6c5d9ca86f611b935f93fdca376fd7f986c3bbd",
+  "genetic_result_sha256": "48377b4d8db828bc6833e630092cf6f2fb64ec66235d8d8f1df0ea948648d603",
+  "p_adjustment": "Shah source Bonferroni",
+  "fixed_p_column": "fe.pval.bfAdj",
+  "n_frozen": 117,
+  "n_pairable": 89,
+  "n_observation_threshold_met": 25
+}

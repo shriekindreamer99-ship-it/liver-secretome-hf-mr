@@ -1,0 +1,172 @@
+English translation for reader convenience; the original dated record is authoritative
+
+Mendelian randomization of liver-derived secreted proteins for LV mass and
+heart failure: locked execution checklist
+
+Objective. Identify proteins secreted into the bloodstream by the liver whose
+genetically predicted levels are associated with left ventricular (LV) mass or
+heart failure (HF). Pay particular attention to iron- or selenium-related
+proteins such as HAMP, SELENOP, TF, and CP.
+
+General instructions for the analysis team
+
+- Follow stages A, B, C, D, E, and F in order. Do not open any cardiac outcome
+  file before archiving stage A.
+- Record missing data, version discrepancies, and format anomalies in the
+  deviation log. Do not silently substitute data or change thresholds.
+  Continue with unaffected work.
+- At the end of each stage, produce the specified files and add a row to
+  run_log.md with the date, stage, and a summary of the findings.
+- An analyst must complete the fields marked ____ before execution.
+
+0. Locked rules (complete before analysis and keep fixed thereafter)
+
+- HPA version and download date: ____ / ____.
+- Discovery pQTL (deCODE), file and version: ____.
+- Replication pQTL (UKB-PPP), file and version: ____.
+- Liver eQTL (GTEx liver release): ____.
+- LD reference panel: European ancestry (for example, 1000G EUR), version ____.
+- cis window: ±1 Mb upstream and downstream of the gene.
+- Instrument thresholds: P < 5 × 10^-8 and F > 10.
+- Primary LD threshold: r² < 0.1. Use generalized IVW with the LD correlation
+  matrix (MendelianRandomization::mr_ivw(..., correl = TRUE)).
+- Sensitivity LD threshold: r² < 0.001, with ordinary IVW.
+- Multiple testing: Benjamini–Hochberg FDR < 0.05. Report whether the
+  Bonferroni threshold is met as descriptive information only.
+- Colocalization: coloc.abf within ±500 kb with default priors (p1 = 10^-4,
+  p2 = 10^-4, p12 = 10^-5). PP.H4 > 0.8 passes.
+- Gate: a signal for liver fat to LV mass requires IVW P < 0.05 and a
+  weighted-median estimate with a concordant direction.
+
+Outcome GWAS (complete the accession, sample size, ancestry, and UK Biobank
+inclusion before analysis)
+
+Outcome                         GWAS/accession                 N      Ancestry   UKB
+LV mass (primary)               ____                           ____   ____       ____
+HF (primary, HERMES)             ____                           ____   ____       Yes
+HF sensitivity (no UKB)         FinnGen I9_HEARTFAIL, release ____    ____       Finnish     No
+LVEF (secondary, downloaded)     ____                           ____   ____       ____
+GLS (secondary, downloaded)      ____                           ____   ____       ____
+Hypertensive heart disease      FinnGen endpoint ____           ____   Finnish    No
+    (secondary)
+Liver fat (downloaded)          ____                           ____   ____       ____
+
+Stage A. Candidate list and instruments (3–5 days, with no outcome-data access)
+
+A1. Objective candidate list. Select HPA proteins that are liver-enriched or
+    group-enriched with the liver included, and secreted into the blood. Record
+    the version and date. Save list_objective.csv with gene names, Ensembl IDs,
+    and HPA classifications.
+A2. Hypothesis-driven anchors. HAMP, SELENOP, TF, CP, HP, HPX, and FGF21. Save
+    list_anchor.csv. Take its union with the objective list and label each
+    gene's origin as objective, anchor, or both.
+A3. Lock the list. Save list_locked.csv and record the date and the file hash.
+    Do not add or remove entries thereafter.
+A4. Assess pQTL availability in discovery first and replication second.
+    Select instruments for each protein within the cis window using the locked
+    rules. Save iv_availability.csv with the gene, platform, independent SNP
+    counts at r² < 0.1 and r² < 0.001, strongest SNP, F statistic, and whether
+    the strongest SNP is missense. Flag a possible epitope effect.
+A5. Liver eQTL fallback. For proteins without an available pQTL (for example,
+    HAMP), use a GTEx liver cis-eQTL as an alternative exposure and label it a
+    tissue-level exposure. Save iv_eqtl_fallback.csv.
+A6. Summary. Save go_nogo_summary.md with the total number of candidates, the
+    number with a cis-pQTL (primary pool), the number with only a liver eQTL
+    (supplementary pool), and the number with neither.
+
+Go/no-go criterion using the number of proteins in the primary pool. For 10 or
+more, continue to stage B. For 4–9, pause and return go_nogo_summary.md for an
+analyst decision. For 3 or fewer, stop before later stages.
+
+Stage B. Liver-fat gate for LV mass (1–2 days)
+
+B1. Run univariable MR of liver fat on LV mass using IVW, weighted median,
+    and MR-Egger. Save gate_univariable.csv.
+B2. Apply the locked signal/no-signal rule. If a signal is present, retain the
+    liver-fat axis and continue to B3. Otherwise, remove liver-fat mediation,
+    including the stage F mediation analysis, and retain only protein-to-
+    cardiac-outcome analyses.
+B3. Multivariable MR only if the gate passes. Model liver fat, SBP, and BMI
+    against LV mass. Report the conditional F statistic. Report results before
+    and after adjustment because blood pressure may be part of the comorbidity
+    profile and disappearance of the association after adjustment does not
+    establish the absence of an effect. If using covariate-adjusted GWAS
+    statistics, note possible collider bias in the Methods. Save gate_mvmr.csv.
+
+Stage C. Primary MR (2–3 weeks)
+
+C1. Analyze cis-pQTL proteins against the co-primary outcomes LV mass and HF.
+    Secondary outcomes are GLS, LVEF, and hypertensive heart disease.
+    With multiple SNPs, use generalized IVW at r² < 0.1 (correl = TRUE).
+    With one SNP, use the Wald ratio and note that heterogeneity and Egger
+    tests are unavailable. With at least three SNPs, also use weighted median
+    and MR-Egger. Use the strict r² < 0.001 version for sensitivity analysis.
+C2. Apply FDR < 0.05 within the primary pool only. Save mr_main_results.csv
+    with beta, SE, P, FDR, Bonferroni status, the SNP count, and the method.
+C3. Analyze the liver-eQTL supplementary pool separately from the primary
+    testing correction. Save mr_eqtl_supplement.csv and label it a supplementary
+    tissue transcription analysis.
+C4. Repeat C1 for HF using the FinnGen outcome, which excludes UK Biobank.
+    Save mr_hf_nonUKB.csv.
+C5. Record sample overlap for every exposure–outcome pair. The original
+    protocol lists UKB-PPP as overlapping UK Biobank outcomes and deCODE as not
+    overlapping the outcomes. Save sample_overlap.md.
+
+Stage D. Evidence ladder (2–3 weeks, for proteins passing FDR < 0.05 in C2
+and for all anchors)
+
+D1. Colocalization with the outcome. Use coloc.abf with quant for continuous
+    traits (supply sdY, or MAF and N) and cc for binary traits. Check effect
+    scales and priors. PP.H4 > 0.8 passes. Flag high PP.H3 as possible distinct
+    variants.
+D2. Liver origin. Colocalize plasma pQTL with GTEx liver eQTL, and check
+    whether the directions agree.
+D3. Cross-platform replication. Repeat MR in UKB-PPP or another platform
+    relative to discovery and compare direction and significance.
+D4. Save evidence_ladder.csv with one row per protein and four columns:
+    MR significance, colocalization, liver origin, and replication. Mark each
+    item with a check or cross.
+
+Stage E. Minimum detectable effect (MDE) and interpretation of negative
+findings (1 week)
+
+E1. For anchors, including HAMP, SELENOP, TF, and CP, calculate the MDE and
+    confidence interval from GWAS sample size and instrument-explained variance
+    regardless of result direction or significance. Save mde_table.csv.
+E2. Choose the appropriate interpretation for negative findings. If the
+    direction agrees but the interval is wide, state that moderate effects
+    cannot be excluded at the available sample size. If the estimate is close
+    to zero and the MDE is small, state that the available genetic instruments
+    do not support a strong causal effect of that circulating protein on the
+    heart.
+
+Stage F. Exploratory analyses (supplementary only)
+
+F1. Compare GTEx eQTL directions between liver and left ventricle for the same
+    candidate genes and SNPs. Save eqtl_liver_vs_LV.csv. Use this only as a
+    genetic analogy for lower liver and higher cardiac expression, without
+    relying on it for inference.
+F2. Two-step mediation only if stage B passes. Test the pathway from liver
+    fat to iron traits (serum iron, transferrin saturation, ferritin) to LV mass.
+
+Deliverables
+
+list_locked.csv, iv_availability.csv, iv_eqtl_fallback.csv, go_nogo_summary.md,
+gate_univariable.csv, gate_mvmr.csv, mr_main_results.csv, mr_eqtl_supplement.csv,
+mr_hf_nonUKB.csv, sample_overlap.md, evidence_ladder.csv, mde_table.csv,
+eqtl_liver_vs_LV.csv, run_log.md, and deviation_log.md.
+
+Writing boundaries
+
+Use mouse western blots only as biological motivation in the Introduction.
+Distinguish mouse tissue protein from genetically predicted plasma protein in
+humans. No analytical conclusion depends on the western blot findings.
+Molecules with liver eQTL only, including HAMP under that condition, supply
+supplementary evidence and do not support the primary conclusions.
+To distinguish the paper from existing proteome-wide HF MR studies, emphasize
+evidence of liver origin, the liver-fat axis if the gate passes, and MDE
+calibration.
+
+Deviation log template (deviation_log.md)
+
+Date | Stage | Deviation | Reason | Potential impact on the results

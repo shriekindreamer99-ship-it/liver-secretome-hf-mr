@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript."
+title: "Liver-Enriched Secreted Proteins and Heart Failure: Comparing Observational Associations With Mendelian Randomization Estimates"
+type: software
+abstract: >-
+  Code, protocols, figure sources and derived outputs supporting a two-stage cis-pQTL Mendelian randomization and colocalization study of 117 liver-enriched circulating proteins for left ventricular mass and heart failure. Includes local reproduction of the post hoc CHS and AGES-RS check using source-row locators and the public versions of Supplemental Tables S10–S27. MIT applies to the software. Third-party data retain their source terms.
+version: "v1.0.0"
+license: MIT
+authors:
+  - family-names: "Xing"
+    given-names: "Jincheng"
+  - family-names: "Shen"
+    given-names: "Jiaxu"
+  - family-names: "Zhou"
+    given-names: "Yixin"
+  - family-names: "Tao"
+    given-names: "Jiayu"

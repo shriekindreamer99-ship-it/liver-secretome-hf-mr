@@ -1,0 +1,10 @@
+Record,Count,Pool or sentinel
+Starting list,141,"All candidates, including 7 prespecified anchors"
+Main cis-pQTL pool,117,112 confirmed initially plus five candidates resolved during instrument review
+Liver-eQTL-only pool,5,Separate tool records
+Excluded,19,No qualifying instrument under the prespecified rules
+APOC4,1,rs73045691
+LIPC,1,rs1077835
+MASP2,1,rs9430347
+ORM2,1,rs550478926
+PROZ,1,rs559054

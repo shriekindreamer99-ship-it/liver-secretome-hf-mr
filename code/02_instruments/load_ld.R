@@ -1,0 +1,32 @@
+suppressPackageStartupMessages({
+  library(Rsamtools)
+  library(data.table)
+  library(GenomicRanges)
+})
+args <- commandArgs(trailingOnly=TRUE)
+chr <- args[1]
+positions <- fread("work/candidates.csv", select=c("chr","pos"), colClasses=c(chr="character"))
+pos <- sort(unique(positions[chr == args[1], pos]))
+stopifnot(length(pos) > 0)
+stem <- file.path("work/ld", paste0("chr",chr))
+if (file.exists(paste0(stem,".vcf"))) quit()
+base <- paste0("https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/",
+               "1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV/")
+filename <- paste0("1kGP_high_coverage_Illumina.chr",chr,".filtered.SNV_INDEL_SV_phased_panel.vcf.gz")
+url <- paste0(base, filename)
+index <- paste0(stem,".vcf.gz.tbi")
+if (!file.exists(index)) {
+  remote_index <- paste0(url, ".tbi")
+  res <- system2("curl", c("-fsSL","--retry","2","--max-time","35",remote_index,"-o",paste0(index,".tmp")))
+  if (res != 0L) stop("Failed to download tabix index: ", remote_index)
+  if (!file.rename(paste0(index,".tmp"),index)) stop("Index rename failed")
+}
+f <- TabixFile(url, index=index)
+h <- headerTabix(f)
+chrom <- paste0("chr",chr)
+if (!chrom %in% h$seqnames) stop("Chromosome absent in reference VCF")
+reg <- GRanges(chrom, IRanges(pos, pos))
+v <- scanTabix(f, param=reg)
+writeLines(c(h$header,unique(unlist(v))), paste0(stem,".vcf.tmp"))
+if (!file.rename(paste0(stem,".vcf.tmp"),paste0(stem,".vcf"))) stop("VCF rename failed")
+cat(chr, length(pos), sum(lengths(v) != 0L), "\n")

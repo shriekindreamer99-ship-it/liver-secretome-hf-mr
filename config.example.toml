@@ -1,0 +1,4 @@
+# Resolve relative paths from the selected TOML file. Copy it to a local working location.
+workspace = "../liver-secretome-mr-work"
+# Font files for the optional manuscript PDF and workbook, if available locally.
+# font_directory = "licensed-times-new-roman"

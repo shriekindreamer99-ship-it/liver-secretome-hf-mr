@@ -1,0 +1,25 @@
+Platform,LD set,Estimator,k,Outcome and scale,Effect (95% CI),P,FinnGen concordance
+deCODE,r² < 0.1,generalized IVW,39,LV mass β (SD),−0.004 (−0.021 to 0.012),0.62,—
+deCODE,r² < 0.1,generalized IVW,22,HERMES2 RR,0.962 (0.944 to 0.979),2.3 × 10⁻⁵,—
+deCODE,r² < 0.1,generalized IVW,33,FinnGen OR,0.940 (0.908 to 0.972),3.6 × 10⁻⁴,discordant
+deCODE,r² < 0.001,IVW,15,LV mass β (SD),−0.008 (−0.026 to 0.010),0.40,—
+deCODE,r² < 0.001,IVW,4,HERMES2 RR,0.959 (0.944 to 0.974),1.2 × 10⁻⁷,—
+deCODE,r² < 0.001,IVW,10,FinnGen OR,0.930 (0.894 to 0.968),3.8 × 10⁻⁴,discordant
+UKB-PPP,r² < 0.1,generalized IVW,54,LV mass β (SD),−0.003 (−0.020 to 0.014),0.74,—
+UKB-PPP,r² < 0.1,generalized IVW,47,HERMES2 RR,0.958 (0.942 to 0.973),8.9 × 10⁻⁸,—
+UKB-PPP,r² < 0.1,generalized IVW,55,FinnGen OR,0.953 (0.923 to 0.985),0.0038,consistent
+UKB-PPP,r² < 0.001,IVW,8,LV mass β (SD),−0.003 (−0.022 to 0.016),0.77,—
+UKB-PPP,r² < 0.001,IVW,5,HERMES2 RR,0.963 (0.937 to 0.989),0.0057,—
+UKB-PPP,r² < 0.001,IVW,7,FinnGen OR,0.943 (0.902 to 0.987),0.012,consistent
+deCODE,r² < 0.001,weighted median,10,FinnGen OR,0.921 (0.886 to 0.958),4.2 × 10⁻⁵,—
+deCODE,r² < 0.001,MR-Egger,10,FinnGen OR,0.913 (0.851 to 0.980),0.018,—
+UKB-PPP,r² < 0.001,weighted median,7,FinnGen OR,0.899 (0.853 to 0.948),7.3 × 10⁻⁵,—
+UKB-PPP,r² < 0.001,MR-Egger,7,FinnGen OR,0.888 (0.809 to 0.976),0.023,—
+deCODE,r² < 0.001,weighted median,4,HERMES2 RR,0.960 (0.945 to 0.975),1.8 × 10⁻⁷,—
+deCODE,r² < 0.001,MR-Egger,4,HERMES2 RR,0.956 (0.902 to 1.013),0.080,—
+UKB-PPP,r² < 0.001,weighted median,5,HERMES2 RR,0.962 (0.944 to 0.980),5.3 × 10⁻⁵,—
+UKB-PPP,r² < 0.001,MR-Egger,5,HERMES2 RR,0.928 (0.885 to 0.974),0.016,—
+deCODE,r² < 0.001,weighted median,15,LV mass β (SD),−0.005 (−0.022 to 0.013),0.58,—
+deCODE,r² < 0.001,MR-Egger,15,LV mass β (SD),−0.004 (−0.036 to 0.027),0.76,—
+UKB-PPP,r² < 0.001,weighted median,8,LV mass β (SD),−0.007 (−0.028 to 0.014),0.53,—
+UKB-PPP,r² < 0.001,MR-Egger,8,LV mass β (SD),−0.014 (−0.057 to 0.030),0.47,—

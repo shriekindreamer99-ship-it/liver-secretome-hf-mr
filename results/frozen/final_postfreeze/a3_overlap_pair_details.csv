@@ -1,0 +1,78 @@
+analysis_status,dataset_1,dataset_2,overlap,basis
+冻结后补充,deCODE,LV mass,无共同队列,已知来源队列不同
+冻结后补充,deCODE,HERMES2 HF,可能部分,共同冰岛 deCODE，个体交集人数未发布
+冻结后补充,deCODE,FinnGen HF,无共同队列,已知来源队列不同
+冻结后补充,deCODE,LVEF,无共同队列,已知来源队列不同
+冻结后补充,deCODE,GLS,无共同队列,已知来源队列不同
+冻结后补充,deCODE,FinnGen HHD,无共同队列,已知来源队列不同
+冻结后补充,deCODE,Haas,无共同队列,已知来源队列不同
+冻结后补充,deCODE,Pan-UKB lipids,无共同队列,已知来源队列不同
+冻结后补充,deCODE,Bell iron,可能部分,共同冰岛 deCODE，个体交集人数未发布
+冻结后补充,UKB-PPP,LV mass,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,UKB-PPP,HERMES2 HF,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,UKB-PPP,FinnGen HF,无共同队列,已知来源队列不同
+冻结后补充,UKB-PPP,LVEF,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,UKB-PPP,GLS,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,UKB-PPP,FinnGen HHD,无共同队列,已知来源队列不同
+冻结后补充,UKB-PPP,Haas,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,UKB-PPP,Pan-UKB lipids,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,UKB-PPP,Bell iron,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,GTEx liver,LV mass,无共同队列,已知来源队列不同
+冻结后补充,GTEx liver,HERMES2 HF,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,GTEx liver,FinnGen HF,无共同队列,已知来源队列不同
+冻结后补充,GTEx liver,LVEF,无共同队列,已知来源队列不同
+冻结后补充,GTEx liver,GLS,无共同队列,已知来源队列不同
+冻结后补充,GTEx liver,FinnGen HHD,无共同队列,已知来源队列不同
+冻结后补充,GTEx liver,Haas,无共同队列,已知来源队列不同
+冻结后补充,GTEx liver,Pan-UKB lipids,无共同队列,已知来源队列不同
+冻结后补充,GTEx liver,Bell iron,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Broadaway liver,LV mass,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Broadaway liver,HERMES2 HF,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Broadaway liver,FinnGen HF,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Broadaway liver,LVEF,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Broadaway liver,GLS,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Broadaway liver,FinnGen HHD,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Broadaway liver,Haas,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Broadaway liver,Pan-UKB lipids,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Broadaway liver,Bell iron,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,Haas,LV mass,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Haas,HERMES2 HF,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Haas,FinnGen HF,无共同队列,已知来源队列不同
+冻结后补充,Haas,LVEF,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Haas,GLS,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Haas,FinnGen HHD,无共同队列,已知来源队列不同
+冻结后补充,Haas,Haas,同一数据源,本表引用同一发布的同一表型
+冻结后补充,Haas,Pan-UKB lipids,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Haas,Bell iron,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,FinnGen NAFLD,LV mass,无共同队列,已知来源队列不同
+冻结后补充,FinnGen NAFLD,HERMES2 HF,可能部分,共同 FinnGen，发布代次或表型不同，个体交集未知
+冻结后补充,FinnGen NAFLD,FinnGen HF,可能部分,共同 FinnGen，发布代次或表型不同，个体交集未知
+冻结后补充,FinnGen NAFLD,LVEF,无共同队列,已知来源队列不同
+冻结后补充,FinnGen NAFLD,GLS,无共同队列,已知来源队列不同
+冻结后补充,FinnGen NAFLD,FinnGen HHD,可能部分,共同 FinnGen，发布代次或表型不同，个体交集未知
+冻结后补充,FinnGen NAFLD,Haas,无共同队列,已知来源队列不同
+冻结后补充,FinnGen NAFLD,Pan-UKB lipids,无共同队列,已知来源队列不同
+冻结后补充,FinnGen NAFLD,Bell iron,无已知重叠,发布队列名录未列出共同队列，个体交集未核实
+冻结后补充,HERMES2 HF,LV mass,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,HERMES2 HF,HERMES2 HF,同一数据源,本表引用同一发布的同一表型
+冻结后补充,HERMES2 HF,FinnGen HF,可能部分,共同 FinnGen，发布代次或表型不同，个体交集未知
+冻结后补充,HERMES2 HF,LVEF,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,HERMES2 HF,GLS,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,HERMES2 HF,FinnGen HHD,可能部分,共同 FinnGen，发布代次或表型不同，个体交集未知
+冻结后补充,HERMES2 HF,Haas,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,HERMES2 HF,Pan-UKB lipids,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,HERMES2 HF,Bell iron,可能部分,共同冰岛 deCODE，个体交集人数未发布
+冻结后补充,Pereira HERMES/MVP HF,LV mass,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Pereira HERMES/MVP HF,HERMES2 HF,可能部分,旧 HERMES/MVP 与 HERMES2 共享来源，实际个体交集未知
+冻结后补充,Pereira HERMES/MVP HF,FinnGen HF,未核实,当前未能核实此组合的个体交集或共同队列
+冻结后补充,Pereira HERMES/MVP HF,LVEF,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Pereira HERMES/MVP HF,GLS,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Pereira HERMES/MVP HF,FinnGen HHD,未核实,当前未能核实此组合的个体交集或共同队列
+冻结后补充,Pereira HERMES/MVP HF,Haas,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Pereira HERMES/MVP HF,Pan-UKB lipids,可能部分,共同 UKB，个体交集人数未发布
+冻结后补充,Pereira HERMES/MVP HF,Bell iron,未核实,当前未能核实此组合的个体交集或共同队列
+冻结后补充,GTEx liver,GTEx heart,可能部分,同一 GTEx v8 供体库，各组织筛选不同，未数实际交集
+冻结后补充,deCODE,Broadaway liver,无已知重叠,已有文献列不同来源队列
+冻结后补充,UKB-PPP,Broadaway liver,无已知重叠,已有文献列不同来源队列
+冻结后补充,UKB-PPP,Organ imaging,可能部分,跨器官研究使用同一 UKB-PPP 测量平台及 UKB 影像，研究分组和个体交集未核实
+冻结后补充,LV mass,Organ imaging,可能部分,两者使用 UKB 心脏 MRI，纳入和 QC 规则不同

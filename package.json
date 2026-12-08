@@ -1,0 +1,7 @@
+{
+  "name": "liver-secretome-mr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rendering dependencies for the frozen research release",
+  "dependencies": {"pptxgenjs": "4.0.1"}
+}

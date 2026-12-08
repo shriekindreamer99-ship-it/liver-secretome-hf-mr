@@ -1,0 +1,6 @@
+gene,published,hermes,finngen,proxy,hermes_note,finngen_note,source
+APOH,0.96 | H4 0.89,Lead 0.957 (0.938–0.975),Lead 0.904 (0.858–0.952),Direct lead used,PP.H4 ≈ 0.998,Concordance rule unmet,Rasooly 2023 Table 2 and frozen post-freeze coverage audit
+APOC3,1.19 | H4 0.99,Other cis SNP 1.124 (1.054–1.199),Other cis SNP 0.990 (0.889–1.103),"HERMES2 NA
+FinnGen ≈1.092 (0.895–1.332)",Frozen lead NA,Frozen lead NA,Rasooly 2023 Table 2 and frozen post-freeze coverage audit
+ITIH4,1.13 | H4 0.97,Other cis SNP 1.197 (1.075–1.333),Lead 1.209 (0.860–1.699),"HERMES2 NA
+FinnGen direct lead used",Frozen lead NA,CI includes 1,Rasooly 2023 Table 2 and frozen post-freeze coverage audit

@@ -1,0 +1,8 @@
+analysis_status,gene,ensembl_id,objective,anchor,final_status,reason,stage_A_decode,stage_A_ukb_ppp,final_decode_cis,final_ukb_ppp_cis,gtex_liver_status,main_assay,main_lead,supplement_lead
+冻结后补充,CP,ENSG00000047457,True,True,main_stage_A,论文暴露资料已确认合格 cis-pQTL,confirmed,not_on_platform,,,,17453_34,rs181648651,
+冻结后补充,FGF21,ENSG00000105550,True,True,main_stage_A,论文暴露资料已确认合格 cis-pQTL,not_on_platform,confirmed,,,,FGF21:Q9NSA1:OID21402:v1,rs838131,
+冻结后补充,HAMP,ENSG00000105697,True,True,main_stage_A,论文暴露资料已确认合格 cis-pQTL,confirmed,not_on_platform,,,,3504_58,rs185716928,
+冻结后补充,HP,ENSG00000257017,True,True,main_stage_A,论文暴露资料已确认合格 cis-pQTL,confirmed,not_on_platform,,,,3054_3,rs217184,
+冻结后补充,HPX,ENSG00000110169,True,True,excluded_p8,P8 在已测平台完整 cis 中无达标蛋白工具，GTEx 肝脏 eQTL 未达阈值,pQTL_unresolved,not_on_platform,complete,not_measured,no_usable_eQTL,,,
+冻结后补充,SELENOP,ENSG00000250722,True,True,main_stage_A,论文暴露资料已确认合格 cis-pQTL,not_on_platform,confirmed,,,,SELENOP:P49908:OID30745:v1,rs10038285,
+冻结后补充,TF,ENSG00000091513,True,True,main_stage_A,论文暴露资料已确认合格 cis-pQTL,confirmed,confirmed,,,,4162_54,rs8177245,

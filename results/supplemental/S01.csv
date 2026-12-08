@@ -1,0 +1,17 @@
+Dataset,Release,Use,Study or analysis population,Coordinates,Access or citation
+HPA,v26.0,Candidate and expression annotations,Human tissue and cell atlas,Release gene boundaries,HPA release files and source study [3]
+deCODE,SomaScan v4 ST01/ST02 and relevant regional releases,Circulating pQTL,"Icelandic discovery study, 35,559 overall",GRCh38,Published tables and release-specific archive request [10]
+UKB-PPP,Olink Explore 3072 EUR ST3/ST9 plus selected full cis assays,Circulating pQTL,"34,557 European participants in discovery",GRCh38,Published tables and controlled archive routes where applicable [11]
+GTEx,v8 Liver and Heart Left Ventricle,"Liver eQTL, liver–left ventricle direction comparison, and bulk RNA expression","Liver eQTL n=208, use tissue-specific sample sizes",GRCh38,GTEx and EMBL-EBI eQTL releases [21]
+1000 Genomes,"NYGC 30×, 20220422_3202","LD, frequencies and display LD",503 EUR,GRCh38,IGSR 30× release [12]
+MRI liver fat,Haas GCST90029073,"Liver-fat criterion exposure, exploratory given overlap","UK Biobank imaging, 32,974",GRCh37 source,GWAS Catalog / study release [13]
+NAFLD,FinnGen R13 NAFLD,Backup liver-fat criterion exposure,"3,943 cases, 496,243 controls",GRCh38,FinnGen R13 release manifest [14] (cohort paper)
+LV mass (non-indexed),GCST90797578,Primary outcome and liver-fat criterion outcome,"EUR UKB CMR, 56,204 registered, 56,210 in queried harmonized rows",GRCh38 harmonized,GWAS Catalog [15]
+Overall HF,HERMES2 Pheno1 EUR FORMAT-METAL,Primary HF outcome,"139,533 cases, 1,568,809 controls",GRCh37,Cardiovascular Disease Knowledge Portal [16]
+Strict HF,FinnGen R12 I9_HEARTFAIL,Concordance and alternate coverage,"37,653 cases, 462,695 controls",GRCh38,FinnGen R12 manifest [14] (cohort paper)
+Incident HF protein associations,"Shah Source Data, Supplemental Figure 4 and Figure 2a and 2b sheets",Observational comparison,"ARIC visit 3, ARIC visit 5, HUNT 3",Not applicable,Publication Source Data [4]
+Incident HF protein associations,"Njoroge et al., supplemental S8 (cohort-specific) and S9 (pooled)","External check. HR per SD of log₂-transformed, standardized aptamer abundance","CHS: 3,368 participants, 1,150 incident HF events. AGES-RS: 5,231 participants, 440 incident HF events",Not applicable,Publication supplemental tables [5]
+Pan-UKB biomarkers,"EUR both sexes IRNT, 30640/30780/30870",APOH lipid colocalization and biological comparators,"ApoB n=399,003, LDL-C n=400,223, triglycerides n=400,639","GRCh37 source, harmonized regions in GRCh38 where used",Pan-UKB [25]
+Broadaway liver eQTL,Zenodo v2 marginal and isolated conditional archives,Exploratory liver colocalization,"Four EUR cohorts, up to 1,183",GRCh37 source,Zenodo 20433104 [22]
+Published HF references,"Rasooly et al., Table 2 and Supplemental Data 6, 9 and 10",Direction and calibration comparators,Fenland proteomics and HERMES/MVP sources,As reported,Study supplement [7]
+Serum iron,Bell et al. published EUR GWAS,Availability check for HAMP,"163,511, no usable local exact outcome result",GRCh38,Study release [33]

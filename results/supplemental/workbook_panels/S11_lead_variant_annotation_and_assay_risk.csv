@@ -1,0 +1,182 @@
+gene,platform,assay,anchor,scope,lead_snp,chr,pos_hg38,ref,alt,target_gene_missense,mark,vep_target_gene_terms,vep_locus_most_severe,decode_st02_same_gene_pav,decode_st02_other_gene_pav,decode_st02_row,risk
+A1BG,deCODE,16561_9,no,Provisional lead from initial screening,rs145144275,19,58350442,A,G,yes,†,downstream_gene_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant,missense_variant,Y,Y,15081,Possible epitope effect
+A1BG,UKB_PPP,A1BG:P04217:OID30771:v1,no,Provisional lead from initial screening,rs145144275,19,58350442,A,G,yes,†,downstream_gene_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant,missense_variant,,,,Possible epitope effect
+AFM,deCODE,4763_31,no,Provisional lead from initial screening,rs72858937,4,73539253,C,T,no,,,upstream_gene_variant,Y,N,21238,Same-target PAV flagged in source study; possible binding effect
+AFP,UKB_PPP,AFP:P02771:OID20978:v1,no,Provisional lead from initial screening,rs12506899,4,73453566,T,G,no,,intron_variant|non_coding_transcript_exon_variant|non_coding_transcript_variant,non_coding_transcript_exon_variant,,,,
+AGT,deCODE,3484_60,no,Provisional lead from initial screening,rs2071404,1,230715194,C,A,no,,intron_variant|upstream_gene_variant,intron_variant,N,N,4327,
+AGT,UKB_PPP,AGT:P01019:OID30709:v1,no,Provisional lead from initial screening,rs4762,1,230710231,G,A,yes,†,NMD_transcript_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,,,,Possible epitope effect
+AHSG,deCODE,3581_53,no,Provisional lead from initial screening,rs4686790,3,186604193,G,T,no,,,intron_variant,N,N,20686,
+AHSG,UKB_PPP,AHSG:P02765:OID30706:v1,no,Provisional lead from initial screening,rs1900618,3,186620346,C,T,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant,intron_variant,,,,
+ALB,deCODE,18380_78,no,full_cis,rs144704490,4,73794800,A,T,no,,,intron_variant,,,,
+AMBP,deCODE,15453_3,no,Provisional lead from initial screening,rs1766098,9,114333484,A,G,no,,,3_prime_UTR_variant,N,N,27244,
+AMBP,UKB_PPP,AMBP:P02760:OID21413:v1,no,Provisional lead from initial screening,rs147941577,9,114069709,A,G,yes,†,3_prime_UTR_variant|NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,,,,Possible epitope effect
+ANG,deCODE,4874_3,no,Provisional lead from initial screening,rs28535078,14,20676917,G,A,no,,,upstream_gene_variant,N,N,8476,
+ANG,UKB_PPP,ANG:P03950:OID20403:v1,no,Provisional lead from initial screening,rs8008227,14,20688145,G,A,no,,intron_variant|non_coding_transcript_variant|upstream_gene_variant,intron_variant,,,,
+ANGPTL3,deCODE,10391_1,no,Provisional lead from initial screening,rs10889352,1,62633352,T,C,no,,,intron_variant,N,N,503,
+APCS,deCODE,2474_54,no,Provisional lead from initial screening,rs146174215,1,159574733,A,C,no,,,intron_variant,N,N,1077,
+APCS,UKB_PPP,APCS:P02743:OID30778:v1,no,Provisional lead from initial screening,rs36126250,1,159593911,T,G,no,,downstream_gene_variant|intron_variant,intron_variant,,,,
+APOA1,deCODE,2750_3,no,Provisional lead from initial screening,rs182533823,11,116665008,C,T,no,,,intergenic_variant,Y,N,6419,Same-target PAV flagged in source study; possible binding effect
+APOA1,UKB_PPP,APOA1:P02647:OID30769:v1,no,Provisional lead from initial screening,rs2727784,11,116840425,C,T,no,,intron_variant|upstream_gene_variant,intron_variant,,,,
+APOA2,UKB_PPP,APOA2:P02652:OID30686:v1,no,Provisional lead from initial screening,rs4073054,1,161230697,C,A,no,,upstream_gene_variant,3_prime_UTR_variant,,,,
+APOA5,deCODE,15363_32,no,Provisional lead from initial screening,rs35120633,11,116784884,G,A,no,,downstream_gene_variant,missense_variant,Y,Y,6486,Same-target PAV flagged in source study; possible binding effect
+APOB,deCODE,2797_56,no,Provisional lead from initial screening,rs563290,2,21065354,G,A,no,,,intron_variant,N,N,15426,
+APOC1,deCODE,15364_101,no,Provisional lead from initial screening,rs5112,19,44927023,C,G,no,,,non_coding_transcript_exon_variant,N,N,14196,
+APOC1,UKB_PPP,APOC1:P02654:OID30749:v1,no,Provisional lead from initial screening,rs5112,19,44927023,C,G,no,,,non_coding_transcript_exon_variant,,,,
+APOC3,deCODE,6461_54,no,Provisional lead from initial screening,rs192489212,11,117349713,A,C,no,,,intron_variant,Y,Y,6545,Same-target PAV flagged in source study; possible binding effect
+APOF,deCODE,12370_30,no,Provisional lead from initial screening,rs2020854,12,56349583,T,C,no,,,splice_donor_region_variant,N,Y,7404,
+APOF,UKB_PPP,APOF:Q13790:OID30701:v1,no,Provisional lead from initial screening,rs2020854,12,56349583,T,C,no,,,splice_donor_region_variant,,,,
+APOH,deCODE,8288_27,no,full_cis,rs75003668,17,66199313,A,G,no,,,downstream_gene_variant,,,,
+APOH,UKB_PPP,APOH:P02749:OID21072:v1,no,full_cis,17:66214462:A:C,17,66214462,A,C,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant,missense_variant,,,,Possible epitope effect
+APOM,deCODE,10445_20,no,Provisional lead from initial screening,rs805295,6,31707520,C,T,no,,,missense_variant,N,Y,22705,
+APOM,UKB_PPP,APOM:O95445:OID20374:v1,no,Provisional lead from initial screening,rs805258,6,31665775,C,T,no,,,5_prime_UTR_variant,,,,
+ASGR1,deCODE,5452_71,no,Provisional lead from initial screening,rs55714927,17,7176997,C,T,yes,†,3_prime_UTR_variant|5_prime_UTR_variant|NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|splice_donor_region_variant|synonymous_variant,missense_variant,N,N,11606,Possible epitope effect
+ASGR1,UKB_PPP,ASGR1:P07306:OID20990:v1,no,Provisional lead from initial screening,rs55714927,17,7176997,C,T,yes,†,3_prime_UTR_variant|5_prime_UTR_variant|NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|splice_donor_region_variant|synonymous_variant,missense_variant,,,,Possible epitope effect
+BCHE,deCODE,15514_26,no,Provisional lead from initial screening,rs150539161,3,165720075,G,A,no,,,intron_variant,N,N,19207,
+BCHE,UKB_PPP,BCHE:P06276:OID30717:v1,no,Provisional lead from initial screening,rs73165060,3,165763630,C,A,no,,,intron_variant,,,,
+C1S,deCODE,8840_61,no,Provisional lead from initial screening,rs12146727,12,7063032,G,A,yes,†,3_prime_UTR_variant|5_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant,missense_variant,Y,Y,6914,Possible epitope effect
+C1S,UKB_PPP,C1S:P09871:OID30731:v1,no,Provisional lead from initial screening,rs12146727,12,7063032,G,A,yes,†,3_prime_UTR_variant|5_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant,missense_variant,,,,Possible epitope effect
+C2,deCODE,3186_2,no,Provisional lead from initial screening,rs3094662,6,31154168,A,C,no,,,intron_variant,N,Y,22493,
+C3,deCODE,5803_24,no,Provisional lead from initial screening,rs2230199,19,6718376,G,C,yes,†,NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant,missense_variant,Y,Y,13326,Possible epitope effect
+C3,UKB_PPP,C3:P01024:OID30776:v1,no,Provisional lead from initial screening,rs11569466,19,6701598,G,T,no,,NMD_transcript_variant|intron_variant|non_coding_transcript_variant|upstream_gene_variant,intron_variant,,,,
+C4BPA,deCODE,9449_150,no,Provisional lead from initial screening,rs2808467,1,207100456,G,T,no,,upstream_gene_variant,upstream_gene_variant,N,N,4172,
+C4BPB,UKB_PPP,C4BPB:P20851:OID21481:v1,no,full_cis,1:207096513:T:C,1,207096513,T,C,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|non_coding_transcript_exon_variant|splice_polypyrimidine_tract_variant|upstream_gene_variant,splice_polypyrimidine_tract_variant,,,,
+C5,deCODE,2851_63,no,Provisional lead from initial screening,rs17220750,9,121025721,G,A,no,,3_prime_UTR_variant|NMD_transcript_variant|intron_variant|non_coding_transcript_exon_variant|non_coding_transcript_variant|upstream_gene_variant,3_prime_UTR_variant,N,N,27288,
+C5,UKB_PPP,C5:P01031:OID30744:v1,no,Provisional lead from initial screening,rs4837810,9,121118921,T,C,no,,,intron_variant,,,,
+C6,deCODE,4127_75,no,Provisional lead from initial screening,rs181908440,5,41210093,T,A,no,,NMD_transcript_variant|intron_variant|non_coding_transcript_variant|upstream_gene_variant,intron_variant,Y,Y,21719,Same-target PAV flagged in source study; possible binding effect
+C8B,UKB_PPP,C8B:P07358:OID30719:v1,no,Provisional lead from initial screening,rs626457,1,56941811,C,T,no,,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant,3_prime_UTR_variant,,,,
+C8G,deCODE,14708_59,no,Provisional lead from initial screening,rs7862602,9,136946019,G,T,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|non_coding_transcript_variant|upstream_gene_variant,intron_variant,N,N,27986,
+C9,deCODE,3060_43,no,Provisional lead from initial screening,rs62358361,5,39327786,G,T,no,,NMD_transcript_variant|intron_variant|non_coding_transcript_variant,intron_variant,Y,N,21678,Same-target PAV flagged in source study; possible binding effect
+C9,UKB_PPP,C9:P02748:OID30698:v1,no,Provisional lead from initial screening,rs34000044,5,39342112,G,T,no,,3_prime_UTR_variant|NMD_transcript_variant|intron_variant|non_coding_transcript_exon_variant|stop_gained,stop_gained,,,,
+CCL15,deCODE,18289_16,no,Provisional lead from initial screening,rs73992656,17,35988871,T,A,no,,3_prime_UTR_variant|intron_variant,3_prime_UTR_variant,N,Y,12044,
+CCL16,deCODE,4913_78,no,Provisional lead from initial screening,rs1635277,17,35975155,G,A,no,,downstream_gene_variant,intron_variant,N,N,12035,
+CCL16,UKB_PPP,CCL16:O15467:OID20334:v1,no,Provisional lead from initial screening,rs112689088,17,35980421,T,C,yes,†,NMD_transcript_variant|intron_variant|missense_variant|upstream_gene_variant,missense_variant,,,,Possible epitope effect
+CD160,deCODE,17677_47,no,Provisional lead from initial screening,rs3753436,1,145716953,T,C,no,,upstream_gene_variant,intron_variant,N,N,877,
+CFB,deCODE,4129_72,no,Provisional lead from initial screening,rs4151672,6,31952053,C,T,no,,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|non_coding_transcript_exon_variant,3_prime_UTR_variant,Y,Y,23090,Same-target PAV flagged in source study; possible binding effect
+CFB,UKB_PPP,CFB:P00751:OID30755:v1,no,Provisional lead from initial screening,rs641153,6,31946403,G,A,yes,†,NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant,missense_variant,,,,Possible epitope effect
+CFH,deCODE,4159_130,no,Provisional lead from initial screening,rs70620,1,196735867,G,A,no,,NMD_transcript_variant|intron_variant|non_coding_transcript_variant,intron_variant,Y,Y,3710,Same-target PAV flagged in source study; possible binding effect
+CFH,UKB_PPP,CFH:P08603:OID30790:v1,no,Provisional lead from initial screening,rs731557,1,196735885,C,A,no,,NMD_transcript_variant|intron_variant|non_coding_transcript_variant,intron_variant,,,,
+CFHR1,deCODE,15468_14,no,Provisional lead from initial screening,rs60642321,1,196853238,A,G,no,,,intron_variant,N,N,4000,
+CFHR2,deCODE,15584_9,no,Provisional lead from initial screening,rs6685931,1,196898103,T,C,no,,,intron_variant,N,N,4005,
+CFHR2,UKB_PPP,CFHR2:P36980:OID30720:v1,no,Provisional lead from initial screening,rs4085749,1,196951018,C,T,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|non_coding_transcript_exon_variant|splice_donor_variant|synonymous_variant,splice_donor_variant,,,,
+CFHR3,deCODE,16836_1,no,Provisional lead from initial screening,rs10922098,1,196695521,C,T,no,,,intron_variant,N,Y,2913,
+CFHR4,deCODE,6471_53,no,Provisional lead from initial screening,rs10494745,1,196918327,G,A,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,Y,N,4009,Possible epitope effect
+CFHR4,UKB_PPP,CFHR4:Q92496:OID30758:v1,no,Provisional lead from initial screening,rs4915363,1,196936075,T,C,no,,,intergenic_variant,,,,
+CFHR5,deCODE,16055_3,no,Provisional lead from initial screening,rs35662416,1,196998224,G,A,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|splice_polypyrimidine_tract_variant|upstream_gene_variant,missense_variant,Y,Y,4027,Possible epitope effect
+CFHR5,UKB_PPP,CFHR5:Q9BXR6:OID30716:v1,no,Provisional lead from initial screening,rs72732234,1,196334759,T,C,no,,,intron_variant,,,,
+CFI,deCODE,2567_5,no,Provisional lead from initial screening,rs13117504,4,109737700,C,G,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|non_coding_transcript_variant,intron_variant,N,N,21460,
+CFI,UKB_PPP,CFI:P05156:OID30772:v1,no,Provisional lead from initial screening,rs10033900,4,109737911,T,C,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|non_coding_transcript_variant,intron_variant,,,,
+COLEC10,deCODE,6558_5,no,full_cis,rs7844871,8,119047854,C,A,no,,intron_variant|non_coding_transcript_variant,intron_variant,,,,
+CP,deCODE,17453_34,yes,Provisional lead from initial screening,rs181648651,3,149155392,C,T,no,,,intron_variant,Y,N,19145,Same-target PAV flagged in source study; possible binding effect
+CPB2,deCODE,3518_54,no,Provisional lead from initial screening,rs9534312,13,46076084,T,C,no,,NMD_transcript_variant|intron_variant,intron_variant,Y,Y,8344,Same-target PAV flagged in source study; possible binding effect
+CPB2,UKB_PPP,CPB2:Q96IY4:OID30734:v1,no,Provisional lead from initial screening,rs6561283,13,46066702,A,G,yes,†,NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant,missense_variant,,,,Possible epitope effect
+CPN2,deCODE,6415_90,no,Provisional lead from initial screening,rs3732477,3,194341790,C,T,yes,†,missense_variant,missense_variant,Y,N,20944,Possible epitope effect
+CRP,deCODE,4337_49,no,Provisional lead from initial screening,rs1800947,1,159713648,C,G,no,,intron_variant|non_coding_transcript_exon_variant|non_coding_transcript_variant|splice_polypyrimidine_tract_variant|splice_region_variant|synonymous_variant,splice_region_variant,N,N,1080,
+EPO,deCODE,5813_58,no,Provisional lead from initial screening,rs221790,7,100680659,G,C,no,,,3_prime_UTR_variant,N,N,25782,
+EPO,UKB_PPP,EPO:P01588:OID20522:v1,no,Provisional lead from initial screening,rs11976235,7,100722758,C,T,yes,†,missense_variant,missense_variant,,,,Possible epitope effect
+F11,deCODE,2190_55,no,Provisional lead from initial screening,rs2289252,4,186286227,C,T,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|upstream_gene_variant,non_coding_transcript_exon_variant,N,N,21623,
+F11,UKB_PPP,F11:P03951:OID30773:v1,no,Provisional lead from initial screening,rs2289252,4,186286227,C,T,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|upstream_gene_variant,non_coding_transcript_exon_variant,,,,
+F12,UKB_PPP,F12:P00748:OID30739:v1,no,Provisional lead from initial screening,rs1801020,5,177409531,A,G,no,,5_prime_UTR_variant|NMD_transcript_variant|non_coding_transcript_exon_variant|upstream_gene_variant,5_prime_UTR_variant,,,,
+F13B,deCODE,5658_64,no,Provisional lead from initial screening,rs1412635,1,197053918,G,A,no,,NMD_transcript_variant|intron_variant|upstream_gene_variant,intron_variant,N,N,4032,
+F13B,UKB_PPP,F13B:P05160:OID30781:v1,no,Provisional lead from initial screening,rs12134960,1,197040378,G,C,no,,3_prime_UTR_variant|NMD_transcript_variant|intron_variant|non_coding_transcript_variant|splice_acceptor_variant,splice_acceptor_variant,,,,
+F2,deCODE,4157_2,no,Provisional lead from initial screening,rs3136516,11,46739206,G,A,no,,NMD_transcript_variant|intron_variant,intron_variant,N,Y,5952,
+F2,UKB_PPP,F2:P00734:OID30723:v1,no,Provisional lead from initial screening,rs1799963,11,46739505,G,A,no,,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant,3_prime_UTR_variant,,,,
+F5,deCODE,4906_35,no,Provisional lead from initial screening,rs61808983,1,169505159,C,T,no,,,downstream_gene_variant,Y,Y,1280,Same-target PAV flagged in source study; possible binding effect
+F7,deCODE,3184_25,no,Provisional lead from initial screening,rs6046,13,113118845,G,A,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|missense_variant,missense_variant,Y,N,8439,Possible epitope effect
+F7,UKB_PPP,F7:P08709:OID20372:v1,no,Provisional lead from initial screening,rs510335,13,113105441,G,T,no,,upstream_gene_variant,upstream_gene_variant,,,,
+F9,deCODE,5307_12,no,Provisional lead from initial screening,rs440051,X,139562758,G,A,no,,3_prime_UTR_variant|downstream_gene_variant|intron_variant|non_coding_transcript_variant,3_prime_UTR_variant,N,N,28171,
+FCN2,deCODE,13717_15,no,Provisional lead from initial screening,rs11103563,9,134886852,A,G,no,,NMD_transcript_variant|intron_variant,intron_variant,Y,N,27923,Same-target PAV flagged in source study; possible binding effect
+FCN2,UKB_PPP,FCN2:Q15485:OID20382:v1,no,Provisional lead from initial screening,rs7041446,9,134884208,G,A,no,,NMD_transcript_variant|intron_variant,intron_variant,,,,
+FCN3,deCODE,5462_62,no,Provisional lead from initial screening,rs141300199,1,27373964,C,T,yes,†,NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|non_coding_transcript_variant|splice_donor_variant|upstream_gene_variant,splice_donor_variant,Y,N,265,Possible epitope effect
+FETUB,deCODE,3367_8,no,Provisional lead from initial screening,rs114780909,3,186642466,T,A,no,,3_prime_UTR_variant|NMD_transcript_variant|intron_variant|non_coding_transcript_variant|splice_polypyrimidine_tract_variant|splice_region_variant,splice_region_variant,Y,N,20714,Same-target PAV flagged in source study; possible binding effect
+FETUB,UKB_PPP,FETUB:Q9UGM5:OID20404:v1,no,Provisional lead from initial screening,rs114780909,3,186642466,T,A,no,,3_prime_UTR_variant|NMD_transcript_variant|intron_variant|non_coding_transcript_variant|splice_polypyrimidine_tract_variant|splice_region_variant,splice_region_variant,,,,
+FGA,UKB_PPP,FGA:P02671:OID30788:v1,no,Provisional lead from initial screening,rs140473879,4,154557913,C,T,no,,,downstream_gene_variant,,,,
+FGF21,UKB_PPP,FGF21:Q9NSA1:OID21402:v1,yes,Provisional lead from initial screening,rs838131,19,48757420,A,C,no,,intron_variant,intron_variant,,,,
+FGG,deCODE,4989_7,no,Provisional lead from initial screening,rs4220,4,154570607,G,A,no,,,missense_variant,N,Y,21555,
+FGL1,deCODE,5581_28,no,Provisional lead from initial screening,rs2073562,8,17885420,A,G,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|upstream_gene_variant,intron_variant,Y,N,26204,Same-target PAV flagged in source study; possible binding effect
+FGL1,UKB_PPP,FGL1:Q08830:OID30702:v1,no,Provisional lead from initial screening,rs3739404,8,17882334,C,A,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|upstream_gene_variant,non_coding_transcript_exon_variant,,,,
+GC,deCODE,15589_1,no,Provisional lead from initial screening,rs2139646,4,71905686,A,G,no,,,intergenic_variant,N,N,21221,
+GC,UKB_PPP,GC:P02774:OID30780:v1,no,Provisional lead from initial screening,rs1352846,4,71752058,A,G,no,,NMD_transcript_variant|intron_variant|non_coding_transcript_variant,intron_variant,,,,
+HAMP,deCODE,3504_58,yes,Provisional lead from initial screening,rs185716928,19,35351419,G,A,no,,,5_prime_UTR_variant,Y,N,13663,Same-target PAV flagged in source study; possible binding effect
+HGFAC,deCODE,3617_80,no,Provisional lead from initial screening,rs2498323,4,3449382,G,A,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,Y,Y,21052,Possible epitope effect
+HGFAC,UKB_PPP,HGFAC:Q04756:OID30718:v1,no,Provisional lead from initial screening,rs4690097,4,3444018,C,T,no,,NMD_transcript_variant|intron_variant|upstream_gene_variant,intron_variant,,,,
+HP,deCODE,3054_3,yes,Provisional lead from initial screening,rs217184,16,72072066,T,C,no,,,intron_variant,N,N,10260,Single platform; caution: HP1/HP2 structural variation and assay-binding risk
+HRG,deCODE,4996_66,no,Provisional lead from initial screening,rs186268843,3,186661567,G,A,no,,intron_variant|non_coding_transcript_variant|upstream_gene_variant,intron_variant,N,N,20729,
+HRG,UKB_PPP,HRG:P04196:OID30770:v1,no,Provisional lead from initial screening,rs9898,3,186672838,C,T,yes,†,3_prime_UTR_variant|NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|synonymous_variant,missense_variant,,,,Possible epitope effect
+IGFALS,deCODE,6605_17,no,Provisional lead from initial screening,rs9923699,16,1794111,T,C,no,,intron_variant|upstream_gene_variant,intron_variant,N,Y,9810,
+IGFBP1,deCODE,2771_35,no,Provisional lead from initial screening,rs3828998,7,45889209,T,C,no,,intron_variant,intron_variant,Y,N,25486,Same-target PAV flagged in source study; possible binding effect
+IL1RAP,deCODE,14048_7,no,Provisional lead from initial screening,rs2885373,3,190628679,T,C,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant,intron_variant,N,N,20927,
+IL1RAP,UKB_PPP,IL1RAP:Q9NPH3:OID21126:v1,no,Provisional lead from initial screening,rs6444442,3,190628271,A,G,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant,intron_variant,,,,
+IL27,UKB_PPP,EBI3_IL27:Q14213_Q8NEV9:OID21389:v1,no,full_cis,16:28502082:A:G,16,28502082,A,G,yes,†,5_prime_UTR_variant|missense_variant,missense_variant,,,,Possible epitope effect
+INHBC,deCODE,15686_49,no,Provisional lead from initial screening,rs12423654,12,57444367,T,C,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant,intron_variant,N,N,7425,
+INHBC,UKB_PPP,INHBC:P55103:OID21093:v1,no,Provisional lead from initial screening,rs3741414,12,57450266,C,T,no,,3_prime_UTR_variant|NMD_transcript_variant,3_prime_UTR_variant,,,,
+ITIH1,deCODE,7955_195,no,Provisional lead from initial screening,rs1042779,3,52786995,A,G,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant,missense_variant,Y,Y,18194,Possible epitope effect
+ITIH1,UKB_PPP,ITIH1:P19827:OID30722:v1,no,Provisional lead from initial screening,rs678,3,52786965,A,T,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant,missense_variant,,,,Possible epitope effect
+ITIH2,deCODE,9326_33,no,Provisional lead from initial screening,rs77938199,10,7700504,A,G,no,,intron_variant|upstream_gene_variant,intron_variant,Y,Y,4479,Same-target PAV flagged in source study; possible binding effect
+ITIH3,deCODE,7145_1,no,Provisional lead from initial screening,rs2071044,3,52813585,C,T,no,,downstream_gene_variant,intron_variant,Y,Y,18215,Same-target PAV flagged in source study; possible binding effect
+ITIH3,UKB_PPP,ITIH3:Q06033:OID20352:v1,no,Provisional lead from initial screening,rs9881468,3,52794612,C,T,no,,5_prime_UTR_variant|upstream_gene_variant,5_prime_UTR_variant,,,,
+ITIH4,deCODE,4811_33,no,Provisional lead from initial screening,rs184207222,3,52851024,C,T,no,,,intron_variant,Y,Y,18243,Same-target PAV flagged in source study; possible binding effect
+ITIH4,UKB_PPP,ITIH4:Q14624:OID30762:v1,no,Provisional lead from initial screening,rs2710331,3,52803839,T,C,no,,,splice_polypyrimidine_tract_variant,,,,
+KLKB1,deCODE,4152_58,no,Provisional lead from initial screening,rs4253331,4,186257981,T,C,no,,NMD_transcript_variant|intron_variant|non_coding_transcript_variant,non_coding_transcript_exon_variant,N,N,21620,
+KLKB1,UKB_PPP,KLKB1:P03952:OID30760:v1,no,Provisional lead from initial screening,rs4253306,4,186252876,G,T,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|non_coding_transcript_variant,intron_variant,,,,
+KNG1,deCODE,15343_337,no,Provisional lead from initial screening,rs5030062,3,186736391,A,C,no,,NMD_transcript_variant|intron_variant,non_coding_transcript_exon_variant,Y,Y,20850,Same-target PAV flagged in source study; possible binding effect
+LBP,deCODE,3074_6,no,Provisional lead from initial screening,rs2232613,20,38369011,C,T,yes,†,3_prime_UTR_variant|NMD_transcript_variant|missense_variant,missense_variant,Y,Y,17080,Possible epitope effect
+LBP,UKB_PPP,LBP:P18428:OID20355:v1,no,Provisional lead from initial screening,rs2232613,20,38369011,C,T,yes,†,3_prime_UTR_variant|NMD_transcript_variant|missense_variant,missense_variant,,,,Possible epitope effect
+LCAT,UKB_PPP,LCAT:P04180:OID30677:v1,no,Provisional lead from initial screening,rs4986970,16,67942417,A,T,yes,†,3_prime_UTR_variant|NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|synonymous_variant,missense_variant,,,,Possible epitope effect
+LEAP2,deCODE,5708_1,no,Provisional lead from initial screening,rs12515756,5,132903188,T,C,no,,downstream_gene_variant,intron_variant,N,N,22025,
+LECT2,deCODE,16763_11,no,Provisional lead from initial screening,rs62623707,5,135952943,A,G,yes,†,5_prime_UTR_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,Y,N,22056,Possible epitope effect
+LECT2,UKB_PPP,LECT2:O14960:OID30320:v1,no,Provisional lead from initial screening,rs31517,5,135951340,T,C,yes,†,5_prime_UTR_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,,,,Possible epitope effect
+LPA,UKB_PPP,LPA:P08519:OID30747:v1,no,Provisional lead from initial screening,rs56393506,6,160668275,C,T,no,,upstream_gene_variant,non_coding_transcript_exon_variant,,,,
+LRG1,UKB_PPP,LRG1:P02750:OID30751:v1,no,Provisional lead from initial screening,rs8105192,19,4547359,C,G,no,,,3_prime_UTR_variant,,,,
+MBL2,deCODE,3000_66,no,Provisional lead from initial screening,rs7899547,10,52777079,T,G,no,,upstream_gene_variant,upstream_gene_variant,N,N,4964,
+MBL2,UKB_PPP,MBL2:P11226:OID30759:v1,no,Provisional lead from initial screening,rs7899547,10,52777079,T,G,no,,upstream_gene_variant,upstream_gene_variant,,,,
+MST1,deCODE,4407_10,no,Provisional lead from initial screening,rs1131095,3,49676792,T,C,no,,,missense_variant,Y,Y,17994,Same-target PAV flagged in source study; possible binding effect
+MST1,UKB_PPP,MST1:P26927:OID30713:v1,no,Provisional lead from initial screening,rs11130213,3,49674864,C,T,no,,,intron_variant,,,,
+NPW,deCODE,9986_14,no,Provisional lead from initial screening,rs12921264,16,2020432,G,A,no,,intron_variant,intron_variant,Y,N,9832,Same-target PAV flagged in source study; possible binding effect
+ORM1,UKB_PPP,ORM1:P02763:OID30768:v1,no,Provisional lead from initial screening,rs10982156,9,114325784,T,A,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant,intron_variant,,,,
+PCSK9,deCODE,5231_79,no,Provisional lead from initial screening,rs11591147,1,55039974,G,T,yes,†,NMD_transcript_variant|missense_variant|upstream_gene_variant,missense_variant,Y,Y,396,Possible epitope effect
+PCSK9,UKB_PPP,PCSK9:Q8NBP7:OID20235:v1,no,Provisional lead from initial screening,rs11591147,1,55039974,G,T,yes,†,NMD_transcript_variant|missense_variant|upstream_gene_variant,missense_variant,,,,Possible epitope effect
+PGLYRP2,deCODE,5601_2,no,Provisional lead from initial screening,rs140755383,19,15474182,C,A,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant,intron_variant,N,N,13548,
+PGLYRP2,UKB_PPP,PGLYRP2:Q96PD5:OID30742:v1,no,Provisional lead from initial screening,rs34440547,19,15472052,C,T,yes,†,NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant,missense_variant,,,,Possible epitope effect
+PLG,deCODE,3710_49,no,Provisional lead from initial screening,rs143079629,6,160707780,G,A,yes,†,3_prime_UTR_variant|NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,Y,Y,25290,Possible epitope effect
+PLG,UKB_PPP,PLG:P00747:OID30785:v1,no,Provisional lead from initial screening,rs73015965,6,160706469,A,G,yes,†,5_prime_UTR_variant|NMD_transcript_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,,,,Possible epitope effect
+PON1,UKB_PPP,PON1:P27169:OID30704:v1,no,full_cis,7:95324583:G:A,7,95324583,G,A,no,,5_prime_UTR_variant|NMD_transcript_variant|upstream_gene_variant,5_prime_UTR_variant,,,,
+PON3,UKB_PPP,PON3:Q15166:OID20777:v1,no,Provisional lead from initial screening,rs149867961,7,95396432,T,C,no,,5_prime_UTR_variant|NMD_transcript_variant|upstream_gene_variant,5_prime_UTR_variant,,,,
+PROC,deCODE,2961_1,no,Provisional lead from initial screening,rs61185143,2,127407902,T,C,no,,,intron_variant,N,N,16058,
+PROC,UKB_PPP,PROC:P04070:OID20402:v1,no,Provisional lead from initial screening,rs1799810,2,127418464,A,T,no,,5_prime_UTR_variant|NMD_transcript_variant|intron_variant|non_coding_transcript_exon_variant|upstream_gene_variant,5_prime_UTR_variant,,,,
+PZP,deCODE,6580_29,no,Provisional lead from initial screening,rs2277413,12,9165188,A,G,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,Y,Y,7127,Possible epitope effect
+PZP,UKB_PPP,PZP:P20742:OID30730:v1,no,Provisional lead from initial screening,rs7311982,12,9162261,T,C,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|non_coding_transcript_variant,intron_variant,,,,
+RBP4,deCODE,15633_6,no,Provisional lead from initial screening,rs116887052,10,93593847,G,T,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant,missense_variant,Y,N,5292,Possible epitope effect
+RNASE4,deCODE,5644_60,no,Provisional lead from initial screening,rs143247343,14,20699483,C,T,yes,†,missense_variant,missense_variant,Y,N,8490,Possible epitope effect
+RNASE4,UKB_PPP,RNASE4:P34096:OID30705:v1,no,Provisional lead from initial screening,rs12588573,14,20678425,C,T,no,,upstream_gene_variant,upstream_gene_variant,,,,
+SAA1,deCODE,15515_2,no,Provisional lead from initial screening,rs10430893,11,18259448,C,T,no,,,upstream_gene_variant,N,N,5845,
+SAA2,deCODE,18832_65,no,Provisional lead from initial screening,rs10430893,11,18259448,C,T,no,,,upstream_gene_variant,N,N,5846,
+SAA4,deCODE,15516_12,no,Provisional lead from initial screening,rs7103794,11,18226856,A,G,no,,downstream_gene_variant,downstream_gene_variant,N,N,5833,
+SAA4,UKB_PPP,SAA4:P35542:OID30726:v1,no,Provisional lead from initial screening,rs7117890,11,18226956,G,A,no,,downstream_gene_variant,downstream_gene_variant,,,,
+SELENOP,UKB_PPP,SELENOP:P49908:OID30745:v1,yes,Provisional lead from initial screening,rs10038285,5,42689438,G,A,no,,,intron_variant,,,,
+SERPINA1,deCODE,3580_25,no,Provisional lead from initial screening,rs1243167,14,94375304,G,A,no,,downstream_gene_variant,downstream_gene_variant,Y,N,8788,Same-target PAV flagged in source study; possible binding effect
+SERPINA1,UKB_PPP,SERPINA1:P01009:OID30750:v1,no,Provisional lead from initial screening,rs17580,14,94380925,T,A,yes,†,NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant,missense_variant,,,,Possible epitope effect
+SERPINA10,deCODE,13119_26,no,Provisional lead from initial screening,rs3790037,14,94284671,C,A,no,,NMD_transcript_variant|intron_variant,intron_variant,Y,N,8775,Same-target PAV flagged in source study; possible binding effect
+SERPINA11,deCODE,9002_36,no,Provisional lead from initial screening,rs72631635,14,94455724,G,T,no,,upstream_gene_variant,intron_variant,N,N,8962,
+SERPINA11,UKB_PPP,SERPINA11:Q86U17:OID20281:v1,no,Provisional lead from initial screening,rs12898137,14,94444245,T,A,no,,NMD_transcript_variant|intron_variant,intron_variant,,,,
+SERPINA3,deCODE,4153_11,no,Provisional lead from initial screening,rs12891214,14,94672092,T,C,no,,,downstream_gene_variant,N,N,9007,
+SERPINA3,UKB_PPP,SERPINA3:P01011:OID30786:v1,no,Provisional lead from initial screening,rs61976127,14,94631329,A,G,no,,downstream_gene_variant,intron_variant,,,,
+SERPINA4,deCODE,3449_58,no,Provisional lead from initial screening,rs5511,14,94567258,A,T,no,,3_prime_UTR_variant|NMD_transcript_variant|intron_variant,3_prime_UTR_variant,N,N,8987,
+SERPINA4,UKB_PPP,SERPINA4:P29622:OID30774:v1,no,Provisional lead from initial screening,rs5511,14,94567258,A,T,no,,3_prime_UTR_variant|NMD_transcript_variant|intron_variant,3_prime_UTR_variant,,,,
+SERPINA6,UKB_PPP,SERPINA6:P08185:OID30743:v1,no,full_cis,14:94360731:C:T,14,94360731,C,T,no,,,downstream_gene_variant,,,,
+SERPINA7,deCODE,2706_69,no,Provisional lead from initial screening,rs1804495,X,106034370,C,A,yes,†,3_prime_UTR_variant|NMD_transcript_variant|missense_variant|non_coding_transcript_exon_variant,missense_variant,Y,N,28126,Possible epitope effect
+SERPINC1,deCODE,3344_60,no,Provisional lead from initial screening,rs2227624,1,173914872,A,T,yes,†,NMD_transcript_variant|missense_variant|non_coding_transcript_exon_variant|stop_lost|upstream_gene_variant,stop_lost,Y,N,1461,Possible epitope effect
+SERPINC1,UKB_PPP,SERPINC1:P01008:OID30789:v1,no,Provisional lead from initial screening,rs2227624,1,173914872,A,T,yes,†,NMD_transcript_variant|missense_variant|non_coding_transcript_exon_variant|stop_lost|upstream_gene_variant,stop_lost,,,,Possible epitope effect
+SERPIND1,deCODE,3316_58,no,Provisional lead from initial screening,rs117226528,22,20960427,C,A,no,,,intron_variant,Y,N,17455,Same-target PAV flagged in source study; possible binding effect
+SERPIND1,UKB_PPP,SERPIND1:P05546:OID30767:v1,no,Provisional lead from initial screening,rs117254553,22,20675430,G,T,no,,,upstream_gene_variant,,,,
+SERPINF2,deCODE,3024_18,no,Provisional lead from initial screening,rs11078596,17,1714968,C,T,no,,,intron_variant,N,N,10478,
+SERPINF2,UKB_PPP,SERPINF2:P08697:OID30779:v1,no,Provisional lead from initial screening,rs11078597,17,1715069,T,C,no,,,intron_variant,,,,
+SHBG,deCODE,4929_55,no,Provisional lead from initial screening,rs858519,17,7628647,T,C,no,,intron_variant|upstream_gene_variant,intron_variant,N,N,11629,
+SHBG,UKB_PPP,SHBG:P04278:OID30685:v1,no,Provisional lead from initial screening,rs858519,17,7628647,T,C,no,,intron_variant|upstream_gene_variant,intron_variant,,,,
+ST6GAL1,UKB_PPP,ST6GAL1:P15907:OID20302:v1,no,Provisional lead from initial screening,rs4686837,3,187021889,G,A,no,,5_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|upstream_gene_variant,5_prime_UTR_variant,,,,
+TF,deCODE,4162_54,yes,Provisional lead from initial screening,rs8177245,3,133760386,A,G,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant,non_coding_transcript_exon_variant,N,N,19053,
+TF,UKB_PPP,TF:P02787:OID30783:v1,yes,Provisional lead from initial screening,rs8177247,3,133760655,T,G,no,,NMD_transcript_variant|downstream_gene_variant|intron_variant|splice_polypyrimidine_tract_variant,splice_polypyrimidine_tract_variant,,,,
+THPO,deCODE,8059_1,no,Provisional lead from initial screening,rs535950824,3,184184677,G,A,no,,,upstream_gene_variant,N,N,20667,
+THPO,UKB_PPP,THPO:P40225:OID20098:v1,no,Provisional lead from initial screening,rs6141,3,184372478,C,T,no,,3_prime_UTR_variant|downstream_gene_variant|intron_variant,3_prime_UTR_variant,,,,
+TNFSF14,deCODE,5355_69,no,Provisional lead from initial screening,rs413141,19,6675978,A,G,no,,,upstream_gene_variant,N,N,13064,
+TNFSF14,UKB_PPP,TNFSF14:O43557:OID20953:v1,no,Provisional lead from initial screening,rs344560,19,6665009,T,C,yes,†,NMD_transcript_variant|intron_variant|missense_variant,missense_variant,,,,Possible epitope effect
+VTN,deCODE,13125_45,no,Provisional lead from initial screening,rs704,17,28367840,G,A,yes,†,3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant,missense_variant,Y,Y,11769,Possible epitope effect

@@ -1,0 +1,26 @@
+protein,shah_seqid,availability,orthogonal_assay,correlation,r_as_printed,figure_grid_row_and_column,shah_supplementary_data_3_excel_row,author_example_candidates
+AFM,4763_31,Not reported in Shah Supplementary Figure 6,,,,,,
+AHSG,3581_53,Not reported in Shah Supplementary Figure 6,,,,,,
+ANGPTL3,10391_1,Reported in Shah Supplementary Figure 6,Olink Explore 3072,Pearson r,0.87,"3,3",5,
+APOA2,7127_3,Not reported in Shah Supplementary Figure 6,,,,,,
+APOF,12370_30,Reported in Shah Supplementary Figure 6,Olink Explore 3072,Pearson r,0.26,"10,1",6,yes
+ASGR1,5452_71,Not reported in Shah Supplementary Figure 6,,,,,,
+BCHE,15514_26,Not reported in Shah Supplementary Figure 6,,,,,,
+C9,3060_43,Reported in Shah Supplementary Figure 6,Olink Explore 3072,Pearson r,0.67,"7,3",7,
+CCL15,18289_16,Reported in Shah Supplementary Figure 6,Olink Explore 3072,Pearson r,0.92,"2,1",23,
+EPO,5813_58,Not reported in Shah Supplementary Figure 6,,,,,,
+FCN2,13717_15,Not reported in Shah Supplementary Figure 6,,,,,,yes
+FGL1,5581_28,Not reported in Shah Supplementary Figure 6,,,,,,
+IGFALS,6605_17,Not reported in Shah Supplementary Figure 6,,,,,,
+IGFBP1,2771_35,Not reported in Shah Supplementary Figure 6,,,,,,
+ITIH1,7955_195,Not reported in Shah Supplementary Figure 6,,,,,,yes
+ITIH3,7145_1,Reported in Shah Supplementary Figure 6,Olink Explore 3072,Pearson r,0.62,"8,2",9,yes
+KLKB1,4152_58,Not reported in Shah Supplementary Figure 6,,,,,,
+PLG,3710_49,Not reported in Shah Supplementary Figure 6,,,,,,yes
+PROC,2961_1,Not reported in Shah Supplementary Figure 6,,,,,,
+SAA1,15515_2,Not reported in Shah Supplementary Figure 6,,,,,,
+SAA2,18832_65,Not reported in Shah Supplementary Figure 6,,,,,,
+SERPINA1,3580_25,Not reported in Shah Supplementary Figure 6,,,,,,
+SERPINA3,4153_11,Not reported in Shah Supplementary Figure 6,,,,,,
+SERPINA4,3449_58,Not reported in Shah Supplementary Figure 6,,,,,,
+SERPINF2,3024_18,Not reported in Shah Supplementary Figure 6,,,,,,

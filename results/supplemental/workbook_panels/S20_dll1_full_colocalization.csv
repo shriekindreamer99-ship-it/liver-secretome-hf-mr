@@ -1,0 +1,2 @@
+gene,platform,assay,outcome,center,radius_bp,n_snps,pp_h0,pp_h1,pp_h2,pp_h3,pp_h4,passes,top_shared_candidate
+DLL1,UKB_PPP,DLL1:O00548:OID21525:v1,hermes,170278382,500000,3040,7.40791536595437e-93,0.92470860842361,4.24987005775988e-94,0.0530276326417921,0.0222637589346026,False,6:170278382:A:G

@@ -1,0 +1,55 @@
+gene,platform,assay,outcome,grouping,group_display_note
+SELENOP,UKB_PPP,SELENOP_P49908_OID30745_v1,lv_mass,仅蛋白侧信号,H1 > 0.8
+SELENOP,UKB_PPP,SELENOP_P49908_OID30745_v1,hermes,后验分散,
+SELENOP,UKB_PPP,SELENOP_P49908_OID30745_v1,finngen,不同变异,
+ITIH3,deCODE,7145_1,lv_mass,不同变异,
+ITIH3,deCODE,7145_1,hermes,后验分散,
+ITIH3,deCODE,7145_1,finngen,后验分散,
+ITIH3,UKB_PPP,ITIH3_Q06033_OID20352_v1,lv_mass,后验分散,
+ITIH3,UKB_PPP,ITIH3_Q06033_OID20352_v1,hermes,后验分散,
+ITIH3,UKB_PPP,ITIH3_Q06033_OID20352_v1,finngen,后验分散,
+ITIH1,deCODE,7955_195,lv_mass,后验分散,
+ITIH1,deCODE,7955_195,hermes,后验分散,
+ITIH1,deCODE,7955_195,finngen,后验分散,
+ITIH1,UKB_PPP,ITIH1_P19827_OID30722_v1,lv_mass,后验分散,
+ITIH1,UKB_PPP,ITIH1_P19827_OID30722_v1,hermes,后验分散,
+ITIH1,UKB_PPP,ITIH1_P19827_OID30722_v1,finngen,后验分散,
+APOH,deCODE,8288_27,lv_mass,后验分散,
+APOH,deCODE,8288_27,hermes,共享,
+APOH,deCODE,8288_27,finngen,后验分散,
+APOH,UKB_PPP,APOH_P02749_OID21072_v1,lv_mass,后验分散,
+APOH,UKB_PPP,APOH_P02749_OID21072_v1,hermes,共享,
+APOH,UKB_PPP,APOH_P02749_OID21072_v1,finngen,后验分散,
+AGT,deCODE,3484_60,lv_mass,后验分散,
+AGT,deCODE,3484_60,hermes,仅蛋白侧信号,H1 > 0.8
+AGT,deCODE,3484_60,finngen,仅蛋白侧信号,H1 > 0.8
+AGT,UKB_PPP,AGT_P01019_OID30709_v1,lv_mass,后验分散,
+AGT,UKB_PPP,AGT_P01019_OID30709_v1,hermes,仅蛋白侧信号,H1 > 0.8
+AGT,UKB_PPP,AGT_P01019_OID30709_v1,finngen,仅蛋白侧信号,H1 > 0.8
+LEAP2,deCODE,5708_1,lv_mass,不同变异,
+LEAP2,deCODE,5708_1,hermes,仅蛋白侧信号,H1 > 0.8
+LEAP2,deCODE,5708_1,finngen,仅蛋白侧信号,H1 > 0.8
+NPW,deCODE,9986_14,lv_mass,不同变异,
+NPW,deCODE,9986_14,hermes,仅蛋白侧信号,H1 > 0.8
+NPW,deCODE,9986_14,finngen,后验分散,
+LPA,UKB_PPP,LPA_P08519_OID30747_v1,lv_mass,后验分散,
+LPA,UKB_PPP,LPA_P08519_OID30747_v1,hermes,不同变异,
+LPA,UKB_PPP,LPA_P08519_OID30747_v1,finngen,后验分散,
+MST1,deCODE,4407_10,lv_mass,后验分散,
+MST1,deCODE,4407_10,hermes,共享,
+MST1,deCODE,4407_10,finngen,仅蛋白侧信号,H1 > 0.8
+MST1,UKB_PPP,MST1_P26927_OID30713_v1,lv_mass,仅蛋白侧信号,H1 > 0.8
+MST1,UKB_PPP,MST1_P26927_OID30713_v1,hermes,共享,
+MST1,UKB_PPP,MST1_P26927_OID30713_v1,finngen,仅蛋白侧信号,H1 > 0.8
+C2,deCODE,3186_2,lv_mass,不同变异,
+C2,deCODE,3186_2,hermes,后验分散,
+C2,deCODE,3186_2,finngen,不同变异,
+C2,UKB_PPP,C2_P06681_OID20410_v1,lv_mass,不同变异,
+C2,UKB_PPP,C2_P06681_OID20410_v1,hermes,后验分散,
+C2,UKB_PPP,C2_P06681_OID20410_v1,finngen,不同变异,
+APOA2,deCODE,7127_3,lv_mass,仅蛋白侧信号,H0 主导，图中标 †
+APOA2,deCODE,7127_3,hermes,仅蛋白侧信号,H0 主导，图中标 †
+APOA2,deCODE,7127_3,finngen,仅蛋白侧信号,H0 主导，图中标 †
+APOA2,UKB_PPP,APOA2_P02652_OID30686_v1,lv_mass,仅蛋白侧信号,H1 > 0.8
+APOA2,UKB_PPP,APOA2_P02652_OID30686_v1,hermes,后验分散,
+APOA2,UKB_PPP,APOA2_P02652_OID30686_v1,finngen,仅蛋白侧信号,H1 > 0.8

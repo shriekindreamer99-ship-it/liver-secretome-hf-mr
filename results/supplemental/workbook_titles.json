@@ -1,0 +1,20 @@
+{
+  "10": "Candidate list and liver-eQTL fallback instruments",
+  "11": "Stage 1 lead variants, harmonization, and pQTL assay availability",
+  "12": "Complete Stage 1 Wald estimates and FinnGen concordance",
+  "13": "Detectability, confidence-interval scenarios, and anchor planning estimates",
+  "14": "Proxy coverage, proxy estimates, and alternate HF outcome for HAMP and CP",
+  "15": "Complete Stage 2 MR, robust results, instrument records, and HP sensitivity",
+  "16": "All 54 cardiac colocalization tests",
+  "17": "Five p12 values for APOH and MST1 cardiac colocalization",
+  "18": "APOH, HF and Pan-UKB lipid pairwise colocalization",
+  "19": "Coverage of APOH, APOC3 and ITIH4 in two HF datasets",
+  "20": "Five out-of-pool HF workflow calibration proteins",
+  "21": "Biological reference pairs for plasma lipids and serum iron",
+  "22": "Liver and cardiac expression, cell types, ratios, and RNA grades",
+  "23": "GTEx liver colocalization and liver–left ventricle direction checks",
+  "24": "Broadaway marginal liver eQTLs, five priors, and three isolated MST1 signals",
+  "25": "Protein-level observational and genetic estimates and eligibility",
+  "26": "Observational model transitions and strict sensitivity counts",
+  "27": "External observational cohort check for Figure 3B proteins (post hoc)"
+}

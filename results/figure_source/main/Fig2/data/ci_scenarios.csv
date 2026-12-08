@@ -1,0 +1,7 @@
+analysis_status,outcome,scenario_percent,cut_beta,near_zero_or_low,near_zero_or_high,denominator,untestable,nominal_sig,ci_inside_overlaps_zero,ci_over_overlaps_zero,all_ci_inside,all_ci_over,all_ci_wholly_outside,frozen_bh_significant
+冻结后补充,LV mass,5,0.05,,,117,8,16,42,51,42,67,2,6
+冻结后补充,LV mass,10,0.1,,,117,8,16,66,27,75,34,0,6
+冻结后补充,LV mass,20,0.2,,,117,8,16,82,11,94,15,0,6
+冻结后补充,HERMES2 HF,5,0.048790164169432,0.9523809523809524,1.05,117,19,18,41,39,47,51,3,6
+冻结后补充,HERMES2 HF,10,0.0953101798043248,0.9090909090909092,1.1,117,19,18,61,19,72,26,1,6
+冻结后补充,HERMES2 HF,20,0.1823215567939546,0.8333333333333334,1.2,117,19,18,75,5,88,10,0,6

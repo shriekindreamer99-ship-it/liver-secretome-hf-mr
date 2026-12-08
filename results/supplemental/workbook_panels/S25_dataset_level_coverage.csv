@@ -1,0 +1,12 @@
+dataset,source,endpoint,source_status,source_aptamers,frozen_denominator,hermes2_testable_denominator,observational_estimate_117,interpretable_117,interpretable_pct_117,paired_98,paired_pct_98,paired_pct_117,exact_seqid_paired_98,exact_seqid,uniprot_single_target,gene_only,cross_platform,multi_aptamer,ambiguity_flagged,ambiguous_unresolved,unmatched,selected_missing_effect_unit,selected_missing_ci,selected_missing_p,source_aptamers_missing_ci,passes_59_of_98
+Shah_ARIC_V3,Shah_2024_Figure_2a_2b,incident_all_HF,full,4877,117,98,109,106,90.6,89,90.82,76.07,82,99,7,0,7,18,11,3,8,0,0,0,0,True
+Shah_ARIC_V5,Shah_2024_Figure_2a_2b,incident_all_HF,full,4877,117,98,109,106,90.6,89,90.82,76.07,82,99,7,0,7,18,11,3,8,0,0,0,0,True
+Shah_HUNT3,Shah_2024_Figure_2a_2b,incident_all_HF,full,4877,117,98,109,106,90.6,89,90.82,76.07,82,99,7,0,7,18,11,3,8,0,0,0,0,True
+Shah_meta_fixed,Shah_2024_Supplemental_Figure_4,incident_all_HF,full_secondary_nonindependent,4877,117,98,109,106,90.6,89,90.82,76.07,82,99,7,0,7,18,11,3,8,0,0,0,0,True
+Shah_meta_random,Shah_2024_Supplemental_Figure_4,incident_all_HF,full_secondary_nonindependent,4877,117,98,109,106,90.6,89,90.82,76.07,82,99,7,0,7,18,11,3,8,0,0,0,0,True
+Njoroge_CHS,Njoroge_2026_S8,incident_all_HF,linked_unverified,,117,98,,,,,,,,,,,,,,,,,,,,not_evaluable
+Njoroge_AGES_RS,Njoroge_2026_S8,incident_all_HF,linked_unverified,,117,98,,,,,,,,,,,,,,,,,,,,not_evaluable
+Njoroge_meta,Njoroge_2026_S9,incident_all_HF,linked_unverified,,117,98,,,,,,,,,,,,,,,,,,,,not_evaluable
+Njoroge_ARIC_all_HF,Njoroge_2026_S15,incident_all_HF,linked_unverified,,117,98,,,,,,,,,,,,,,,,,,,,not_evaluable
+Njoroge_ARIC_HFpEF,Njoroge_2026_S16,incident_HFpEF,linked_unverified,,117,98,,,,,,,,,,,,,,,,,,,,not_evaluable
+Njoroge_ARIC_HFrEF,Njoroge_2026_S17,incident_HFrEF,linked_unverified,,117,98,,,,,,,,,,,,,,,,,,,,not_evaluable

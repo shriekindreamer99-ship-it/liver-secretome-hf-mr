@@ -1,0 +1,5 @@
+Tier,Evidence,Count,Genes
+1,"Stage 1 HF hit, shared locus and same-assay concordance",1,APOH
+2,"Stage 1 hit and shared locus, without tier 1 criteria",1,MST1
+3,Stage 1 hit without qualifying colocalization,9,"SELENOP, ITIH3, ITIH1, AGT, LEAP2, NPW, LPA, C2, APOA2"
+4,Anchors with MDE reporting,5,"HAMP, TF, CP, HP, FGF21"

@@ -1,0 +1,118 @@
+gene,ensembl_id,origin,platform,assay,lead_snp,chr_hg38,pos_hg38,ref_hg38,alt_hg38,effect_allele,other_allele,exposure_beta,exposure_se_reported,exposure_effect_allele_frequency,reference_eur_effect_allele_frequency,exposure_neg_log10_p,exposure_first_stage_f,exposure_f_method,exposure_source,lead_same_gene_missense,assay_risk,stage2_anchor
+A1BG,ENSG00000121410,Initial instrument screen,deCODE,16561_9,rs145144275,19,58350442,A,G,G,A,,,,0.0009940357853,,1752.1747095781045,normal_equivalent_from_marginal_p,ST02:15081,yes,Possible epitope effect,no
+AFM,ENSG00000079557,Initial instrument screen,deCODE,4763_31,rs72858937,4,73539253,C,T,T,C,,,,0.02584493042,,435.012189230285,normal_equivalent_from_marginal_p,ST02:21238,no,Same-target PAV flagged in source study; possible binding effect,no
+AFP,ENSG00000081051,Initial instrument screen,UKB_PPP,AFP:P02771:OID20978:v1,rs12506899,4,73453566,T,G,G,T,,,,0.4234592445,,680.6505037340867,beta_se,ST9:330,no,,no
+AGT,ENSG00000135744,Initial instrument screen,deCODE,3484_60,rs2071404,1,230715194,C,A,A,C,,,,0.1043737575,,413.326683304756,normal_equivalent_from_marginal_p,ST02:4327,no,,no
+AHSG,ENSG00000145192,Initial instrument screen,deCODE,3581_53,rs4686790,3,186604193,G,T,G,T,,,,0.2425447316,,1585.8434809718212,normal_equivalent_from_marginal_p,ST02:20686,no,,no
+ALB,ENSG00000163631,Instrument review,deCODE,18380_78,rs144704490,4,73794800,A,T,T,A,,,,,,51.266085013848254,beta_se,"Instrument review, full cis / chr4:73794800:T:A",no,,no
+AMBP,ENSG00000106927,Initial instrument screen,deCODE,15453_3,rs1766098,9,114333484,A,G,G,A,,,,0.08449304175,,82.97312987637837,normal_equivalent_from_marginal_p,ST02:27244,no,,no
+ANG,ENSG00000214274,Initial instrument screen,deCODE,4874_3,rs28535078,14,20676917,G,A,A,G,,,,0.2127236581,,3150.869355469621,normal_equivalent_from_marginal_p,ST02:8476,no,,no
+ANGPTL3,ENSG00000132855,Initial instrument screen,deCODE,10391_1,rs10889352,1,62633352,T,C,C,T,,,,0.3011928429,,663.6065560750976,normal_equivalent_from_marginal_p,ST02:503,no,,no
+APCS,ENSG00000132703,Initial instrument screen,deCODE,2474_54,rs146174215,1,159574733,A,C,C,A,,,,0.01988071571,,520.9033797016891,normal_equivalent_from_marginal_p,ST02:1077,no,,no
+APOA1,ENSG00000118137,Initial instrument screen,deCODE,2750_3,rs182533823,11,116665008,C,T,T,C,,,,0.0009940357853,,87.38943951379454,normal_equivalent_from_marginal_p,ST02:6419,no,Same-target PAV flagged in source study; possible binding effect,no
+APOA2,ENSG00000158874,Initial instrument screen,UKB_PPP,APOA2:P02652:OID30686:v1,rs4073054,1,161230697,C,A,A,C,,,,0.6182902584,,79.20900194771758,beta_se,ST9:679,no,,no
+APOA5,ENSG00000110243,Initial instrument screen,deCODE,15363_32,rs35120633,11,116784884,G,A,A,G,,,,0.06660039761,,5425.970950230513,normal_equivalent_from_marginal_p,ST02:6486,no,Same-target PAV flagged in source study; possible binding effect,no
+APOB,ENSG00000084674,Initial instrument screen,deCODE,2797_56,rs563290,2,21065354,G,A,G,A,,,,0.203777336,,52.0646458001337,normal_equivalent_from_marginal_p,ST02:15426,no,,no
+APOC1,ENSG00000130208,Initial instrument screen,deCODE,15364_101,rs5112,19,44927023,C,G,G,C,,,,0.5576540755,,1367.430086489584,normal_equivalent_from_marginal_p,ST02:14196,no,,no
+APOC3,ENSG00000110245,Initial instrument screen,deCODE,6461_54,rs192489212,11,117349713,A,C,C,A,,,,0.002982107356,,651.2833879583004,normal_equivalent_from_marginal_p,ST02:6545,no,Same-target PAV flagged in source study; possible binding effect,no
+APOF,ENSG00000175336,Initial instrument screen,deCODE,12370_30,rs2020854,12,56349583,T,C,C,T,,,,0.06858846918,,460.7898802499367,normal_equivalent_from_marginal_p,ST02:7404,no,,no
+APOH,ENSG00000091583,Initial instrument screen,deCODE,8288_27,rs75003668,17,66199313,A,G,G,A,,,,0.04274353877,,2371.875440983278,beta_se,8288_27_APOH_b2_Glycoprotein_I.txt.gz,no,,no
+APOM,ENSG00000204444,Initial instrument screen,deCODE,10445_20,rs805295,6,31707520,C,T,T,C,,,,0.03578528827,,533.3138821397924,normal_equivalent_from_marginal_p,ST02:22705,no,,no
+ASGR1,ENSG00000141505,Initial instrument screen,deCODE,5452_71,rs55714927,17,7176997,C,T,T,C,,,,0.1838966203,,121.46691934456601,normal_equivalent_from_marginal_p,ST02:11606,yes,Possible epitope effect,no
+BCHE,ENSG00000114200,Initial instrument screen,deCODE,15514_26,rs150539161,3,165720075,G,A,A,G,,,,0.01789264414,,140.70979814828794,normal_equivalent_from_marginal_p,ST02:19207,no,,no
+C1S,ENSG00000182326,Initial instrument screen,deCODE,8840_61,rs12146727,12,7063032,G,A,A,G,,,,0.1292246521,,4168.332283671616,normal_equivalent_from_marginal_p,ST02:6914,yes,Possible epitope effect,no
+C2,ENSG00000166278,Initial instrument screen,deCODE,3186_2,rs3094662,6,31154168,A,C,C,A,,,,0.1908548708,,267.1778330840972,normal_equivalent_from_marginal_p,ST02:22493,no,,no
+C3,ENSG00000125730,Initial instrument screen,deCODE,5803_24,rs2230199,19,6718376,G,C,C,G,,,,0.2196819085,,121.10147113282311,normal_equivalent_from_marginal_p,ST02:13326,yes,Possible epitope effect,no
+C4BPA,ENSG00000123838,Initial instrument screen,deCODE,9449_150,rs2808467,1,207100456,G,T,T,G,,,,0.1739562624,,1272.8193778648715,normal_equivalent_from_marginal_p,ST02:4172,no,,no
+C4BPB,ENSG00000123843,Instrument review,UKB_PPP,C4BPB:P20851:OID21481:v1,1:207096513:T:C,1,207096513,T,C,C,T,,,,,,472.298415809414,beta_se,"Instrument review, full cis / 1:207269858:T:C:imp:v1",no,,no
+C5,ENSG00000106804,Initial instrument screen,deCODE,2851_63,rs17220750,9,121025721,G,A,A,G,,,,0.0745526839,,212.41956201507614,normal_equivalent_from_marginal_p,ST02:27288,no,,no
+C6,ENSG00000039537,Initial instrument screen,deCODE,4127_75,rs181908440,5,41210093,T,A,A,T,,,,0.007952286282,,719.7546964544063,normal_equivalent_from_marginal_p,ST02:21719,no,Same-target PAV flagged in source study; possible binding effect,no
+C8B,ENSG00000021852,Initial instrument screen,UKB_PPP,C8B:P07358:OID30719:v1,rs626457,1,56941811,C,T,T,C,,,,0.2902584493,,4356.627627136865,beta_se,ST9:1405,no,,no
+C8G,ENSG00000176919,Initial instrument screen,deCODE,14708_59,rs7862602,9,136946019,G,T,G,T,,,,0.4562624254,,3393.9941093608977,normal_equivalent_from_marginal_p,ST02:27986,no,,no
+C9,ENSG00000113600,Initial instrument screen,deCODE,3060_43,rs62358361,5,39327786,G,T,T,G,,,,0.002982107356,,563.4689952862511,normal_equivalent_from_marginal_p,ST02:21678,no,Same-target PAV flagged in source study; possible binding effect,no
+CCL15,ENSG00000275718,Initial instrument screen,deCODE,18289_16,rs73992656,17,35988871,T,A,A,T,,,,0.03677932406,,2086.1515772207526,normal_equivalent_from_marginal_p,ST02:12044,no,,no
+CCL16,ENSG00000275152,Initial instrument screen,deCODE,4913_78,rs1635277,17,35975155,G,A,A,G,,,,0.2296222664,,962.6636373039424,normal_equivalent_from_marginal_p,ST02:12035,no,,no
+CD160,ENSG00000117281,Initial instrument screen,deCODE,17677_47,rs3753436,1,145716953,T,C,C,T,,,,0.4771371769,,274.6568526295735,normal_equivalent_from_marginal_p,ST02:877,no,,no
+CFB,ENSG00000243649,Initial instrument screen,deCODE,4129_72,rs4151672,6,31952053,C,T,T,C,,,,0.04671968191,,1291.5478362691365,normal_equivalent_from_marginal_p,ST02:23090,no,Same-target PAV flagged in source study; possible binding effect,no
+CFH,ENSG00000000971,Initial instrument screen,deCODE,4159_130,rs70620,1,196735867,G,A,A,G,,,,0.1779324056,,711.2010020810023,normal_equivalent_from_marginal_p,ST02:3710,no,Same-target PAV flagged in source study; possible binding effect,no
+CFHR1,ENSG00000244414,Initial instrument screen,deCODE,15468_14,rs60642321,1,196853238,A,G,G,A,,,,0.1928429423,,7294.453188683649,normal_equivalent_from_marginal_p,ST02:4000,no,,no
+CFHR2,ENSG00000080910,Initial instrument screen,deCODE,15584_9,rs6685931,1,196898103,T,C,C,T,,,,0.3846918489,,8719.114485539267,normal_equivalent_from_marginal_p,ST02:4005,no,,no
+CFHR3,ENSG00000116785,Initial instrument screen,deCODE,16836_1,rs10922098,1,196695521,C,T,C,T,,,,0.3628230616,,182.81874373183007,normal_equivalent_from_marginal_p,ST02:2913,no,,no
+CFHR4,ENSG00000134365,Initial instrument screen,deCODE,6471_53,rs10494745,1,196918327,G,A,A,G,,,,0.1123260437,,9654.32268444266,normal_equivalent_from_marginal_p,ST02:4009,yes,Possible epitope effect,no
+CFHR5,ENSG00000134389,Initial instrument screen,deCODE,16055_3,rs35662416,1,196998224,G,A,A,G,,,,0.03280318091,,2571.3736278193855,normal_equivalent_from_marginal_p,ST02:4027,yes,Possible epitope effect,no
+CFI,ENSG00000205403,Initial instrument screen,deCODE,2567_5,rs13117504,4,109737700,C,G,G,C,,,,0.4592445328,,561.9979457331139,normal_equivalent_from_marginal_p,ST02:21460,no,,no
+COLEC10,ENSG00000184374,Instrument review,deCODE,6558_5,rs7844871,8,119047854,C,A,A,C,,,,,,49.31307381787594,beta_se,"Instrument review, full cis / chr8:119047854:A:C",no,,no
+CP,ENSG00000047457,Initial instrument screen,deCODE,17453_34,rs181648651,3,149155392,C,T,T,C,,,,0.001988071571,,116.39712580951571,normal_equivalent_from_marginal_p,ST02:19145,no,Same-target PAV flagged in source study; possible binding effect,yes
+CPB2,ENSG00000080618,Initial instrument screen,deCODE,3518_54,rs9534312,13,46076084,T,C,C,T,,,,0.3359840954,,3510.1949601853858,normal_equivalent_from_marginal_p,ST02:8344,no,Same-target PAV flagged in source study; possible binding effect,no
+CPN2,ENSG00000178772,Initial instrument screen,deCODE,6415_90,rs3732477,3,194341790,C,T,T,C,,,,0.3131212724,,2621.8729110395475,normal_equivalent_from_marginal_p,ST02:20944,yes,Possible epitope effect,no
+CRP,ENSG00000132693,Initial instrument screen,deCODE,4337_49,rs1800947,1,159713648,C,G,G,C,,,,0.05069582505,,191.65998615970787,normal_equivalent_from_marginal_p,ST02:1080,no,,no
+EPO,ENSG00000130427,Initial instrument screen,deCODE,5813_58,rs221790,7,100680659,G,C,G,C,,,,0.4095427435,,69.37817736555981,normal_equivalent_from_marginal_p,ST02:25782,no,,no
+F11,ENSG00000088926,Initial instrument screen,deCODE,2190_55,rs2289252,4,186286227,C,T,T,C,,,,0.388667992,,1519.9398350792771,normal_equivalent_from_marginal_p,ST02:21623,no,,no
+F12,ENSG00000131187,Initial instrument screen,UKB_PPP,F12:P00748:OID30739:v1,rs1801020,5,177409531,A,G,G,A,,,,0.7753479125,,18609.047611498467,beta_se,ST9:5102,no,,no
+F13B,ENSG00000143278,Initial instrument screen,deCODE,5658_64,rs1412635,1,197053918,G,A,A,G,,,,0.4980119284,,1804.50609838524,normal_equivalent_from_marginal_p,ST02:4032,no,,no
+F2,ENSG00000180210,Initial instrument screen,deCODE,4157_2,rs3136516,11,46739206,G,A,G,A,,,,0.4771371769,,180.07062514167833,normal_equivalent_from_marginal_p,ST02:5952,no,,no
+F5,ENSG00000198734,Initial instrument screen,deCODE,4906_35,rs61808983,1,169505159,C,T,T,C,,,,0.03280318091,,1827.1971048968737,normal_equivalent_from_marginal_p,ST02:1280,no,Same-target PAV flagged in source study; possible binding effect,no
+F7,ENSG00000057593,Initial instrument screen,deCODE,3184_25,rs6046,13,113118845,G,A,A,G,,,,0.111332008,,9265.687399772258,normal_equivalent_from_marginal_p,ST02:8439,yes,Possible epitope effect,no
+F9,ENSG00000101981,Initial instrument screen,deCODE,5307_12,rs440051,X,139562758,G,A,A,G,,,,0.1968190855,,103.66254738428943,normal_equivalent_from_marginal_p,ST02:28171,no,,no
+FCN2,ENSG00000160339,Initial instrument screen,deCODE,13717_15,rs11103563,9,134886852,A,G,G,A,,,,0.1043737575,,5477.999833649774,normal_equivalent_from_marginal_p,ST02:27923,no,Same-target PAV flagged in source study; possible binding effect,no
+FCN3,ENSG00000142748,Initial instrument screen,deCODE,5462_62,rs141300199,1,27373964,C,T,T,C,,,,0.001988071571,,260.02071851694257,normal_equivalent_from_marginal_p,ST02:265,yes,Possible epitope effect,no
+FETUB,ENSG00000090512,Initial instrument screen,deCODE,3367_8,rs114780909,3,186642466,T,A,A,T,,,,0.008946322068,,1017.0879164422363,normal_equivalent_from_marginal_p,ST02:20714,no,Same-target PAV flagged in source study; possible binding effect,no
+FGA,ENSG00000171560,Initial instrument screen,UKB_PPP,FGA:P02671:OID30788:v1,rs140473879,4,154557913,C,T,T,C,,,,0.003976143141,,454.493481916545,beta_se,ST9:5451,no,,no
+FGF21,ENSG00000105550,Initial instrument screen,UKB_PPP,FGF21:Q9NSA1:OID21402:v1,rs838131,19,48757420,A,C,C,A,,,,0.5119284294,,258.0045125175209,beta_se,ST9:5471,no,,yes
+FGG,ENSG00000171557,Initial instrument screen,deCODE,4989_7,rs4220,4,154570607,G,A,A,G,,,,0.1998011928,,240.61779200638915,normal_equivalent_from_marginal_p,ST02:21555,no,,no
+FGL1,ENSG00000104760,Initial instrument screen,deCODE,5581_28,rs2073562,8,17885420,A,G,A,G,,,,0.3459244533,,4094.2530184444167,normal_equivalent_from_marginal_p,ST02:26204,no,Same-target PAV flagged in source study; possible binding effect,no
+GC,ENSG00000145321,Initial instrument screen,deCODE,15589_1,rs2139646,4,71905686,A,G,A,G,,,,0.3339960239,,60.89322147954395,normal_equivalent_from_marginal_p,ST02:21221,no,,no
+HAMP,ENSG00000105697,Initial instrument screen,deCODE,3504_58,rs185716928,19,35351419,G,A,A,G,,,,0.0009940357853,,43.44288544020264,normal_equivalent_from_marginal_p,ST02:13663,no,Same-target PAV flagged in source study; possible binding effect,yes
+HGFAC,ENSG00000109758,Initial instrument screen,deCODE,3617_80,rs2498323,4,3449382,G,A,A,G,,,,0.08151093439,,13556.864989376932,normal_equivalent_from_marginal_p,ST02:21052,yes,Possible epitope effect,no
+HP,ENSG00000257017,Initial instrument screen,deCODE,3054_3,rs217184,16,72072066,T,C,C,T,,,,0.2137176938,,5347.237151481022,normal_equivalent_from_marginal_p,ST02:10260,no,Single platform; caution: HP1/HP2 structural variation and assay-binding risk,yes
+HRG,ENSG00000113905,Initial instrument screen,deCODE,4996_66,rs186268843,3,186661567,G,A,A,G,,,,0.2027833002,,10169.128770940066,normal_equivalent_from_marginal_p,ST02:20729,no,,no
+IGFALS,ENSG00000099769,Initial instrument screen,deCODE,6605_17,rs9923699,16,1794111,T,C,T,C,,,,0.3230616302,,200.77825887803047,normal_equivalent_from_marginal_p,ST02:9810,no,,no
+IGFBP1,ENSG00000146678,Initial instrument screen,deCODE,2771_35,rs3828998,7,45889209,T,C,C,T,,,,0.3856858847,,89.16576522326041,normal_equivalent_from_marginal_p,ST02:25486,no,Same-target PAV flagged in source study; possible binding effect,no
+IL1RAP,ENSG00000196083,Initial instrument screen,deCODE,14048_7,rs2885373,3,190628679,T,C,T,C,,,,0.1699801193,,18715.714718921616,normal_equivalent_from_marginal_p,ST02:20927,no,,no
+IL27,ENSG00000197272,Instrument review,UKB_PPP,EBI3_IL27:Q14213_Q8NEV9:OID21389:v1,16:28502082:A:G,16,28502082,A,G,G,A,,,,,,94.57946729481385,beta_se,"Instrument review, full cis / 16:28513403:A:G:imp:v1",yes,Possible epitope effect,no
+INHBC,ENSG00000175189,Initial instrument screen,deCODE,15686_49,rs12423654,12,57444367,T,C,T,C,,,,0.583499006,,8257.270326681462,normal_equivalent_from_marginal_p,ST02:7425,no,,no
+ITIH1,ENSG00000055957,Initial instrument screen,deCODE,7955_195,rs1042779,3,52786995,A,G,G,A,,,,0.3986083499,,4394.577515909807,normal_equivalent_from_marginal_p,ST02:18194,yes,Possible epitope effect,no
+ITIH2,ENSG00000151655,Initial instrument screen,deCODE,9326_33,rs77938199,10,7700504,A,G,G,A,,,,0.08051689861,,3932.5136751988457,normal_equivalent_from_marginal_p,ST02:4479,no,Same-target PAV flagged in source study; possible binding effect,no
+ITIH3,ENSG00000162267,Initial instrument screen,deCODE,7145_1,rs2071044,3,52813585,C,T,T,C,,,,0.4980119284,,3883.0667945143955,normal_equivalent_from_marginal_p,ST02:18215,no,Same-target PAV flagged in source study; possible binding effect,no
+ITIH4,ENSG00000055955,Initial instrument screen,deCODE,4811_33,rs184207222,3,52851024,C,T,T,C,,,,0.001988071571,,114.25099631603008,normal_equivalent_from_marginal_p,ST02:18243,no,Same-target PAV flagged in source study; possible binding effect,no
+KLKB1,ENSG00000164344,Initial instrument screen,deCODE,4152_58,rs4253331,4,186257981,T,C,C,T,,,,0.07852882704,,596.4314080781096,normal_equivalent_from_marginal_p,ST02:21620,no,,no
+KNG1,ENSG00000113889,Initial instrument screen,deCODE,15343_337,rs5030062,3,186736391,A,C,C,A,,,,0.3916500994,,1832.6282409736318,normal_equivalent_from_marginal_p,ST02:20850,no,Same-target PAV flagged in source study; possible binding effect,no
+LBP,ENSG00000129988,Initial instrument screen,deCODE,3074_6,rs2232613,20,38369011,C,T,T,C,,,,0.07256461233,,6247.392392534097,normal_equivalent_from_marginal_p,ST02:17080,yes,Possible epitope effect,no
+LCAT,ENSG00000213398,Initial instrument screen,UKB_PPP,LCAT:P04180:OID30677:v1,rs4986970,16,67942417,A,T,T,A,,,,0.0268389662,,253.744103939668,beta_se,ST9:7983,yes,Possible epitope effect,no
+LEAP2,ENSG00000164406,Initial instrument screen,deCODE,5708_1,rs12515756,5,132903188,T,C,C,T,,,,0.1451292247,,1358.2264895749427,normal_equivalent_from_marginal_p,ST02:22025,no,,no
+LECT2,ENSG00000145826,Initial instrument screen,deCODE,16763_11,rs62623707,5,135952943,A,G,G,A,,,,0.04373757455,,6789.337759713694,normal_equivalent_from_marginal_p,ST02:22056,yes,Possible epitope effect,no
+LPA,ENSG00000198670,Initial instrument screen,UKB_PPP,LPA:P08519:OID30747:v1,rs56393506,6,160668275,C,T,T,C,,,,0.1809145129,,5377.806030755761,beta_se,ST9:8226,no,,no
+LRG1,ENSG00000171236,Initial instrument screen,UKB_PPP,LRG1:P02750:OID30751:v1,rs8105192,19,4547359,C,G,G,C,,,,0.5367793241,,5738.011141333219,beta_se,ST9:8259,no,,no
+MBL2,ENSG00000165471,Initial instrument screen,deCODE,3000_66,rs7899547,10,52777079,T,G,T,G,,,,0.351888668,,13886.110665124206,normal_equivalent_from_marginal_p,ST02:4964,no,,no
+MST1,ENSG00000173531,Initial instrument screen,deCODE,4407_10,rs1131095,3,49676792,T,C,C,T,,,,0.324055666,,31381.718496626927,normal_equivalent_from_marginal_p,ST02:17994,no,Same-target PAV flagged in source study; possible binding effect,no
+NPW,ENSG00000183971,Initial instrument screen,deCODE,9986_14,rs12921264,16,2020432,G,A,A,G,,,,0.2256461233,,2597.4288170616373,normal_equivalent_from_marginal_p,ST02:9832,no,Same-target PAV flagged in source study; possible binding effect,no
+ORM1,ENSG00000229314,Initial instrument screen,UKB_PPP,ORM1:P02763:OID30768:v1,rs10982156,9,114325784,T,A,A,T,,,,0.0745526839,,2262.680090553283,beta_se,ST9:9829,no,,no
+PCSK9,ENSG00000169174,Initial instrument screen,deCODE,5231_79,rs11591147,1,55039974,G,T,T,G,,,,0.02087475149,,529.3148826603109,normal_equivalent_from_marginal_p,ST02:396,yes,Possible epitope effect,no
+PGLYRP2,ENSG00000161031,Initial instrument screen,deCODE,5601_2,rs140755383,19,15474182,C,A,A,C,,,,0.1679920477,,1036.318832843544,normal_equivalent_from_marginal_p,ST02:13548,no,,no
+PLG,ENSG00000122194,Initial instrument screen,deCODE,3710_49,rs143079629,6,160707780,G,A,A,G,,,,0.005964214712,,724.905375995255,normal_equivalent_from_marginal_p,ST02:25290,yes,Possible epitope effect,no
+PON1,ENSG00000005421,Initial instrument screen,UKB_PPP,PON1:P27169:OID30704:v1,rs705379,7,95324583,G,A,A,G,,,,0.4870775348,,9961.91461122836,beta_se,ST9:10589,no,,no
+PON3,ENSG00000105852,Initial instrument screen,UKB_PPP,PON3:Q15166:OID20777:v1,rs149867961,7,95396432,T,C,C,T,,,,0.0268389662,,2061.5980361531288,beta_se,ST9:10597,no,,no
+PROC,ENSG00000115718,Initial instrument screen,deCODE,2961_1,rs61185143,2,127407902,T,C,T,C,,,,0.4194831014,,315.0919788157264,normal_equivalent_from_marginal_p,ST02:16058,no,,no
+PZP,ENSG00000126838,Initial instrument screen,deCODE,6580_29,rs2277413,12,9165188,A,G,G,A,,,,0.3419483101,,4480.720846290863,normal_equivalent_from_marginal_p,ST02:7127,yes,Possible epitope effect,no
+RBP4,ENSG00000138207,Initial instrument screen,deCODE,15633_6,rs116887052,10,93593847,G,T,T,G,,,,0.001988071571,,281.3564715185288,normal_equivalent_from_marginal_p,ST02:5292,yes,Possible epitope effect,no
+RNASE4,ENSG00000258818,Initial instrument screen,deCODE,5644_60,rs143247343,14,20699483,C,T,T,C,,,,0.004970178926,,1499.4603752975577,normal_equivalent_from_marginal_p,ST02:8490,yes,Possible epitope effect,no
+SAA1,ENSG00000173432,Initial instrument screen,deCODE,15515_2,rs10430893,11,18259448,C,T,T,C,,,,0.1133200795,,2260.2390377675633,normal_equivalent_from_marginal_p,ST02:5845,no,,no
+SAA2,ENSG00000134339,Initial instrument screen,deCODE,18832_65,rs10430893,11,18259448,C,T,T,C,,,,0.1133200795,,1442.8552112171776,normal_equivalent_from_marginal_p,ST02:5846,no,,no
+SAA4,ENSG00000148965,Initial instrument screen,deCODE,15516_12,rs7103794,11,18226856,A,G,A,G,,,,0.4761431412,,3563.3236104872412,normal_equivalent_from_marginal_p,ST02:5833,no,,no
+SELENOP,ENSG00000250722,Initial instrument screen,UKB_PPP,SELENOP:P49908:OID30745:v1,rs10038285,5,42689438,G,A,A,G,,,,0.6918489066,,147.24109709593162,beta_se,ST9:11719,no,,yes
+SERPINA1,ENSG00000197249,Initial instrument screen,deCODE,3580_25,rs1243167,14,94375304,G,A,A,G,,,,0.2097415507,,1928.318885706858,normal_equivalent_from_marginal_p,ST02:8788,no,Same-target PAV flagged in source study; possible binding effect,no
+SERPINA10,ENSG00000140093,Initial instrument screen,deCODE,13119_26,rs3790037,14,94284671,C,A,A,C,,,,0.1669980119,,7404.041331410754,normal_equivalent_from_marginal_p,ST02:8775,no,Same-target PAV flagged in source study; possible binding effect,no
+SERPINA11,ENSG00000186910,Initial instrument screen,deCODE,9002_36,rs72631635,14,94455724,G,T,T,G,,,,0.1431411531,,716.5815352233958,normal_equivalent_from_marginal_p,ST02:8962,no,,no
+SERPINA3,ENSG00000196136,Initial instrument screen,deCODE,4153_11,rs12891214,14,94672092,T,C,T,C,,,,0.4194831014,,564.1125815922969,normal_equivalent_from_marginal_p,ST02:9007,no,,no
+SERPINA4,ENSG00000100665,Initial instrument screen,deCODE,3449_58,rs5511,14,94567258,A,T,T,A,,,,0.2326043738,,2136.784490823626,normal_equivalent_from_marginal_p,ST02:8987,no,,no
+SERPINA6,ENSG00000170099,Instrument review,UKB_PPP,SERPINA6:P08185:OID30743:v1,14:94360731:C:T,14,94360731,C,T,T,C,,,,,,988.6855778254755,beta_se,"Instrument review, full cis / 14:94827068:C:T:imp:v1",no,,no
+SERPINA7,ENSG00000123561,Initial instrument screen,deCODE,2706_69,rs1804495,X,106034370,C,A,A,C,,,,0.1143141153,,749.3257862734489,normal_equivalent_from_marginal_p,ST02:28126,yes,Possible epitope effect,no
+SERPINC1,ENSG00000117601,Initial instrument screen,deCODE,3344_60,rs2227624,1,173914872,A,T,T,A,,,,0.004970178926,,89.48463317873482,normal_equivalent_from_marginal_p,ST02:1461,yes,Possible epitope effect,no
+SERPIND1,ENSG00000099937,Initial instrument screen,deCODE,3316_58,rs117226528,22,20960427,C,A,A,C,,,,0.004970178926,,223.00929224338964,normal_equivalent_from_marginal_p,ST02:17455,no,Same-target PAV flagged in source study; possible binding effect,no
+SERPINF2,ENSG00000167711,Initial instrument screen,deCODE,3024_18,rs11078596,17,1714968,C,T,T,C,,,,0.1689860835,,306.1405346101569,normal_equivalent_from_marginal_p,ST02:10478,no,,no
+SHBG,ENSG00000129214,Initial instrument screen,deCODE,4929_55,rs858519,17,7628647,T,C,T,C,,,,0.4274353877,,426.46632225730184,normal_equivalent_from_marginal_p,ST02:11629,no,,no
+ST6GAL1,ENSG00000073849,Initial instrument screen,UKB_PPP,ST6GAL1:P15907:OID20302:v1,rs4686837,3,187021889,G,A,A,G,,,,0.3021868787,,511.56357712193676,beta_se,ST9:12679,no,,no
+TF,ENSG00000091513,Initial instrument screen,deCODE,4162_54,rs8177245,3,133760386,A,G,G,A,,,,0.3459244533,,280.85168596852395,normal_equivalent_from_marginal_p,ST02:19053,no,,yes
+THPO,ENSG00000090534,Initial instrument screen,deCODE,8059_1,rs535950824,3,184184677,G,A,A,G,,,,0.001988071571,,53.240435424047675,normal_equivalent_from_marginal_p,ST02:20667,no,,no
+TNFSF14,ENSG00000125735,Initial instrument screen,deCODE,5355_69,rs413141,19,6675978,A,G,A,G,,,,0.1570576541,,225.1183399539405,normal_equivalent_from_marginal_p,ST02:13064,no,,no
+VTN,ENSG00000109072,Initial instrument screen,deCODE,13125_45,rs704,17,28367840,G,A,G,A,,,,0.550695825,,38987.40057521747,normal_equivalent_from_marginal_p,ST02:11769,yes,Possible epitope effect,no

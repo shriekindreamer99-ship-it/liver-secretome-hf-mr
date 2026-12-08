@@ -1,0 +1,11 @@
+Observational model,Rule,Paired n,Associated n,A (A′),B,C (C+),Strict unresolved,Below threshold,D
+Fixed-effect meta-analysis,Primary,89,25,23 (1),2,0 (0),0,64,28
+Fixed-effect meta-analysis,Strict,89,25,21 (1),2,0 (0),2,64,28
+HUNT 3,Primary,89,2,2 (0),0,0 (0),0,87,28
+HUNT 3,Strict,89,2,2 (0),0,0 (0),0,87,28
+ARIC visit 3,Primary,89,12,12 (1),0,0 (0),0,77,28
+ARIC visit 3,Strict,89,12,10 (1),0,0 (0),2,77,28
+ARIC visit 5,Primary,89,4,4 (0),0,0 (0),0,85,28
+ARIC visit 5,Strict,89,4,4 (0),0,0 (0),0,85,28
+Random-effects meta-analysis,Primary,89,17,17 (1),0,0 (0),0,72,28
+Random-effects meta-analysis,Strict,89,17,14 (1),0,0 (0),3,72,28

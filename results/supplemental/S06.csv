@@ -1,0 +1,7 @@
+Exposure,Estimator,k,β,95% CI,P,Joint F
+MRI liver fat,IVW,7,−0.046,−0.120 to 0.028,0.22,156.5
+MRI liver fat,Weighted median,7,−0.100,−0.167 to −0.033,0.0036,156.5
+MRI liver fat,MR-Egger,7,−0.083,−0.257 to 0.091,0.28,156.5
+FinnGen R13 NAFLD,IVW,9,−0.010,−0.046 to 0.026,0.60,83.3
+FinnGen R13 NAFLD,Weighted median,9,−0.040,−0.070 to −0.010,0.0094,83.3
+FinnGen R13 NAFLD,MR-Egger,9,−0.071,−0.163 to 0.021,0.11,83.3

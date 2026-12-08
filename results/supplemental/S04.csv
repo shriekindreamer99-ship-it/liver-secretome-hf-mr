@@ -1,0 +1,14 @@
+Source A,Source B,Overlap status,Basis
+UKB-PPP,"LV mass, HERMES2 HF, Haas MRI liver fat and Pan-UKB lipids",Possible partial,UK Biobank is a shared source. Exact participant intersections are unavailable.
+deCODE,HERMES2 HF and Bell serum iron,Possible partial,Both include Icelandic data. Exact participant intersections are unavailable.
+deCODE,"UKB LV mass, FinnGen R12 HF and Pan-UKB lipids",No common documented source cohort,"Icelandic, UK and Finnish source studies as applicable."
+UKB-PPP,FinnGen R12 HF,No common documented source cohort,UK Biobank and Finnish source studies.
+Haas MRI liver fat,LV mass,Possible partial,Both include UK Biobank imaging.
+FinnGen R13 NAFLD,LV mass,No common documented source cohort,FinnGen and UK Biobank.
+HERMES2 HF,FinnGen R12 HF,Possible partial,HERMES2 includes FinnGen R3. The R3/R12 intersection is unavailable.
+HERMES2 HF,Shah ARIC visit 3 and visit 5,Possible partial,"ARIC contributed to HERMES2. CHS is also an HERMES2 cohort, but is not a Shah source in this comparison."
+HERMES2 HF,Shah HUNT 3,No common documented source cohort,HUNT 3 was not found in the HERMES2 EUR HF cohort list.
+HERMES2 HF,Njoroge CHS,"Shared cohort, intersection unknown",CHS contributed to the HERMES2 European all-cause HF analysis [16]. The participant intersection is unavailable.
+HERMES2 HF,Njoroge AGES-RS,Possible indirect overlap,"AGES-RS was not listed separately. HERMES2 includes Icelandic deCODE data, which may overlap with AGES-RS [5,16]. The participant intersection is unknown."
+GTEx tissue releases,GTEx liver and left ventricle,Possible partial,Shared donors are possible across tissues.
+Published HF references,Current HERMES2 HF or FinnGen comparison,Possible partial,Older HERMES data and contemporary HF releases can share participant sources.

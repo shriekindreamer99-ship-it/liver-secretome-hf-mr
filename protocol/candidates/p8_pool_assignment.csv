@@ -1,0 +1,13 @@
+gene,ensembl_id,decode_assay,decode_cis_status,decode_eligible_before_reference,decode_eur_reference_matched,decode_r2_lt_0_1,decode_r2_lt_0_001,decode_lead,ukb_ppp_assay,ukb_ppp_cis_status,ukb_ppp_eligible_before_reference,ukb_ppp_eur_reference_matched,ukb_ppp_r2_lt_0_1,ukb_ppp_r2_lt_0_001,ukb_ppp_lead,gtex_liver_eqtl_status,gtex_liver_eqtl_lead,p8_assignment
+ALB,ENSG00000163631,18380_78,complete,25,12,2,2,rs144704490,,not_measured,,,,,,no_usable_eQTL,,main
+ANGPTL8,ENSG00000130173,7183_102,complete,0,0,0,0,,,not_measured,,,,,,no_usable_eQTL,,excluded
+APOC2,ENSG00000234906,6350_43,complete,0,0,0,0,,,not_measured,,,,,,no_usable_eQTL,,excluded
+C4BPB,ENSG00000123843,7155_46,complete,0,0,0,0,,C4BPB:P20851:OID21481:v1,complete,503,495,25,4,1:207096513:T:C,no_usable_eQTL,,main
+COLEC10,ENSG00000184374,6558_5,complete,9,9,2,1,rs7844871,,not_measured,,,,,,no_usable_eQTL,,main
+CPN1,ENSG00000120054,7142_5,complete,0,0,0,0,,,not_measured,,,,,,no_usable_eQTL,,excluded
+FGB,ENSG00000171564,18890_227,complete,0,0,0,0,,,not_measured,,,,,,no_usable_eQTL,,excluded
+GDF2,ENSG00000263761,4880_21,complete,0,0,0,0,,GDF2:Q9UK05:OID20202:v1,complete,0,0,0,0,,no_usable_eQTL,,excluded
+HPX,ENSG00000110169,15347_12,complete,0,0,0,0,,,not_measured,,,,,,no_usable_eQTL,,excluded
+IL27,ENSG00000197272,,not_measured,,,,,,EBI3_IL27:Q14213_Q8NEV9:OID21389:v1,complete,247,226,1,1,16:28502082:A:G,eqtl_usable,rs56354901,main
+OIT3,ENSG00000138315,6296_36,complete,0,0,0,0,,,not_measured,,,,,,no_usable_eQTL,,excluded
+SERPINA6,ENSG00000170099,4785_30,complete,0,0,0,0,,SERPINA6:P08185:OID30743:v1,complete,732,717,33,5,14:94360731:C:T,no_usable_eQTL,,main

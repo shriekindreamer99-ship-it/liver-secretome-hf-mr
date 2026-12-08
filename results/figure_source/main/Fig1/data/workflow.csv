@@ -1,0 +1,5 @@
+step,method,detail
+Preliminary liver-fat gate,Haas MRI liver fat + FinnGen NAFLD,Gate not met for LV mass
+Stage 1,117 proteins · lead cis-pQTL Wald ratios,LV mass and HERMES2 HF · separate BH families
+Stage 2,16 proteins · 11 FDR hits ∪ 6 anchors,"Multi-SNP MR and colocalization, where available"
+HF follow-up,FinnGen R12 HF,Direction and CI concordance

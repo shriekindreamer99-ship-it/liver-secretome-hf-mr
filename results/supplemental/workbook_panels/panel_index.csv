@@ -1,0 +1,57 @@
+table,archived_panel,release_file,rows,release_treatment
+S10,All 141 assignments,S10_all_141_assignments.csv,141,column projection
+S10,Five eQTL-only tools,S10_five_eqtl_only_tools.csv,5,column projection
+S10,Twelve instrument reviews,S10_twelve_instrument_reviews.csv,12,archived panel view
+S11,Lead variants,S11_lead_variants.csv,117,archived panel view
+S11,Outcome harmonization,S11_outcome_harmonization.csv,351,archived panel view
+S11,Assay instrument availability,S11_assay_instrument_availability.csv,282,archived panel view
+S11,Lead variant annotation and assay risk,S11_lead_variant_annotation_and_assay_risk.csv,181,archived panel view
+S11,Liver-fat criterion instruments and outcome harmonization,S11_liver_fat_criterion_instruments_and_outcome_harmonization.csv,18,archived panel view
+S12,117 proteins and both primary outcomes,S12_117_proteins_and_both_primary_outcomes.csv,117,column projection
+S12,FinnGen concordance and coefficients,S12_finngen_concordance_and_coefficients.csv,117,archived panel view
+S12,Stage 2 entry,S12_stage_2_entry.csv,16,archived panel view
+S13,234 stage-1 effect intervals and categories,S13_234_stage_1_effect_intervals_and_categories.csv,234,archived panel view
+S13,Observed and standardized MDE,S13_observed_and_standardized_mde.csv,234,column projection
+S13,Scenario counts,S13_scenario_counts.csv,6,archived panel view
+S13,MDE empirical cumulative distribution,S13_mde_empirical_cumulative_distribution.csv,207,archived panel view
+S13,Anchor planning and observed MDEs,S13_anchor_planning_and_observed_mdes.csv,15,column projection
+S14,All 27 proxy coverage searches,S14_all_27_proxy_coverage_searches.csv,27,column projection
+S14,Seven repaired pairs,S14_seven_repaired_pairs.csv,7,column projection
+S14,HAMP and CP in FinnGen R12,S14_hamp_and_cp_in_finngen_r12.csv,2,archived panel view
+S15,Multivariant estimates,S15_multivariant_estimates.csv,108,archived panel view
+S15,Robust estimators,S15_robust_estimators.csv,80,archived panel view
+S15,HP lead exclusion,S15_hp_lead_exclusion.csv,6,archived panel view
+S15,Available instruments by assay,S15_available_instruments_by_assay.csv,19,archived panel view
+S15,Assay-specific HF concordance,S15_assay_specific_hf_concordance.csv,36,archived panel view
+S15,APOH and MST1 strict estimates,S15_apoh_and_mst1_strict_estimates.csv,12,archived panel view
+S15,Variant-level instrument ledger,S15_variant_level_instrument_ledger.csv,5226,archived panel view
+S16,Original posterior rows plus archived display labels,S16_original_posterior_rows_plus_archived_display_labels.csv,54,column projection
+S17,60 prior and assay combinations,S17_60_prior_and_assay_combinations.csv,60,archived panel view
+S18,Nine lipid comparisons,S18_nine_lipid_comparisons.csv,9,column projection
+S19,Reference coverage and published effects,S19_reference_coverage_and_published_effects.csv,6,archived panel view
+S19,Published Fenland colocalization models,S19_published_fenland_colocalization_models.csv,9,archived panel view
+S20,Five-protein summary,S20_five_protein_summary.csv,5,column projection
+S20,DLL1 and ENPEP final regional follow-up,S20_dll1_and_enpep_final_regional_follow_up.csv,2,archived panel view
+S20,DLL1 full colocalization,S20_dll1_full_colocalization.csv,1,column projection
+S20,ENPEP full colocalization,S20_enpep_full_colocalization.csv,1,column projection
+S20,DLL1 IVW,S20_dll1_ivw.csv,2,archived panel view
+S20,ENPEP IVW or Wald,S20_enpep_ivw_or_wald.csv,2,archived panel view
+S20,DLL1 robust estimators,S20_dll1_robust_estimators.csv,2,archived panel view
+S21,Final four lipid pairs and HAMP–iron availability,S21_final_four_lipid_pairs_and_hamp_iron_availability.csv,5,column projection
+S21,Initial availability audit,S21_initial_availability_audit.csv,5,archived panel view
+S22,Bulk and cell-type summaries,S22_bulk_and_cell_type_summaries.csv,16,archived panel view
+S22,Cell-type entries,S22_cell_type_entries.csv,400,archived panel view
+S22,GTEx TPM ratios and grades,S22_gtex_tpm_ratios_and_grades.csv,16,archived panel view
+S23,18 liver colocalizations,S23_18_liver_colocalizations.csv,18,column projection
+S23,GTEx locus audit,S23_gtex_locus_audit.csv,11,column projection
+S23,Liver–left ventricle same-allele directions,S23_liver_left_ventricle_same_allele_directions.csv,11,column projection
+S24,Marginal eligibility and baseline results,S24_marginal_eligibility_and_baseline_results.csv,4,column projection
+S24,Five prior levels per platform,S24_five_prior_levels_per_platform.csv,10,archived panel view
+S24,Six isolated-signal colocalizations,S24_six_isolated_signal_colocalizations.csv,6,archived panel view
+S25,All 117 proteins and five statistical models,S25_all_117_proteins_and_five_statistical_models.csv,117,column projection
+S25,Observational aptamer mapping,S25_observational_aptamer_mapping.csv,585,column projection
+S25,Dataset-level coverage,S25_dataset_level_coverage.csv,11,archived panel view
+S25,Class D counts,S25_class_d_counts.csv,4,archived panel view
+S26,Four transition matrices,S26_four_transition_matrices.csv,64,archived panel view
+S26,"Counts with 89, 117 and associated-model denominators",S26_counts_with_89_117_and_associated_model_denominators.csv,75,archived panel view
+S27,External observational cohort comparison,S27_external_observational_cohort_comparison.csv,25,archived panel view

@@ -1,0 +1,20 @@
+analysis_status,dataset,version,role,cohort,build,scope,source
+冻结后补充,HPA,HPA v26.0,候选蛋白锁定,人组织图谱,—,141 个 HPA 客观名单含 7 个锚定,https://www.proteinatlas.org/about/download
+冻结后补充,deCODE,Ferkingstad 2021 ST01/ST02 及原 assay 边际 cis,蛋白暴露,冰岛 deCODE,GRCh38,SomaScan v4；项目以逐 assay N 为准,https://doi.org/10.1038/s41588-021-00978-w
+冻结后补充,UKB-PPP,Sun 2023 欧裔 discovery ST3/ST9 及原 assay 边际 cis,蛋白暴露,UK Biobank,GRCh38 坐标,Olink；逐 assay N,https://doi.org/10.1038/s41586-023-06592-6
+冻结后补充,GTEx liver,GTEx v8 Liver,肝脏转录层、补充池、来源核对,GTEx 供体,GRCh38,Liver eQTL N=208,https://doi.org/10.1126/science.aaz1776
+冻结后补充,GTEx heart,GTEx v8 Heart Left Ventricle,阶段 F1 同位点方向,GTEx 供体,GRCh38,供体与 GTEx Liver 可能部分重叠,https://doi.org/10.1126/science.aaz1776
+冻结后补充,Broadaway liver,Broadaway 2024 Zenodo v2 边际包,冻结后 T2,四个欧洲祖裔肝组织 microarray 队列,GRCh37,"最多 N=1,183；T2 只提 APOH 和 MST1",https://zenodo.org/records/20433104
+冻结后补充,1KG EUR,1000 Genomes NYGC 30× EUR 503,LD 参考,欧洲 5 个祖源组,GRCh38,同一参考用于原 LD 和冻结后代理核查,https://doi.org/10.1016/j.cell.2022.08.004
+冻结后补充,Haas,GCST90029073,阶段 B 肝脂肪暴露,UKB 影像,GRCh37 坐标转换,"MRI 肝脂肪 N=32,974",https://www.ebi.ac.uk/gwas/studies/GCST90029073
+冻结后补充,FinnGen NAFLD,FinnGen R13 NAFLD,阶段 B 备份暴露,芬兰 FinnGen,GRCh38,"3,943 病例、496,243 对照",https://r13.risteys.finngen.fi/endpoints/NAFLD
+冻结后补充,LV mass,Nicholls GCST90797578,主要结局,UKB 影像欧裔,GRCh38,"研究登记 N=56,204；逐 SNP N 可不同",https://www.ebi.ac.uk/gwas/studies/GCST90797578
+冻结后补充,HERMES2 HF,Pheno1 EUR FORMAT-METAL,主要结局、B4 流程校准,含 UKB、deCODE、FinnGen R3、MVP 等,GRCh37,"队列表 139,533 病例、1,568,809 对照；逐 SNP N 可不同",https://doi.org/10.1038/s41588-024-02064-3
+冻结后补充,FinnGen HF,FinnGen R12 I9_HEARTFAIL,HF 敏感性、替代覆盖,芬兰 FinnGen,GRCh38,"37,653 病例、462,695 对照",https://r12.risteys.finngen.fi/endpoints/I9_HEARTFAIL
+冻结后补充,LVEF,GCST90435261,次要结局登记及官方归档,UKB 影像,GRCh37,"N=36,083",https://www.ebi.ac.uk/gwas/studies/GCST90435261
+冻结后补充,GLS,GCST90435266,次要结局登记及官方归档,UKB 影像,GRCh37,"N=35,052",https://www.ebi.ac.uk/gwas/studies/GCST90435266
+冻结后补充,FinnGen HHD,FinnGen R12 I9_HYPTENSHD,次要结局登记,芬兰 FinnGen,GRCh38,"11,728 病例、345,634 对照",https://r12.risteys.finngen.fi/endpoints/I9_HYPTENSHD
+冻结后补充,Pan-UKB lipids,Pan-UKB EUR IRNT 30640/30780/30870,APOH 血脂区域；B5 血脂可得性,UKB,GRCh37,ApoB、LDL-C、TG；本项目已有 APOH 区域,https://pan.ukbb.broadinstitute.org/downloads/
+冻结后补充,Bell iron,Bell 2021 serum iron,B5 血清铁来源核对,deCODE、INTERVAL、DBDS,发布 GRCh38,"N=163,511；未归档本配对原位点",https://doi.org/10.1038/s42003-020-01575-z
+冻结后补充,Pereira HF,Pereira 2023 Fenland pQTL 与 HERMES/MVP HF,B4 发表方向与共定位支持,Fenland；HERMES、MVP,—,基准结果取表 2,https://doi.org/10.1038/s41467-023-39253-3
+冻结后补充,Organ imaging,Nature Communications 2026 17:8565,B6 面板覆盖,UKB-PPP／UKB 多器官影像,—,"2,923 种蛋白；只用既有面板映射",https://doi.org/10.1038/s41467-026-74715-4

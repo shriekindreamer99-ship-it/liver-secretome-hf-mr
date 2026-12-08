@@ -1,0 +1,142 @@
+gene,ensembl_id,hpa_rna_tissue_specificity,hpa_tissue_specific_nTPM,hpa_secretome_location,uniprot,chr_hg38,gene_start_hg38,gene_end_hg38,hpa_version,hpa_download_date,source
+A1BG,ENSG00000121410,Tissue enriched,liver: 565.1,Secreted to blood,P04217,19,58345178,58353492,26.0,2026-12-02,objective
+AFM,ENSG00000079557,Tissue enriched,liver: 898.8,Secreted to blood,P43652,4,73481745,73504001,26.0,2026-12-02,objective
+AFP,ENSG00000081051,Tissue enriched,liver: 3.4,Secreted to blood,P02771,4,73431138,73456174,26.0,2026-12-02,objective
+AGT,ENSG00000135744,Tissue enriched,liver: 1554.9,Secreted to blood,P01019,1,230690776,230745576,26.0,2026-12-02,objective
+AHSG,ENSG00000145192,Tissue enriched,liver: 5439.8,Secreted to blood,P02765,3,186613060,186621318,26.0,2026-12-02,objective
+ALB,ENSG00000163631,Tissue enriched,liver: 198523.8,Secreted to blood,P02768,4,73397114,73421482,26.0,2026-12-02,objective
+AMBP,ENSG00000106927,Tissue enriched,liver: 10227.4,Secreted to blood,P02760,9,114060127,114078328,26.0,2026-12-02,objective
+ANG,ENSG00000214274,Tissue enriched,liver: 2816.4,Secreted to blood,P03950,14,20684177,20698971,26.0,2026-12-02,objective
+ANGPTL3,ENSG00000132855,Tissue enriched,liver: 631.8,Secreted to blood,Q9Y5C1,1,62597520,62606313,26.0,2026-12-02,objective
+ANGPTL6,ENSG00000130812,Tissue enriched,liver: 29.3,Secreted to blood,Q8NI99,19,10092338,10102678,26.0,2026-12-02,objective
+ANGPTL8,ENSG00000130173,Tissue enriched,liver: 408.5,Secreted to blood,Q6UXH0,19,11237450,11241943,26.0,2026-12-02,objective
+APCS,ENSG00000132703,Tissue enriched,liver: 3389.4,Secreted to blood,P02743,1,159587826,159588865,26.0,2026-12-02,objective
+APOA1,ENSG00000118137,Tissue enriched,liver: 20151.0,Secreted to blood,P02647,11,116835751,116837622,26.0,2026-12-02,objective
+APOA2,ENSG00000158874,Tissue enriched,liver: 33506.8,Secreted to blood,P02652,1,161222292,161223631,26.0,2026-12-02,objective
+APOA5,ENSG00000110243,Tissue enriched,liver: 568.8,Secreted to blood,Q6Q788,11,116789367,116792420,26.0,2026-12-02,objective
+APOB,ENSG00000084674,Group enriched,intestine: 286.7;liver: 1114.1,Secreted to blood,P04114,2,21001429,21044073,26.0,2026-12-02,objective
+APOC1,ENSG00000130208,Tissue enriched,liver: 18659.9,Secreted to blood,P02654,19,44914247,44919349,26.0,2026-12-02,objective
+APOC2,ENSG00000234906,Tissue enriched,liver: 8987.5,Secreted to blood,P02655,19,44946035,44949565,26.0,2026-12-02,objective
+APOC3,ENSG00000110245,Tissue enriched,liver: 28690.9,Secreted to blood,P02656,11,116829706,116833072,26.0,2026-12-02,objective
+APOC4,ENSG00000267467,Tissue enriched,liver: 585.9,Secreted to blood,P55056,19,44942237,44945496,26.0,2026-12-02,objective
+APOF,ENSG00000175336,Tissue enriched,liver: 389.4,Secreted to blood,Q13790,12,56360568,56362857,26.0,2026-12-02,objective
+APOH,ENSG00000091583,Tissue enriched,liver: 16781.5,Secreted to blood,P02749,17,66212033,66256525,26.0,2026-12-02,objective
+APOM,ENSG00000204444,Tissue enriched,liver: 448.8,Secreted to blood,O95445,6,31652416,31658210,26.0,2026-12-02,objective
+ASGR1,ENSG00000141505,Tissue enriched,liver: 1142.4,Secreted to blood,P07306,17,7173431,7179564,26.0,2026-12-02,objective
+BCHE,ENSG00000114200,Tissue enriched,liver: 490.0,Secreted to blood,P06276,3,165772904,165837462,26.0,2026-12-02,objective
+C1S,ENSG00000182326,Tissue enriched,liver: 2663.1,Secreted to blood,P09871,12,6988259,7071032,26.0,2026-12-02,objective
+C2,ENSG00000166278,Tissue enriched,liver: 454.7,Secreted to blood,P06681,6,31897785,31945673,26.0,2026-12-02,objective
+C3,ENSG00000125730,Tissue enriched,liver: 5062.4,Secreted to blood,P01024,19,6677704,6730562,26.0,2026-12-02,objective
+C4B,ENSG00000224389,Group enriched,adrenal gland: 174.9;liver: 262.1,Secreted to blood,P0C0L5,6,32014795,32035418,26.0,2026-12-02,objective
+C4BPA,ENSG00000123838,Tissue enriched,liver: 1793.3,Secreted to blood,P04003,1,207104233,207144972,26.0,2026-12-02,objective
+C4BPB,ENSG00000123843,Tissue enriched,liver: 440.2,Secreted to blood,P20851,1,207088860,207099993,26.0,2026-12-02,objective
+C5,ENSG00000106804,Tissue enriched,liver: 418.8,Secreted to blood,P01031,9,120932987,121075195,26.0,2026-12-02,objective
+C6,ENSG00000039537,Tissue enriched,liver: 588.3,Secreted to blood,P13671,5,41142116,41261438,26.0,2026-12-02,objective
+C8A,ENSG00000157131,Tissue enriched,liver: 464.3,Secreted to blood,P07357,1,56854768,56918223,26.0,2026-12-02,objective
+C8B,ENSG00000021852,Tissue enriched,liver: 607.6,Secreted to blood,P07358,1,56929207,56974383,26.0,2026-12-02,objective
+C8G,ENSG00000176919,Tissue enriched,liver: 522.4,Secreted to blood,P07360,9,136945185,136946975,26.0,2026-12-02,objective
+C9,ENSG00000113600,Tissue enriched,liver: 1222.6,Secreted to blood,P02748,5,39284140,39371324,26.0,2026-12-02,objective
+CCL15,ENSG00000275718,Group enriched,intestine: 77.7;liver: 40.2,Secreted to blood,Q16663,17,35996440,36001553,26.0,2026-12-02,objective
+CCL16,ENSG00000275152,Tissue enriched,liver: 112.4,Secreted to blood,O15467,17,35976493,35981497,26.0,2026-12-02,objective
+CD160,ENSG00000117281,Group enriched,bone marrow: 4.8;brain: 15.2;intestine: 4.4;liver: 4.7;lymphoid tissue: 12.7,Secreted to blood,O95971,1,145719471,145739288,26.0,2026-12-02,objective
+CETP,ENSG00000087237,Group enriched,adipose tissue: 31.4;liver: 40.2;lymphoid tissue: 56.2;placenta: 34.0,Secreted to blood,P11597,16,56961923,56983845,26.0,2026-12-02,objective
+CFB,ENSG00000243649,Tissue enriched,liver: 2370.8,Secreted to blood,P00751,6,31945650,31952086,26.0,2026-12-02,objective
+CFH,ENSG00000000971,Tissue enriched,liver: 1585.8,Secreted to blood,P08603,1,196651754,196752476,26.0,2026-12-02,objective
+CFHR1,ENSG00000244414,Tissue enriched,liver: 1937.3,Secreted to blood,Q03591,1,196819731,196837159,26.0,2026-12-02,objective
+CFHR2,ENSG00000080910,Tissue enriched,liver: 1262.2,Secreted to blood,P36980,1,196943738,196959622,26.0,2026-12-02,objective
+CFHR3,ENSG00000116785,Tissue enriched,liver: 366.8,Secreted to blood,Q02985,1,196774813,196795407,26.0,2026-12-02,objective
+CFHR4,ENSG00000134365,Tissue enriched,liver: 95.0,Secreted to blood,Q92496,1,196888014,196918795,26.0,2026-12-02,objective
+CFHR5,ENSG00000134389,Tissue enriched,liver: 156.2,Secreted to blood,Q9BXR6,1,196975010,197009678,26.0,2026-12-02,objective
+CFI,ENSG00000205403,Tissue enriched,liver: 917.6,Secreted to blood,P05156,4,109731008,109802150,26.0,2026-12-02,objective
+COLEC10,ENSG00000184374,Tissue enriched,liver: 61.4,Secreted to blood,Q9Y6Z7,8,118995452,119108455,26.0,2026-12-02,objective
+CP,ENSG00000047457,Tissue enriched,liver: 1750.2,Secreted to blood,P00450,3,149162410,149221829,26.0,2026-12-02,both
+CPB2,ENSG00000080618,Tissue enriched,liver: 1387.2,Secreted to blood,Q96IY4,13,46053186,46105033,26.0,2026-12-02,objective
+CPN1,ENSG00000120054,Tissue enriched,liver: 73.2,Secreted to blood,P15169,10,100042193,100081869,26.0,2026-12-02,objective
+CPN2,ENSG00000178772,Tissue enriched,liver: 204.5,Secreted to blood,P22792,3,194339768,194351328,26.0,2026-12-02,objective
+CRP,ENSG00000132693,Tissue enriched,liver: 8524.7,Secreted to blood,P02741,1,159712289,159714589,26.0,2026-12-02,objective
+CXCL2,ENSG00000081041,Tissue enriched,liver: 537.4,Secreted to blood,P19875,4,74097040,74099196,26.0,2026-12-02,objective
+DNASE1L3,ENSG00000163687,Group enriched,liver: 253.4;lymphoid tissue: 247.9,Secreted to blood,Q13609,3,58192257,58214697,26.0,2026-12-02,objective
+EPO,ENSG00000130427,Tissue enriched,liver: 34.4,Secreted to blood,P01588,7,100720468,100723700,26.0,2026-12-02,objective
+F11,ENSG00000088926,Tissue enriched,liver: 227.2,Secreted to blood,P03951,4,186266189,186289681,26.0,2026-12-02,objective
+F12,ENSG00000131187,Tissue enriched,liver: 593.2,Secreted to blood,P00748,5,177402133,177416583,26.0,2026-12-02,objective
+F13B,ENSG00000143278,Tissue enriched,liver: 187.2,Secreted to blood,P05160,1,197038741,197067260,26.0,2026-12-02,objective
+F2,ENSG00000180210,Tissue enriched,liver: 1138.4,Secreted to blood,P00734,11,46719196,46739506,26.0,2026-12-02,objective
+F5,ENSG00000198734,Group enriched,choroid plexus: 77.1;liver: 164.8;placenta: 44.1,Secreted to blood,P12259,1,169511951,169586588,26.0,2026-12-02,objective
+F7,ENSG00000057593,Tissue enriched,liver: 128.6,Secreted to blood,P08709,13,113105788,113120685,26.0,2026-12-02,objective
+F9,ENSG00000101981,Tissue enriched,liver: 659.1,Secreted to blood,P00740,X,139530739,139563459,26.0,2026-12-02,objective
+FCN2,ENSG00000160339,Group enriched,adrenal gland: 24.2;liver: 93.1,Secreted to blood,Q15485,9,134880810,134887523,26.0,2026-12-02,objective
+FCN3,ENSG00000142748,Group enriched,liver: 260.7;lung: 688.3,Secreted to blood,O75636,1,27369110,27374824,26.0,2026-12-02,objective
+FETUB,ENSG00000090512,Tissue enriched,liver: 219.3,Secreted to blood,Q9UGM5,3,186635969,186653141,26.0,2026-12-02,objective
+FGA,ENSG00000171560,Tissue enriched,liver: 17201.5,Secreted to blood,P02671,4,154583126,154590742,26.0,2026-12-02,objective
+FGB,ENSG00000171564,Tissue enriched,liver: 16764.8,Secreted to blood,P02675,4,154563011,154572807,26.0,2026-12-02,objective
+FGF21,ENSG00000105550,Tissue enriched,liver: 79.4,Secreted to blood,Q9NSA1,19,48755524,48758333,26.0,2026-12-02,both
+FGG,ENSG00000171557,Tissue enriched,liver: 15475.1,Secreted to blood,P02679,4,154604134,154612967,26.0,2026-12-02,objective
+FGL1,ENSG00000104760,Tissue enriched,liver: 3863.2,Secreted to blood,Q08830,8,17864380,17910365,26.0,2026-12-02,objective
+GC,ENSG00000145321,Tissue enriched,liver: 7722.0,Secreted to blood,P02774,4,71741696,71804041,26.0,2026-12-02,objective
+GDF2,ENSG00000263761,Tissue enriched,liver: 17.4,Secreted to blood,Q9UK05,10,47322454,47327588,26.0,2026-12-02,objective
+GPLD1,ENSG00000112293,Tissue enriched,liver: 43.1,Secreted to blood,P80108,6,24424565,24495205,26.0,2026-12-02,objective
+HABP2,ENSG00000148702,Tissue enriched,liver: 408.9,Secreted to blood,Q14520,10,113550837,113589602,26.0,2026-12-02,objective
+HAMP,ENSG00000105697,Tissue enriched,liver: 3623.6,Secreted to blood,P81172,19,35280716,35285143,26.0,2026-12-02,both
+HGFAC,ENSG00000109758,Tissue enriched,liver: 223.6,Secreted to blood,Q04756,4,3441968,3449486,26.0,2026-12-02,objective
+HP,ENSG00000257017,Tissue enriched,liver: 55848.1,Secreted to blood,P00738,16,72054505,72061055,26.0,2026-12-02,both
+HPR,ENSG00000261701,Tissue enriched,liver: 758.6,Secreted to blood,P00739,16,72063148,72077246,26.0,2026-12-02,objective
+HPX,ENSG00000110169,Tissue enriched,liver: 4942.7,Secreted to blood,P02790,11,6431049,6442617,26.0,2026-12-02,both
+HRG,ENSG00000113905,Tissue enriched,liver: 5081.0,Secreted to blood,P04196,3,186660216,186678234,26.0,2026-12-02,objective
+IGFALS,ENSG00000099769,Tissue enriched,liver: 112.7,Secreted to blood,P35858,16,1790413,1794971,26.0,2026-12-02,objective
+IGFBP1,ENSG00000146678,Tissue enriched,liver: 1120.5,Secreted to blood,P08833,7,45888360,45893660,26.0,2026-12-02,objective
+IL1RAP,ENSG00000196083,Tissue enriched,liver: 210.8,Secreted to blood,Q9NPH3,3,190514051,190659750,26.0,2026-12-02,objective
+IL27,ENSG00000197272,Tissue enriched,liver: 25.9,Secreted to blood,Q8NEV9,16,28499362,28512051,26.0,2026-12-02,objective
+INHBC,ENSG00000175189,Tissue enriched,liver: 154.2,Secreted to blood,P55103,12,57434784,57452062,26.0,2026-12-02,objective
+INHBE,ENSG00000139269,Tissue enriched,liver: 134.1,Secreted to blood,P58166,12,57452323,57459280,26.0,2026-12-02,objective
+ITIH1,ENSG00000055957,Tissue enriched,liver: 1407.7,Secreted to blood,P19827,3,52777595,52792068,26.0,2026-12-02,objective
+ITIH2,ENSG00000151655,Tissue enriched,liver: 2016.4,Secreted to blood,P19823,10,7703316,7749520,26.0,2026-12-02,objective
+ITIH3,ENSG00000162267,Tissue enriched,liver: 798.4,Secreted to blood,Q06033,3,52794768,52808799,26.0,2026-12-02,objective
+ITIH4,ENSG00000055955,Tissue enriched,liver: 1743.0,Secreted to blood,Q14624,3,52812962,52830688,26.0,2026-12-02,objective
+KLKB1,ENSG00000164344,Tissue enriched,liver: 306.8,Secreted to blood,P03952,4,186226438,186258471,26.0,2026-12-02,objective
+KNG1,ENSG00000113889,Tissue enriched,liver: 2986.1,Secreted to blood,P01042,3,186717348,186744410,26.0,2026-12-02,objective
+LBP,ENSG00000129988,Tissue enriched,liver: 1320.7,Secreted to blood,P18428,20,38346482,38377013,26.0,2026-12-02,objective
+LCAT,ENSG00000213398,Tissue enriched,liver: 275.5,Secreted to blood,P04180,16,67939750,67944131,26.0,2026-12-02,objective
+LEAP2,ENSG00000164406,Tissue enriched,liver: 496.1,Secreted to blood,Q969E1,5,132873444,132875046,26.0,2026-12-02,objective
+LECT2,ENSG00000145826,Tissue enriched,liver: 445.4,Secreted to blood,O14960,5,135922279,135954983,26.0,2026-12-02,objective
+LIPC,ENSG00000166035,Tissue enriched,liver: 159.9,Secreted to blood,P11150,15,58410569,58569844,26.0,2026-12-02,objective
+LPA,ENSG00000198670,Tissue enriched,liver: 71.8,Secreted to blood,P08519,6,160531482,160664275,26.0,2026-12-02,objective
+LRG1,ENSG00000171236,Tissue enriched,liver: 1004.2,Secreted to blood,P02750,19,4536402,4540036,26.0,2026-12-02,objective
+MASP2,ENSG00000009724,Tissue enriched,liver: 452.9,Secreted to blood,O00187,1,11022009,11047239,26.0,2026-12-02,objective
+MBL2,ENSG00000165471,Tissue enriched,liver: 262.8,Secreted to blood,P11226,10,52765380,52772784,26.0,2026-12-02,objective
+MST1,ENSG00000173531,Tissue enriched,liver: 864.2,Secreted to blood,,3,49683947,49689501,26.0,2026-12-02,objective
+NPW,ENSG00000183971,Tissue enriched,liver: 25.1,Secreted to blood,Q8N729,16,2009926,2020755,26.0,2026-12-02,objective
+OIT3,ENSG00000138315,Tissue enriched,liver: 103.6,Secreted to blood,Q8WWZ8,10,72893584,72933036,26.0,2026-12-02,objective
+ORM1,ENSG00000229314,Tissue enriched,liver: 42168.4,Secreted to blood,P02763,9,114323098,114326479,26.0,2026-12-02,objective
+ORM2,ENSG00000228278,Tissue enriched,liver: 8192.9,Secreted to blood,P19652,9,114329869,114333251,26.0,2026-12-02,objective
+PCSK9,ENSG00000169174,Tissue enriched,liver: 47.5,Secreted to blood,Q8NBP7,1,55039447,55064852,26.0,2026-12-02,objective
+PGLYRP2,ENSG00000161031,Tissue enriched,liver: 241.7,Secreted to blood,Q96PD5,19,15468645,15498956,26.0,2026-12-02,objective
+PLG,ENSG00000122194,Tissue enriched,liver: 2479.5,Secreted to blood,P00747,6,160702194,160754097,26.0,2026-12-02,objective
+PLGLB2,ENSG00000125551,Tissue enriched,liver: 122.6,Secreted to blood,Q02325,2,87748087,87759476,26.0,2026-12-02,objective
+PON1,ENSG00000005421,Tissue enriched,liver: 498.0,Secreted to blood,P27169,7,95297676,95324532,26.0,2026-12-02,objective
+PON3,ENSG00000105852,Tissue enriched,liver: 576.2,Secreted to blood,Q15166,7,95359872,95396375,26.0,2026-12-02,objective
+PROC,ENSG00000115718,Tissue enriched,liver: 584.1,Secreted to blood,P04070,2,127418427,127429242,26.0,2026-12-02,objective
+PROZ,ENSG00000126231,Tissue enriched,liver: 109.2,Secreted to blood,P22891,13,113158648,113172386,26.0,2026-12-02,objective
+PZP,ENSG00000126838,Tissue enriched,liver: 76.4,Secreted to blood,P20742,12,9148840,9208395,26.0,2026-12-02,objective
+RBP4,ENSG00000138207,Tissue enriched,liver: 11054.0,Secreted to blood,P02753,10,93591687,93601744,26.0,2026-12-02,objective
+RNASE4,ENSG00000258818,Tissue enriched,liver: 447.2,Secreted to blood,P34096,14,20684560,20701216,26.0,2026-12-02,objective
+SAA1,ENSG00000173432,Tissue enriched,liver: 54032.7,Secreted to blood,P0DJI8,11,18266260,18269977,26.0,2026-12-02,objective
+SAA2,ENSG00000134339,Tissue enriched,liver: 31118.2,Secreted to blood,P0DJI9,11,18239223,18248668,26.0,2026-12-02,objective
+SAA4,ENSG00000148965,Tissue enriched,liver: 2067.9,Secreted to blood,P35542,11,18231355,18236802,26.0,2026-12-02,objective
+SELENOP,ENSG00000250722,Group enriched,intestine: 1966.1;liver: 5860.1,Secreted to blood,P49908,5,42799880,42887392,26.0,2026-12-02,both
+SERPINA1,ENSG00000197249,Tissue enriched,liver: 31416.7,Secreted to blood,P01009,14,94376747,94390693,26.0,2026-12-02,objective
+SERPINA10,ENSG00000140093,Tissue enriched,liver: 320.0,Secreted to blood,Q9UK55,14,94280460,94293268,26.0,2026-12-02,objective
+SERPINA11,ENSG00000186910,Tissue enriched,liver: 458.6,Secreted to blood,Q86U17,14,94442464,94452800,26.0,2026-12-02,objective
+SERPINA3,ENSG00000196136,Group enriched,liver: 8462.6;pancreas: 4871.0,Secreted to blood,P01011,14,94612384,94624055,26.0,2026-12-02,objective
+SERPINA4,ENSG00000100665,Tissue enriched,liver: 514.2,Secreted to blood,P29622,14,94561442,94569913,26.0,2026-12-02,objective
+SERPINA6,ENSG00000170099,Tissue enriched,liver: 725.8,Secreted to blood,P08185,14,94304248,94323389,26.0,2026-12-02,objective
+SERPINA7,ENSG00000123561,Tissue enriched,liver: 263.9,Secreted to blood,P05543,X,106032435,106038727,26.0,2026-12-02,objective
+SERPINC1,ENSG00000117601,Tissue enriched,liver: 4726.5,Secreted to blood,P01008,1,173903800,173917327,26.0,2026-12-02,objective
+SERPIND1,ENSG00000099937,Tissue enriched,liver: 1171.6,Secreted to blood,P05546,22,20774113,20787720,26.0,2026-12-02,objective
+SERPINF2,ENSG00000167711,Tissue enriched,liver: 1497.5,Secreted to blood,P08697,17,1742836,1755265,26.0,2026-12-02,objective
+SHBG,ENSG00000129214,Tissue enriched,liver: 59.3,Secreted to blood,P04278,17,7613946,7633382,26.0,2026-12-02,objective
+SPP2,ENSG00000072080,Tissue enriched,liver: 484.9,Secreted to blood,Q13103,2,234050679,234077134,26.0,2026-12-02,objective
+ST6GAL1,ENSG00000073849,Group enriched,liver: 463.6;lymphoid tissue: 138.6,Secreted to blood,P15907,3,186930325,187078553,26.0,2026-12-02,objective
+TF,ENSG00000091513,Group enriched,liver: 7020.0;retina: 2256.7,Secreted to blood,P02787,3,133746040,133796641,26.0,2026-12-02,both
+THPO,ENSG00000090534,Tissue enriched,liver: 33.7,Secreted to blood,P40225,3,184371935,184381968,26.0,2026-12-02,objective
+TNFSF14,ENSG00000125735,Group enriched,adipose tissue: 24.3;liver: 92.6,Secreted to blood,O43557,19,6661253,6670588,26.0,2026-12-02,objective
+VTN,ENSG00000109072,Tissue enriched,liver: 5644.8,Secreted to blood,P04004,17,28367284,28373091,26.0,2026-12-02,objective
