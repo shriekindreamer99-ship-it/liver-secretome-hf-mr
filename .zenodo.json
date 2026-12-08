@@ -5,16 +5,20 @@
   "description": "Code, protocols, figure sources and derived outputs supporting a two-stage cis-pQTL Mendelian randomization and colocalization study of 117 liver-enriched circulating proteins for left ventricular mass and heart failure. Includes local reproduction of the post hoc CHS and AGES-RS check using source-row locators and the public versions of Supplemental Tables S10–S27. MIT applies to the software. Third-party data retain their source terms.",
   "creators": [
     {
-      "name": "Xing, Jincheng"
+      "name": "Xing, Jincheng",
+      "affiliation": "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences"
     },
     {
-      "name": "Shen, Jiaxu"
+      "name": "Shen, Jiaxu",
+      "affiliation": "The Key Laboratory of Cardiovascular Disease of Wenzhou, Department of Cardiology, The First Affiliated Hospital of Wenzhou Medical University"
     },
     {
-      "name": "Zhou, Yixin"
+      "name": "Zhou, Yixin",
+      "affiliation": "The Key Laboratory of Cardiovascular Disease of Wenzhou, Department of Cardiology, The First Affiliated Hospital of Wenzhou Medical University"
     },
     {
-      "name": "Tao, Jiayu"
+      "name": "Tao, Jiayu",
+      "affiliation": "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences"
     }
   ],
   "keywords": [
